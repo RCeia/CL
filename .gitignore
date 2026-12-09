@@ -11,6 +11,8 @@ data/extraction/*.json
 data/rdf/*
 data/annotation/*
 data/benchmark/*
+data/qa/*
+data/models/*
 reports/*/*
 !data/**/.gitkeep
 !reports/*/.gitkeep

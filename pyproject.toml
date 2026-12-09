@@ -21,6 +21,9 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest==9.2.0"]
 llm = ["vllm==0.33.0"]
+# The fine-tuned path model of S3F (src/p10_qa/path_model.py). torch with CUDA comes from the PyTorch index:
+# pip install --index-url https://download.pytorch.org/whl/cu124 torch==2.5.1, then pip install -e ".[pathmodel]".
+pathmodel = ["torch==2.5.1", "transformers==4.46.3", "peft==0.13.2", "accelerate==1.1.1"]
 
 # Each pipeline step is a folder in src/ (p1_... to p9_..., shared code in p0_commons) and its files are run
 # directly, e.g. `python src/p6_extraction/run_extraction.py`. Installing with `pip install -e .` makes the

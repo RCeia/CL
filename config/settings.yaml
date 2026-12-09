@@ -12,6 +12,8 @@ paths:
   reports_extraction: reports/extraction
   reports_evaluation: reports/calibration
   reports_benchmark: reports/benchmark
+  qa_runs: data/qa/runs
+  reports_qa: reports/qa
   ontology: ontology/kl_ontology.ttl
   plot_vocabulary: ontology/plot_vocabulary.ttl
   base_shapes: ontology/shapes/base_shapes.ttl
@@ -103,6 +105,44 @@ benchmark:
   questions_per_hop: 100
   max_answers: 25
   seed: 2026
+  mixed_questions: 150
+  mixed_audit_sample: 30
+  # development sets for tuning the systems; the test sets above are only run once the systems are fixed
+  dev_seed: 2027
+  dev_mixed_questions: 75
+  dev_template_per_hop: 15
+  # gold plot facts for the mixed questions; must not come from the extractor being evaluated
+  mixed_plot_gold: data/annotation/claude/gold_claude.json
+
+qa:
+  # one LLM shared by every question-answering system (B0-B2, S1-S3)
+  model: qwen2.5:7b
+  temperature: 0.0
+  max_tokens: 400
+  timeout_seconds: 300
+  embedding_model: bge-m3
+  retrieval_k: 6
+  # Ollama context window; set through its native API (its OpenAI endpoint ignores it and cuts long prompts).
+  # null = plain OpenAI-compatible server with its own window (e.g. vLLM)
+  context_tokens: 20480
+  s2_max_steps: 6
+  s3_paths: 3
+  s3_max_hops: 3     # S3 lists every existing walk of 1..3 steps; it is never told the question's length
+  s3_max_walks: 1000 # no question reached this (721 at most before the answer-type filter); a larger list would not fit the window
+  max_listed_entities: 40
+  bootstrap_samples: 2000
+  # Improvements chosen on the development sets only (mixed_dev, template_dev; reports/qa/dev/); frozen on 3 Dec before
+  # the single test run. F1 of S3 on mixed_dev, enriched graph: v0 37.8% -> all options 70.2%.
+  repair: true            # S1: a relation followed from the wrong kind of entity becomes its inverse
+  keyword_fallback: 0.2   # S1, S3: a film without the plot fact passes a plot filter, at 0.2, if a TMDB keyword has the value as a whole word (-2.4 points without it)
+  s3_kind: true           # S3: list only the walks ending on the kind/role the wording asks for (films, actors, directors...) (-21.8 without it)
+  s3_guide: true          # S3: explain the steps, with 4 examples of invented names
+  s3_sizes: true          # S3: show how many entities each walk reaches (without both guide and sizes: -3.3)
+  s3_select: walk1        # S3: answer with every entity of the best walk, no second call
+  plain_systems: [S2]     # S2 runs without these options: with them it did worse on mixed_dev (23.8% vs 29.9% F1)
+  # S3F (p10_qa/path_model.py): beams of the trie-constrained decoding; frozen on 5 Dec after one dev run
+  # (reports/qa/dev/s3f_v1: mixed_dev enriched 70.2% F1, as S3; template_dev 96.1%), not tuned further.
+  s3f_beams: 5
 
 pilot:
   sample_size: 100

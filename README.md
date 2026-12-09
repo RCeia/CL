@@ -18,7 +18,7 @@ Each pipeline step is a folder in `src/`, numbered in pipeline order; code share
 
 | Folder | Step | Entry point(s) |
 |---|---|---|
-| `p0_commons` | shared: settings, snapshot reader, SKOS vocabulary, SHACL validation | `validate_shacl.py` (steps 4 and 7) |
+| `p0_commons` | shared: settings, snapshot reader, SKOS vocabulary, SHACL validation, graph view for question answering | `validate_shacl.py` (steps 4 and 7) |
 | `p1_collect_tmdb` | 1 TMDB snapshot | `collect_movies.py` |
 | `p2_align_wikidata` | 2 Wikidata alignment | `wikidata_alignment.py` |
 | `p3_prepare_mapping` | 3 mapping input | `prepare_mapping_input.py` |
@@ -27,7 +27,8 @@ Each pipeline step is a folder in `src/`, numbered in pipeline order; code share
 | `p6_extraction` | 6 plot-fact extraction, throughput pilot | `run_extraction.py`, `throughput_pilot.py` |
 | `p7_enriched_kg` | 7 enriched KG | `build_enriched_kg.py` |
 | `p8_evaluation` | 8 extraction evaluation | `annotation.py`, `extraction_metrics.py` |
-| `p9_questions` | 9 template questions | `template_questions.py` |
+| `p9_questions` | 9 template and mixed questions | `template_questions.py`, `mixed_questions.py` |
+| `p10_qa` | 10–11 question answering and its evaluation | `run_qa.py`, `run_matrix.py`, `qa_metrics.py`, `error_analysis.py`, `walk_traces.py` |
 
 ## Setup
 
@@ -148,6 +149,8 @@ Each fact is written as a direct triple (`res:film/27205 kl:protagonistOccupatio
 
 `precision_sheet.csv` holds `evaluation.precision_sample_size` facts, stratified by support level so every confidence level is represented; confidence stays hidden in `precision_key.json`. Annotators write 1 (correct) or 0 (wrong) in `annotator_1` / `annotator_2`, and `final` settles disagreements. `recall_sheet.csv` holds `evaluation.recall_sample_size` overviews x 9 relations, annotated from scratch with values from `allowed_values` (separated by `;`, `-` for none). The script refuses to overwrite existing sheets without `--force`. `src/p8_evaluation/extraction_metrics.py` writes `reports/calibration/extraction_eval.json` (population-weighted precision, per-level precision with Wilson intervals, ECE, precision vs. minimum confidence, recall by threshold, Cohen's kappa) and `reliability_diagram.png`. When `data/annotation/claude/gold_claude.json` exists it also reports how often that annotation agrees with the team's labels (`claude_vs_humans`).
 
+The sheets can be filled in any spreadsheet or with `docs/anotar.html`, a local page (open it in a browser; no server or network) that loads a sheet, shows one item at a time with only the chosen annotator's column (`final` shows only disagreements), takes `1`/`0` keys for yes/no sheets or value chips for the recall sheet, keeps progress in the browser and saves the CSV in the same format.
+
 To compare runs without sampling, every film can be annotated once and every run scored against it:
 
 ```bash
@@ -163,6 +166,47 @@ The gold lists, per film and relation, the values the synopsis supports: `core` 
 ```
 
 Sixteen templates (6 one-hop, 6 two-hop, 4 three-hop) over directors, cast, writers, genres and films; topic entities are films or people with an unambiguous name. Each question keeps its SPARQL query and the gold answers (1 to `benchmark.max_answers` IRIs) it returns on the base graph; `--verify-fuseki` reruns every query on Fuseki. Output: `data/benchmark/template_questions.json` with `benchmark.questions_per_hop` questions per hop count.
+
+### 10. Mixed questions
+
+```bash
+.venv/bin/python src/p9_questions/mixed_questions.py
+```
+
+`benchmark.mixed_questions` (150) questions that combine a metadata walk from a named film or person with one plot constraint, e.g. "Which actors who worked with Christopher Nolan starred in a film whose protagonist is an astronaut?". Five templates (2–3 hops: films by a director, films with an actor, other films with a film's cast, a director's actors, an actor's directors) times the nine plot relations, 30 per template, at most two questions per anchor entity, 1–25 answers, and the constraint must remove some candidates. The metadata part of the gold comes from the base graph; the plot part from `benchmark.mixed_plot_gold` (the Claude annotation of all 100 films, independent of the extractor, not a human annotation). `keyword_equivalent` marks the questions the TMDB keywords alone would answer. The audit (`src/p9_questions/mixed_audit.py`, called by `mixed_questions.py`) samples `benchmark.mixed_audit_sample` questions and writes one row per candidate film and plot statement they need (`data/annotation/mixed_audit_sheet.csv`, 187 rows for 30 questions), with Claude's label hidden in `mixed_audit_key.json`; both annotators label every row blind. `mixed_audit.py --score` recomputes those questions' answers from the team's labels and writes `reports/benchmark/mixed_audit.{json,md}`: kappa between annotators, Claude against the team, questions whose gold changes, and the F1 of every run under both golds.
+
+### 11. Question answering
+
+```bash
+.venv/bin/python src/p10_qa/run_matrix.py --until 08:00
+.venv/bin/python src/p10_qa/qa_metrics.py
+```
+
+All systems share one LLM (`qa.model`, default `qwen2.5:7b`, temperature 0) and see only the question text (`id` and `question`); the graph systems find the topic entity in the text themselves. The graph view (`p0_commons/kg_view.py`) names the relations (`cast`, `starred_in`, `directed_by`, `directed`, `written_by`, `wrote`, `genre`) and filters (the nine plot relations, only in the enriched graph, and `keyword` in both); every answer carries a score, the product of the plot-fact confidences on its path.
+
+| System | What it does | LLM calls per question |
+|---|---|---|
+| B0 | the LLM alone | 1 |
+| B1 | BM25 + `bge-m3` embeddings over one document per film (metadata, keywords, overview), reciprocal rank fusion, top `qa.retrieval_k` documents | 1 |
+| B2 | text-to-SPARQL from a schema description; one retry on an error or an empty result | 1–2 |
+| S1 | one call plans the walk (follow / filter / exclude steps); the graph executes it, turning a relation followed from the wrong kind of entity into its inverse (`qa.repair`) | 1 |
+| S2 | Plan-on-Graph agent: sub-objectives, one action per call (follow, filter, backtrack, answer), memory, dead ends undone | 2–7 |
+| S3 | every walk of 1 to `qa.s3_max_hops` steps that exists from the topic is offered as a JSON-schema enum (graph-constrained decoding), keeping the walks that end on the kind and role of entity the wording asks for (`qa.s3_kind`), each with the number of entities it reaches; the answers are the entities of the chosen walk | 1 |
+| S3F | the GCR variant: Qwen2-0.5B-Instruct fine-tuned with LoRA (`src/p10_qa/path_model.py`) writes the walk with beam search (`qa.s3f_beams`) constrained by a token trie over S3's list of walks; relevance is the walk's probability under the model | 0 (no shared-LLM call) |
+
+S3F needs the `pathmodel` extra (install CUDA torch from the PyTorch index first). `path_model.py data` builds the training set from the benchmark's own templates on anchors no development or test question uses with that template, with plot values from the extracted facts (never the gold); `path_model.py train` fine-tunes the adapter into `data/models/path_model/` (ignored by git). `src/p10_qa/sparql_check.py` replays every stored S1 plan as one SPARQL query (`GraphView.to_sparql`) on the same graph and checks that it returns exactly the in-memory answers (`reports/qa/s1_sparql.md`: 900 of 900 test plans identical).
+
+**Seeing each walk.** `src/p10_qa/walk_traces.py` replays, without any LLM call, the stored walk of S1, S2, S3 and S3F on both graphs for every mixed test question: the entities each step keeps and drops, and the fact (with its confidence) or keyword behind each filter decision. It checks that the replay returns the stored answers (1,200 of 1,200 runs) and writes `docs/caminhos_data.js`. Open `docs/caminhos.html` in a browser (no server needed) to pick a question and a system and see the walk as a diagram on either graph, next to the gold walk, B0's and B1's answers, and a threshold slider for abstention. `report/make_figures.py` draws the report's walk figure (`fig_walk.pdf`) from the same data. `docs/grafo3d.html` shows the same data in 3D: the whole graph with its plot facts to browse, and, per question, every walk S3 could choose (the enumeration redone in the browser, with the same counts as the stored runs for all 300 question-graph pairs), the walk each system chose, and any walk drawn on the graph. It loads the 3d-force-graph library from a CDN.
+
+`run_qa.py --system S1 --graph enriched --questions mixed [--subset N]` runs one cell and resumes; `run_matrix.py` runs the whole matrix in priority order (mixed questions first). `qa_metrics.py` writes `reports/qa/qa_results.{json,md}` and `risk_coverage.png`: Hits@1, strict precision/recall/F1 on IRIs, answered rate, hallucination rate (answer names that are not entities of the graph), unsupported rate (the proposal's hallucination: answers not in the graph or, for B1, not named in the documents it retrieved), faithfulness (answers reachable from the topic within the question's hops), calls and seconds per question; paired bootstrap of F1 for H1 (base vs enriched, also on the questions keywords cannot answer), H2 (graph systems vs B0–B2) and RQ2 (S1 vs S2 vs S3, S3 vs S3F); a ratio bootstrap of the unsupported rate for H2; and for H3, keeping only answers whose score reaches a threshold, the precision of the kept answers against dropping as many at random, plus the risk–coverage curve.
+
+**Tuning without test leakage.** The options in `qa` (`repair`, `keyword_fallback`, `s3_kind`, `s3_guide`, `s3_sizes`, `s3_select`, `plain_systems`) were chosen on development sets only (`mixed_dev`, 75 questions; `template_dev`, 45; `run_matrix.py --dev`, `qa_metrics.py --dev`, `error_analysis.py --dev`), then frozen, and S1 and S3 ran once on the test sets (3–4 Dec). S2 runs without them (`plain_systems`): they made it worse on the development set.
+
+**Results (mixed questions, 150 each, test).** The plot half of the gold comes from Claude's annotation and has not been audited yet, so the numbers are provisional. F1 (base → enriched): B0 15.8%, B1 33.8%, B2 1.1% → 18.3%, S1 11.0% → 35.9%, S2 16.9% → 34.6%, S3 43.7% → 67.6%, S3F 41.2% → 68.4%. H1 holds for all five graph systems (+0.17 to +0.27, paired bootstrap, 95% CIs above zero), also on the 127 questions keywords cannot answer (+0.17 to +0.26). H2 holds: graph systems answer only with graph entities, while 49.8% of B0's answers are not in the graph and 3.2% of B1's are not in its retrieved documents (both differences with CIs below zero). In F1 only S3 and S3F beat B1 (+0.34, +0.35); S1 and S2 tie it. The gap is in 3-hop questions: S3 62% F1, B1 17%. RQ2: S3 ≈ S3F > S1 ≈ S2. S3F (trained on the benchmark's templates, on other anchors; run once on 5 Dec after one dev run) ties S3 on the mixed questions (+0.008 [−0.037, +0.052]) and beats it on the template ones (95.5% vs 90.5%, +0.049 [+0.013, +0.095]) with no shared-LLM call, 1.3 s per question against 10.0. H3 holds for precision but not for calibration: dropping answers below a confidence threshold raises the precision of the kept answers by 8 points (S3) and 9–12 (S1) over dropping as many at random (CIs above zero), at 58–79% of answers kept (S3F, whose score also includes the walk probability: +21 to +26 at 44–56% kept), while the extraction confidence is over-confident (a 5/5 fact is right 58% of the time on the reference annotation). Control (template questions, metadata only): enrichment changes nothing for any system, so the mixed-question gain comes from the plot facts. Error analysis (`src/p10_qa/error_analysis.py`): the gold walk on the enriched graph scores 58.6% F1 and the same walk without its plot filter 46.5%; most of S3's remaining errors are extraction (46 of 81: right walk, fact missing or extra), then similar plot relations or values (21) and metadata paths (10); S1's one-call plan gets the chain length wrong (63 of 150); S2 skips the plot filter (67 of 150). Details in `docs/GUIA_PIPELINE.md` (Checkpoint de 3 Dez).
+
+## Report
+
+`report/final_report.tex` is the final report (IJCAI-27 style; `report/ijcai27.sty` and `report/named.bst` come from the official author kit at https://www.ijcai.org/authors_kit). `report/make_figures.py` draws its figures from the JSON reports. Values that need the team's annotation are typeset in red until `report/fill_annotation.py` has scored the three sheets (`extraction_metrics.py`, `mixed_audit.py --score`); that script then redraws the figures, writes `report/human_values.tex`, which the report reads in place of the placeholders, and rebuilds the PDF. A sheet that is not complete keeps its values red. `report/build_pdf.py` compiles `report/final_report.pdf` with Tectonic. Tectonic runs XeTeX, where `times.sty` has no Times, so the build copy uses TeX Gyre Termes, a Times clone. On Overleaf, compile the same files with pdfLaTeX. On 5 Dec the report is 7 pages including references (limit: 7 of content + 1). `report/apresentacao.md` is the script of the 10-minute talk.
 
 ## Model
 

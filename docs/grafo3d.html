@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--content-->
+<title>Grafo 3D</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* One dark look on purpose: a night-sky scene reads best for a 3D graph. Kinds match the 2D page and the report. */
+:root {
+  color-scheme: dark;
+  --bg: #0A0F1A; --panel: rgba(15, 21, 33, 0.9); --surface2: #1B2333; --ink: #E7ECF4; --muted: #9AA4B8; --line: #2B3547;
+  --accent: #7FB0F0; --ok: #4FD69C; --bad: #FF7A70; --warn: #F2B65A; --gold: #F2C94C;
+  --film: #5B9DFF; --person: #E9B07C; --genre: #B794F6; --concept: #F6C445; --keyword: #8C96A8;
+  --s1: #4E9BF0; --s2: #F47230; --s3: #2ED3A8; --s3f: #F2A600;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body { background: var(--bg); color: var(--ink); font: 13.5px/1.45 Inter, "Segoe UI", system-ui, sans-serif; }
+h1, h2, h3 { font-family: "Space Grotesk", Inter, system-ui, sans-serif; margin: 0; text-wrap: balance; }
+button, input { font: inherit; color: inherit; }
+.mono { font-family: "JetBrains Mono", Consolas, monospace; font-size: 11.5px; }
+#scene { position: fixed; inset: 0; }
+#labels { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+.lbl { position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 11.5px; padding: 1px 6px; border-radius: 4px;
+  background: rgba(10, 15, 26, 0.78); color: var(--ink); transform-origin: 0 0; margin: -9px 0 0 9px; }
+.lbl.topic { font-weight: 600; border: 1px solid var(--accent); }
+.lbl.ok { border: 1px solid var(--ok); } .lbl.bad { border: 1px solid var(--bad); } .lbl.lost { border: 1px dashed var(--warn); }
+.lbl.concept { color: var(--concept); } .lbl.sel { font-weight: 600; border: 1px solid var(--ink); }
+.panel { position: fixed; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; backdrop-filter: blur(6px);
+  overflow: auto; min-width: 0; }
+.panel.left { top: calc(12px + env(safe-area-inset-top, 0px)); left: max(12px, env(safe-area-inset-left, 0px)); width: 340px;
+  max-height: calc(100vh - 24px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); padding: 14px; }
+.panel.right { top: calc(12px + env(safe-area-inset-top, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); width: 390px;
+  max-height: calc(100vh - 24px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); padding: 14px; }
+h1 { font-size: 22px; font-weight: 600; }
+.lede { color: var(--muted); margin: 4px 0 8px; }
+a { color: var(--accent); }
+.seg { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin: 10px 0 0; }
+.seg button { flex: 1; border: 0; background: transparent; padding: 6px 8px; cursor: pointer; border-right: 1px solid var(--line); }
+.seg button:last-child { border-right: 0; }
+.seg button[aria-pressed="true"] { background: var(--surface2); box-shadow: inset 0 -2px 0 var(--accent); font-weight: 600; }
+input[type="search"], input[type="text"] { width: 100%; background: var(--surface2); border: 1px solid var(--line); border-radius: 7px;
+  padding: 6px 9px; margin-top: 10px; }
+fieldset { border: 0; padding: 0; margin: 12px 0 0; }
+legend, .label { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; padding: 0; }
+.layers label { display: flex; align-items: center; gap: 8px; padding: 2px 0; cursor: pointer; }
+.sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+.sw.film { background: var(--film); } .sw.person { background: var(--person); } .sw.genre { background: var(--genre); }
+.sw.concept { background: var(--concept); } .sw.keyword { background: var(--keyword); }
+.stats { color: var(--muted); font-size: 12px; margin: 10px 0 0; }
+.qlist { margin-top: 8px; max-height: 46vh; overflow: auto; }
+.qitem { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 6px; width: 100%; text-align: left; border: 0;
+  background: none; padding: 5px 6px; border-radius: 6px; cursor: pointer; font-size: 12.5px; }
+.qitem:hover { background: var(--surface2); }
+.qitem[aria-current="true"] { background: var(--surface2); box-shadow: inset 3px 0 0 var(--accent); }
+.qitem .id { color: var(--muted); font-family: "JetBrains Mono", monospace; font-size: 11px; padding-top: 1px; }
+.qtext { font-family: "Space Grotesk", Inter, sans-serif; font-size: 17px; font-weight: 500; margin: 2px 0 6px; }
+.meta { color: var(--muted); font-size: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 6px 0; }
+.chip { border: 1px solid var(--line); background: var(--surface2); border-radius: 999px; padding: 1px 9px; font-size: 12px; }
+.chip.ok { border-color: var(--ok); } .chip.bad { border-color: var(--bad); } .chip.lost { border-color: var(--warn); border-style: dashed; }
+button.ent { border: 0; background: none; padding: 0; color: var(--ink); cursor: pointer; text-align: left; }
+button.ent:hover { color: var(--accent); text-decoration: underline; }
+.sec { margin-top: 12px; }
+.sec h3 { font-family: Inter, sans-serif; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.facts div { display: grid; grid-template-columns: minmax(0, 1fr) 54px 26px; gap: 8px; align-items: center; padding: 1px 0; }
+.bar { height: 6px; background: var(--surface2); border-radius: 3px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--concept); }
+.facts .k { color: var(--muted); font-size: 11.5px; font-variant-numeric: tabular-nums; text-align: right; }
+.rel { color: var(--muted); font-size: 11.5px; margin-top: 4px; }
+.walk { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; width: 100%; text-align: left; border: 1px solid transparent;
+  background: none; padding: 5px 6px; border-radius: 6px; cursor: pointer; align-items: start; }
+.walk:hover { background: var(--surface2); }
+.walk[aria-current="true"] { background: var(--surface2); border-color: var(--accent); }
+.walk .t { font-family: "JetBrains Mono", Consolas, monospace; font-size: 11.5px; overflow-wrap: anywhere; }
+.walk .n { color: var(--muted); font-size: 11.5px; white-space: nowrap; }
+.badge { display: inline-block; font-size: 10.5px; font-weight: 600; border-radius: 4px; padding: 0 5px; margin-right: 4px; color: #0A0F1A; }
+.b-S3 { background: var(--s3); } .b-S3F { background: var(--s3f); } .b-S1 { background: var(--s1); } .b-S2 { background: var(--s2); }
+.b-GOLD { background: var(--gold); }
+.sysrow { display: grid; grid-template-columns: 46px minmax(0, 1fr) 44px; gap: 8px; width: 100%; text-align: left; border: 1px solid transparent;
+  background: none; padding: 5px 6px; border-radius: 6px; cursor: pointer; align-items: start; }
+.sysrow:hover { background: var(--surface2); }
+.sysrow[aria-current="true"] { background: var(--surface2); border-color: var(--accent); }
+.sysrow .f1 { text-align: right; font-variant-numeric: tabular-nums; }
+.check { display: flex; gap: 8px; align-items: center; margin: 8px 0 4px; cursor: pointer; }
+.summary { border-left: 3px solid var(--accent); padding: 6px 10px; background: var(--surface2); border-radius: 6px; margin: 8px 0;
+  position: sticky; top: -14px; z-index: 1; box-shadow: 0 6px 12px rgba(10, 15, 26, 0.6); }
+.legend { position: fixed; left: max(12px, env(safe-area-inset-left, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: 12px; color: var(--muted);
+  display: flex; flex-wrap: wrap; gap: 4px 14px; max-width: 340px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.status { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%);
+  background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; color: var(--muted); font-size: 12.5px; }
+.toggle { display: none; }
+.scene-tooltip { font: 12px Inter, sans-serif !important; background: rgba(10, 15, 26, 0.9) !important; padding: 3px 8px !important; border-radius: 4px; }
+@media (max-width: 860px) {
+  .panel.left, .panel.right { left: max(8px, env(safe-area-inset-left, 0px)); right: max(8px, env(safe-area-inset-right, 0px)); width: auto; }
+  .panel.left { top: calc(52px + env(safe-area-inset-top, 0px)); max-height: 34vh; padding: 10px 12px; }
+  .panel.left .lede, .panel.left h1 { display: none; }
+  .panel.right { top: auto; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); max-height: 38vh; padding: 12px; }
+  .legend { display: none; }
+  .toggle { display: block; position: fixed; right: max(8px, env(safe-area-inset-right, 0px)); top: calc(8px + env(safe-area-inset-top, 0px));
+    z-index: 5; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+  body.collapsed .panel { display: none; }
+}
+</style>
+</head>
+<body>
+<div id="scene" role="img" aria-label="Grafo de conhecimento dos filmes em 3D"></div>
+<div id="labels" aria-hidden="true"></div>
+<button class="toggle" id="toggle" type="button">Painéis</button>
+
+<aside class="panel left" id="left">
+  <h1>Grafo 3D</h1>
+  <p class="lede">O grafo dos 100 filmes, com os factos do enredo que o LLM extraiu. Arrasta para rodar, usa a roda para
+    aproximar, clica numa entidade para a abrir.</p>
+  <a id="to2d" href="caminhos.html">Ver os caminhos em 2D</a>
+  <div class="seg" id="mode">
+    <button type="button" data-mode="explore" aria-pressed="true">Explorar o grafo</button>
+    <button type="button" data-mode="question" aria-pressed="false">Uma pergunta</button>
+  </div>
+  <div class="seg" id="graph">
+    <button type="button" data-graph="enriched" aria-pressed="true">Grafo enriquecido</button>
+    <button type="button" data-graph="base" aria-pressed="false">Grafo base</button>
+  </div>
+  <section id="explore-controls">
+    <input type="search" id="search" list="names" placeholder="Procurar filme, pessoa, género, valor…" aria-label="Procurar entidade">
+    <datalist id="names"></datalist>
+    <fieldset class="layers">
+      <legend>Camadas</legend>
+      <label><input type="checkbox" data-layer="film" checked> <i class="sw film"></i>Filmes</label>
+      <label><input type="checkbox" data-layer="person" checked> <i class="sw person"></i>Pessoas (elenco, realização, argumento)</label>
+      <label><input type="checkbox" data-layer="genre" checked> <i class="sw genre"></i>Géneros</label>
+      <label><input type="checkbox" data-layer="concept" checked> <i class="sw concept"></i>Valores do enredo (factos extraídos)</label>
+      <label><input type="checkbox" data-layer="keyword"> <i class="sw keyword"></i>Keywords do TMDB</label>
+    </fieldset>
+    <p class="stats" id="stats"></p>
+  </section>
+  <section id="question-controls" hidden>
+    <input type="search" id="qsearch" placeholder="Procurar pergunta (texto ou M131)" aria-label="Procurar pergunta">
+    <div class="qlist" id="qlist"></div>
+  </section>
+</aside>
+
+<aside class="panel right" id="right" hidden></aside>
+
+<div class="legend" id="legend">
+  <span><i class="sw film"></i>filme</span><span><i class="sw person"></i>pessoa</span><span><i class="sw genre"></i>género</span>
+  <span><i class="sw concept"></i>valor do enredo</span><span><i class="sw keyword"></i>keyword</span>
+  <span id="legend-q" hidden><i class="sw" style="background:var(--ok)"></i>resposta certa · <i class="sw" style="background:var(--bad)"></i>errada ·
+    <i class="sw" style="background:var(--warn)"></i>certa, não alcançada</span>
+</div>
+<div class="status" id="status">A carregar o grafo…</div>
+
+<script src="caminhos_data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1.79.1/dist/3d-force-graph.min.js"></script>
+<script>
+(async () => {
+  const $ = id => document.getElementById(id);
+  const status = $("status");
+  let D = window.WALKS;
+  if (!D) {  // the published copy reads the same data from walks.json (2.3 MB), with the bytes received shown meanwhile
+    try {
+      const reader = (await fetch("walks.json")).body.getReader(), chunks = [];
+      for (let got = 0; ;) {
+        const { done, value } = await reader.read(); if (done) break;
+        chunks.push(value); got += value.length; status.textContent = `A carregar o grafo… ${(got / 1e6).toFixed(1)} MB`;
+      }
+      D = JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));
+    } catch (e) { D = null; }
+  }
+  if (!D || !D.graph) { status.textContent = "Não encontrei os dados do grafo (caminhos_data.js). Corra src/p10_qa/walk_traces.py."; return; }
+  if (typeof ForceGraph3D === "undefined") { status.textContent = "Não consegui carregar a biblioteca 3D (precisa de internet para cdn.jsdelivr.net)."; return; }
+
+  // ---------- the graph, as the systems see it (p0_commons/kg_view.py) ----------
+  const N = D.nodes, G = D.graph, Q = D.questions, byQ = Object.fromEntries(Q.map(q => [q.id, q]));
+  const TRAV = ["cast", "starred_in", "directed_by", "directed", "written_by", "wrote", "genre"];
+  const EDGE_REL = ["cast", "directed_by", "written_by", "genre"], INV = { cast: "starred_in", directed_by: "directed", written_by: "wrote" };
+  const CODE = { cast: 0, starred_in: 0, directed_by: 1, directed: 1, written_by: 2, wrote: 2, genre: 3 };
+  const REL_PT = { cast: "elenco", starred_in: "entrou em", directed_by: "realizado por", directed: "realizou", written_by: "escrito por",
+    wrote: "escreveu", genre: "género" };
+  const KIND_PT = { film: "filme", person: "pessoa", genre: "género", concept: "valor do enredo", keyword: "keyword do TMDB", entity: "entidade" };
+  const PLOT = Object.keys(G.vocabulary);
+  const out = Object.fromEntries(TRAV.map(r => [r, new Map()]));
+  const push = (map, key, value) => { let list = map.get(key); if (!list) map.set(key, list = []); list.push(value); };
+  for (const [s, t, c] of G.edges) { push(out[EDGE_REL[c]], s, t); if (INV[EDGE_REL[c]]) push(out[INV[EDGE_REL[c]]], t, s); }
+  const filmsOfGenre = new Map(); for (const [s, t, c] of G.edges) if (c === 3) push(filmsOfGenre, t, s);
+  const plot = new Map(), filmsOfConcept = new Map();
+  for (const [f, c, ri, conf] of G.facts) {
+    let rels = plot.get(f); if (!rels) plot.set(f, rels = new Map());
+    let cs = rels.get(PLOT[ri]); if (!cs) rels.set(PLOT[ri], cs = new Map());
+    cs.set(c, conf); push(filmsOfConcept, c, [f, conf]);
+  }
+  const conceptOf = {};
+  for (const rel of PLOT) conceptOf[rel] = new Map(G.vocabulary[rel].concepts.map(id => [N[id].l.toLowerCase(), id]));
+  const kwOf = new Map(), filmsOfKeyword = new Map();
+  for (const [f, k] of G.keywords) { push(kwOf, f, N[k].l); push(filmsOfKeyword, k, f); }
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const html = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  function makeView(enriched) {
+    const fallback = enriched ? G.fallback : 0, words = new Map(), valuesCache = new Map();
+    const kind = id => N[id].k;
+    const hasWord = (film, value) => {
+      const needle = value.toLowerCase().trim(); if (!needle) return false;
+      let re = words.get(needle);
+      if (!re) words.set(needle, re = new RegExp(`(?<![\\p{L}\\p{N}_])${esc(needle)}(?![\\p{L}\\p{N}_])`, "u"));
+      return (kwOf.get(film) || []).some(k => re.test(k));
+    };
+    const factOf = (film, rel, value) => {
+      const c = conceptOf[rel] && conceptOf[rel].get(value.toLowerCase().trim());
+      return c != null ? (plot.get(film)?.get(rel)?.get(c) || 0) : 0;
+    };
+    const match = (film, rel, value) => {
+      if (rel === "keyword") { const n = value.toLowerCase().trim(); return n && (kwOf.get(film) || []).some(k => k.includes(n)) ? 1 : 0; }
+      if (!enriched) return 0;
+      let score = factOf(film, rel, value);
+      if (fallback > score && hasWord(film, value)) score = fallback;
+      return score;
+    };
+    const plotValues = film => {
+      if (valuesCache.has(film)) return valuesCache.get(film);
+      const pairs = [];
+      if (enriched) {
+        for (const [rel, cs] of plot.get(film) || []) for (const c of cs.keys()) pairs.push([rel, N[c].l]);
+        if (fallback) {
+          const seen = new Set(pairs.map(p => p[0] + "\u0000" + p[1]));
+          for (const rel of PLOT) for (const c of G.vocabulary[rel].concepts)
+            if (!seen.has(rel + "\u0000" + N[c].l) && hasWord(film, N[c].l)) pairs.push([rel, N[c].l]);
+        }
+      }
+      valuesCache.set(film, pairs);
+      return pairs;
+    };
+    const filmsOf = (node, via) => kind(node) === "film" ? [node] : via ? (out[via].get(node) || [])
+      : [...new Set([...(out.starred_in.get(node) || []), ...(out.directed.get(node) || [])])];
+    const follow = (nodes, rel) => {
+      const r = new Map();
+      for (const [n, s] of nodes) for (const t of out[rel].get(n) || []) r.set(t, Math.max(r.get(t) || 0, s));
+      return r;
+    };
+    const filterRelations = new Set(enriched ? [...PLOT, "keyword"] : ["keyword"]);
+    const runSteps = (topic, steps) => {
+      let nodes = new Map([[topic, 1]]);
+      for (const st of steps) {
+        if (st.op === "follow") nodes = follow(nodes, st.relation);
+        else if (st.op === "filter") {
+          if (!filterRelations.has(st.relation)) { nodes = new Map(); continue; }
+          const via = TRAV.includes(st.via) ? st.via : null, r = new Map();
+          for (const [n, s] of nodes) {
+            let best = 0; for (const f of filmsOf(n, via)) best = Math.max(best, match(f, st.relation, st.value));
+            if (best > 0) r.set(n, s * best);
+          }
+          nodes = r;
+        }
+      }
+      nodes.delete(topic);
+      return nodes;
+    };
+    return { enriched, kind, match, factOf, plotValues, filmsOf, follow, filterRelations, runSteps };
+  }
+  const VIEWS = { enriched: makeView(true), base: makeView(false) };
+
+  // ---------- S3's list of walks (p10_qa/systems.py: enumerate_paths, filter_variants, ends_as_asked) ----------
+  const describe = st => st.op === "follow" ? `follow ${st.relation}` : `filter ${st.relation} = ${st.value ?? ""}${st.via ? " via " + st.via : ""}`;
+  const pathText = p => p.map(describe).join(" > ");
+  function filterVariants(V, head, nodes, tail, filmsOnly) {
+    const variants = [], ids = [...nodes.keys()], kinds = new Set(ids.map(V.kind));
+    const routes = kinds.has("film") ? [["", ids.filter(n => V.kind(n) === "film")]] : [];
+    if (!filmsOnly && kinds.has("person")) for (const via of ["starred_in", "directed"]) routes.push([via, ids.flatMap(n => out[via].get(n) || [])]);
+    for (const [via, films] of routes) {
+      const values = new Map(), keywords = new Map();
+      for (const f of films) for (const [r, v] of V.plotValues(f)) { const k = r + "\u0000" + v; values.set(k, (values.get(k) || 0) + 1); }
+      for (const f of films) for (const k of kwOf.get(f) || []) keywords.set(k, (keywords.get(k) || 0) + 1);
+      const options = [...values].sort((a, b) => b[1] - a[1]).map(([k]) => k.split("\u0000"))
+        .concat([...keywords].sort((a, b) => b[1] - a[1]).slice(0, 15).map(([k]) => ["keyword", k]));
+      for (const [relation, value] of options) variants.push([...head, { op: "filter", relation, value, via }, ...tail]);
+    }
+    return variants;
+  }
+  function enumeratePaths(V, topic, maxHops = 3, cap = 1000) {
+    const byLength = [[[[], new Map([[topic, 1]])]]];
+    for (let length = 1; length <= maxHops; length++) {
+      const grown = [];
+      for (const [rels, nodes] of byLength[length - 1]) {
+        if (rels.length && rels[rels.length - 1] === "genre") continue;
+        for (const r of TRAV) { const reached = V.follow(nodes, r); reached.delete(topic); if (reached.size) grown.push([[...rels, r], reached]); }
+      }
+      byLength.push(grown);
+    }
+    const F = rels => rels.map(relation => ({ op: "follow", relation }));
+    const candidates = [];
+    for (let hops = 1; hops <= maxHops; hops++) {
+      for (const [rels] of byLength[hops]) candidates.push(F(rels));
+      for (const [rels, nodes] of byLength[hops - 1]) candidates.push(...filterVariants(V, F(rels), nodes, [], false));
+      if (hops >= 2) for (const [rels, nodes] of byLength[hops - 2]) {
+        for (const r of ["directed_by", "cast", "written_by", "genre"])
+          if ([...nodes.keys()].some(n => V.kind(n) === "film" && (out[r].get(n) || []).length))
+            candidates.push(...filterVariants(V, F(rels), nodes, [{ op: "follow", relation: r }], true));
+      }
+    }
+    const seen = new Set(), paths = [];
+    for (const steps of candidates) {
+      const text = pathText(steps); if (seen.has(text)) continue;
+      const reached = V.runSteps(topic, steps);
+      if (reached.size) { seen.add(text); paths.push({ steps, text, reached }); if (paths.length >= cap) break; }
+    }
+    return paths;
+  }
+  const expectedKind = t => { const l = t.toLowerCase(); return l.includes("which genres") ? "genre"
+    : /^(who |which actors|which people|which directors)/.test(l) ? "person" : "film"; };
+  const expectedRole = t => { const l = t.toLowerCase(); return /^(who directed|which directors)/.test(l) ? "directed_by"
+    : /^(who wrote|which writers)/.test(l) ? "written_by" : l.startsWith("which actors") ? "cast" : null; };
+  function endsAsAsked(V, walk, text) {
+    const want = expectedKind(text), kinds = new Set([...walk.reached.keys()].map(V.kind));
+    if (kinds.size !== 1 || !kinds.has(want)) return false;
+    const role = want === "person" ? expectedRole(text) : null;
+    const last = [...walk.steps].reverse().find(s => s.op === "follow");
+    return role === null || (last && last.relation === role);
+  }
+  function parseStep(text) {
+    let m = /^follow (\S+)$/.exec(text); if (m) return { op: "follow", relation: m[1] };
+    m = /^filter (\S+) = (.*?)(?: via (\S+))?$/.exec(text); if (m) return { op: "filter", relation: m[1], value: m[2], via: m[3] || "" };
+    m = /^exclude (.*)$/.exec(text); if (m) return { op: "exclude", path: m[1].split(" > ") };
+    return { op: "?" };
+  }
+
+  // ---------- one walk, step by step, with the entities on the way to its answers (walk_traces.replay/important) ----------
+  function replay(V, topic, steps) {
+    let nodes = new Map([[topic, 1]]);
+    const layers = [];
+    for (const st of steps) {
+      const L = { step: st, edges: [], ev: new Map(), dropped: [] };
+      if (st.op === "follow") {
+        const reached = V.follow(nodes, st.relation);
+        for (const n of nodes.keys()) for (const t of out[st.relation].get(n) || []) if (reached.has(t)) L.edges.push([n, t]);
+        nodes = reached;
+      } else if (st.op === "filter") {
+        const reached = new Map();
+        if (V.filterRelations.has(st.relation)) {
+          const via = TRAV.includes(st.via) ? st.via : null;
+          for (const [n, s] of nodes) {
+            let best = 0, film = null;
+            for (const f of [...V.filmsOf(n, via)].sort((a, b) => a - b)) { const m = V.match(f, st.relation, st.value); if (m > best) { best = m; film = f; } }
+            if (best > 0) {
+              reached.set(n, s * best); L.edges.push([n, n]);
+              L.ev.set(n, { film, c: best, src: st.relation === "keyword" || best > V.factOf(film, st.relation, st.value) ? "keyword" : "fact" });
+            } else L.dropped.push(n);
+          }
+        }
+        nodes = reached;
+      }
+      L.nodes = nodes; layers.push(L);
+    }
+    if (layers.length) layers[layers.length - 1].nodes.delete(topic);
+    return layers;
+  }
+  function important(layers, targets) {
+    const marks = layers.map(() => new Set());
+    let wanted = new Set(targets);
+    for (let i = layers.length - 1; i >= 0; i--) {
+      const L = layers[i], all = [...L.nodes.keys(), ...L.dropped];
+      marks[i] = new Set(all.filter(n => wanted.has(n)));
+      wanted = new Set([...L.edges.filter(([, t]) => marks[i].has(t)).map(([s]) => s), ...L.dropped.filter(n => marks[i].has(n)), ...targets]);
+    }
+    return marks;
+  }
+  // A walk to draw: the steps, per step the entities on the way (marked) and its edges, the filter evidence, the answers.
+  function fromReplay(V, topic, steps, gold) {
+    const layers = replay(V, topic, steps), final = layers.length ? new Set(layers[layers.length - 1].nodes.keys()) : new Set();
+    const marks = important(layers, new Set([...final, ...gold]));
+    return { topic, final, steps: layers.map((L, i) => ({ step: L.step, marked: marks[i], reached: new Set(L.nodes.keys()), edges: L.edges, ev: L.ev,
+      dropped: L.dropped, n: L.nodes.size })) };
+  }
+  function fromStored(run) {
+    const steps = run.steps.map(s => ({ step: parseStep(s.text), reached: new Set(s.nodes.map(n => n[0])), marked: new Set([...s.nodes.filter(n => n[2]).map(n => n[0]),
+      ...s.dropped.filter(d => d[2]).map(d => d[0])]), edges: s.edges, ev: new Map(Object.entries(s.ev).map(([k, v]) => [Number(k), v])),
+      dropped: s.dropped.map(d => d[0]), n: s.n }));
+    return { topic: run.topic, final: new Set(run.final), steps };
+  }
+
+  // ---------- 3D scene ----------
+  const COLORS = { film: "#5B9DFF", person: "#E9B07C", genre: "#B794F6", concept: "#F6C445", keyword: "#8C96A8", entity: "#8C96A8" };
+  const LINK_COLORS = ["#E9B07C", "#5B9DFF", "#6FD3C1", "#B794F6", "#F6C445", "#8C96A8"]; // actor, director, writer, genre, plot, keyword
+  const OK = "#4FD69C", BAD = "#FF7A70", WARN = "#F2B65A", TOPIC = "#FFFFFF";
+  const rgba = (hex, a) => { const v = parseInt(hex.slice(1), 16); return `rgba(${v >> 16 & 255},${v >> 8 & 255},${v & 255},${a})`; };
+  const filmCount = id => (out.starred_in.get(id) || []).length + (out.directed.get(id) || []).length + (out.wrote.get(id) || []).length;
+  const baseVal = id => {
+    const k = N[id].k;
+    return k === "film" ? 5 : k === "genre" ? 7 : k === "concept" ? 1.5 + 0.25 * (filmsOfConcept.get(id) || []).length
+      : k === "keyword" ? 0.5 : 0.8 + 0.7 * Math.max(0, filmCount(id) - 1);
+  };
+  const state = { mode: "explore", graph: "enriched", layers: new Set(["film", "person", "genre", "concept"]), selected: null,
+    hl: null, hlLinks: new Set(), linkKind: new Map(), roles: new Map(), q: null, walkKey: null, onlyAsked: true, walks: null, linkIndex: new Map() };
+
+  const nodeColor = n => {
+    const role = state.roles.get(n.id);
+    if (role === "topic") return TOPIC;
+    if (role === "ok") return OK; if (role === "bad") return BAD; if (role === "lost") return WARN;
+    const c = COLORS[N[n.id].k] || COLORS.entity;
+    if (state.hl && !state.hl.has(n.id)) return rgba(c, 0.1);
+    return c;
+  };
+  const linkColor = l => {
+    const base = LINK_COLORS[l.t];
+    if (state.hlLinks.has(l)) { const k = state.linkKind.get(l); return k === "lost" ? WARN : k === "dead" ? "rgba(231,236,244,0.3)" : "#FFFFFF"; }
+    if (state.hl) return rgba(base, 0.04);
+    return rgba(base, l.t === 4 ? 0.12 + 0.45 * l.c : l.t === 5 ? 0.12 : 0.22);
+  };
+  const nodeVal = n => {
+    const role = state.roles.get(n.id);
+    return role === "topic" ? 14 : role === "ok" || role === "bad" || role === "lost" ? Math.max(6, baseVal(n.id)) : baseVal(n.id);
+  };
+  const tooltip = n => {
+    const d = N[n.id];
+    const extra = d.k === "concept" ? ` (${G.vocabulary[d.r].label})` : "";
+    return `<b>${html(d.l)}</b>${html(extra)} · ${KIND_PT[d.k] || d.k}`;
+  };
+
+  const scene = $("scene");
+  const Graph = new ForceGraph3D(scene, { controlType: "orbit" })
+    .backgroundColor("#0A0F1A").showNavInfo(false).nodeId("id").nodeRelSize(3).nodeResolution(10)
+    .nodeVal(nodeVal).nodeColor(nodeColor).nodeOpacity(1).nodeLabel(tooltip)
+    .linkColor(linkColor).linkOpacity(1).linkWidth(l => state.hlLinks.has(l) && state.linkKind.get(l) !== "dead" ? 1.3 : 0)
+    .enableNodeDrag(false).cooldownTicks(260).warmupTicks(20)
+    .onNodeClick(n => state.mode === "explore" ? select(n.id, true) : showEntity(n.id))
+    .onBackgroundClick(() => { if (state.mode === "explore") clearSelection(); })
+    .onNodeHover(n => { scene.style.cursor = n ? "pointer" : ""; });
+  Graph.d3Force("charge").strength(-26);
+  const resize = () => Graph.width(window.innerWidth).height(window.innerHeight);
+  window.addEventListener("resize", resize); resize();
+  const refresh = () => Graph.nodeColor(nodeColor).linkColor(linkColor).nodeVal(nodeVal).linkWidth(Graph.linkWidth());
+
+  // A force that keeps each entity on a sphere around the question's entity, one shell per step away from it.
+  function shells(radius) {
+    let nodes = [];
+    const force = alpha => {
+      for (const n of nodes) {
+        if (n.fx != null || n.ring == null) continue;
+        const r = Math.hypot(n.x, n.y, n.z) || 1e-3, k = (n.ring * radius - r) / r * alpha * 0.35;
+        n.vx += n.x * k; n.vy += n.y * k; n.vz += n.z * k;
+      }
+    };
+    force.initialize = list => { nodes = list; };
+    return force;
+  }
+
+  // Explore mode: every entity of the chosen layers, built once and reused so positions stay put.
+  const allNodes = new Map();
+  const nodeObj = id => { let o = allNodes.get(id); if (!o) allNodes.set(id, o = { id }); return o; };
+  const allLinks = {
+    edges: G.edges.map(([s, t, c]) => ({ source: s, target: t, t: c })),
+    facts: G.facts.map(([f, c, ri, conf]) => ({ source: f, target: c, t: 4, c: conf, r: PLOT[ri] })),
+    keywords: G.keywords.map(([f, k]) => ({ source: f, target: k, t: 5 })),
+  };
+  const endId = x => typeof x === "object" ? x.id : x;
+  function exploreData() {
+    const enriched = state.graph === "enriched", L = state.layers;
+    const shown = id => L.has(N[id].k);
+    const links = allLinks.edges.filter(l => shown(endId(l.source)) && shown(endId(l.target)));
+    if (enriched && L.has("concept")) links.push(...allLinks.facts.filter(l => shown(endId(l.source))));
+    if (L.has("keyword")) links.push(...allLinks.keywords.filter(l => shown(endId(l.source))));
+    const ids = new Set();
+    for (const id of N.keys()) {
+      const k = N[id].k;
+      if (!shown(id) || (k === "concept" && (!enriched || !filmsOfConcept.has(id))) || (k === "keyword" && !filmsOfKeyword.has(id))) continue;
+      if (k === "entity") continue;
+      ids.add(id);
+    }
+    return { nodes: [...ids].map(nodeObj), links: links.filter(l => ids.has(endId(l.source)) && ids.has(endId(l.target))) };
+  }
+  function indexLinks(links) {
+    state.linkIndex = new Map();
+    for (const l of links) {
+      const a = endId(l.source), b = endId(l.target);
+      state.linkIndex.set(`${Math.min(a, b)}-${Math.max(a, b)}-${l.t}`, l);
+    }
+  }
+  const linkBetween = (a, b, t) => state.linkIndex.get(`${Math.min(a, b)}-${Math.max(a, b)}-${t}`);
+
+  let fitted = false;
+  function showExplore() {
+    state.roles = new Map(); state.hl = null; state.hlLinks = new Set();
+    Graph.d3Force("shells", null);
+    for (const o of allNodes.values()) { o.fx = o.fy = o.fz = undefined; o.ring = undefined; }
+    const data = exploreData();
+    indexLinks(data.links);
+    Graph.graphData(data);
+    const films = data.nodes.filter(n => N[n.id].k === "film").length;
+    $("stats").textContent = `${data.nodes.length} entidades e ${data.links.length} ligações à vista (${films} filmes). ` +
+      (state.graph === "base" ? "O grafo base não tem factos do enredo." : "Cada valor do enredo liga aos filmes onde foi extraído; a ligação é mais forte quanto maior a confiança.");
+    if (!fitted) { fitted = true; Graph.onEngineStop(() => { if (state.mode === "explore" && !state.fittedOnce) { state.fittedOnce = true; Graph.zoomToFit(800, 40); } }); }
+    if (state.selected != null) select(state.selected, false); else { setLabels([]); renderRight(); }
+  }
+
+  // ---------- labels drawn over the scene ----------
+  const labelBox = $("labels");
+  let labels = [];
+  function setLabels(items) {
+    labelBox.textContent = "";
+    labels = items.slice(0, 45).map(({ id, text, cls }) => {
+      const el = document.createElement("div");
+      el.className = "lbl " + (cls || "");
+      el.textContent = text || N[id].l;
+      labelBox.appendChild(el);
+      return { id, el };
+    });
+  }
+  function drawLabels() {
+    if (labels.length) {
+      const cam = Graph.camera(), V3 = cam.position.constructor, dir = cam.getWorldDirection(new V3());
+      const byId = new Map(Graph.graphData().nodes.map(n => [n.id, n]));
+      for (const L of labels) {
+        const n = byId.get(L.id);
+        if (!n || n.x == null) { L.el.style.display = "none"; continue; }
+        const front = (n.x - cam.position.x) * dir.x + (n.y - cam.position.y) * dir.y + (n.z - cam.position.z) * dir.z > 0;
+        const p = Graph.graph2ScreenCoords(n.x, n.y, n.z);
+        L.el.style.display = front ? "" : "none";
+        L.el.style.transform = `translate(${p.x}px, ${p.y}px)`;
+      }
+    }
+    requestAnimationFrame(drawLabels);
+  }
+  requestAnimationFrame(drawLabels);
+
+  // Fly to an entity, far enough back to keep its neighbours on screen.
+  function flyTo(id, around) {
+    const byId = new Map(Graph.graphData().nodes.map(x => [x.id, x]));
+    const n = byId.get(id);
+    if (!n || n.x == null) return;
+    let spread = 0;
+    for (const m of around || []) { const o = byId.get(m); if (o && o.x != null) spread = Math.max(spread, Math.hypot(o.x - n.x, o.y - n.y, o.z - n.z)); }
+    const dist = Math.min(900, Math.max(140, spread * 2.4)), r = Math.hypot(n.x, n.y, n.z);
+    const to = r < 1 ? { x: 0, y: 0, z: dist } : { x: n.x * (1 + dist / r), y: n.y * (1 + dist / r), z: n.z * (1 + dist / r) };
+    Graph.cameraPosition(to, n, 1000);
+  }
+
+  // ---------- explore: one entity and its neighbours ----------
+  const neighbours = id => {
+    const set = new Set();
+    for (const l of Graph.graphData().links) { const a = endId(l.source), b = endId(l.target); if (a === id) set.add(b); if (b === id) set.add(a); }
+    return set;
+  };
+  function select(id, fly) {
+    state.selected = id;
+    const near = neighbours(id);
+    state.hl = new Set([id, ...near]);
+    state.hlLinks = new Set(Graph.graphData().links.filter(l => endId(l.source) === id || endId(l.target) === id));
+    state.roles = new Map();
+    refresh();
+    setLabels([{ id, cls: "sel" }, ...[...near].filter(n => N[n].k !== "keyword" || N[id].k === "keyword").sort((a, b) => baseVal(b) - baseVal(a)).map(n => ({ id: n, cls: N[n].k === "concept" ? "concept" : "" }))]);
+    renderEntity(id);
+    if (fly) flyTo(id, near);
+  }
+  function clearSelection() {
+    state.selected = null; state.hl = null; state.hlLinks = new Set(); refresh(); setLabels([]); renderRight();
+  }
+  const ent = id => `<button type="button" class="ent" data-id="${id}">${html(N[id].l)}</button>`;
+  const list = ids => ids.length ? ids.map(ent).join(", ") : "<span class='meta'>nenhum</span>";
+  function entityHtml(id) {
+    const d = N[id], parts = [`<div class="label">${KIND_PT[d.k] || d.k}</div><h2 class="qtext">${html(d.l)}</h2>`];
+    const sec = (title, body) => parts.push(`<div class="sec"><h3>${title}</h3>${body}</div>`);
+    if (d.k === "film") {
+      sec("Realização", list(out.directed_by.get(id) || []));
+      sec("Argumento", list(out.written_by.get(id) || []));
+      const cast = out.cast.get(id) || [];
+      sec(`Elenco (${cast.length})`, list(cast.slice(0, 14)) + (cast.length > 14 ? ` <span class="meta">e mais ${cast.length - 14}</span>` : ""));
+      sec("Géneros", list(out.genre.get(id) || []));
+      const rels = plot.get(id);
+      if (state.graph === "enriched") sec("Factos do enredo extraídos (confiança = amostras que concordam / 5)", rels ? [...rels].map(([rel, cs]) =>
+        `<div class="rel">${html(G.vocabulary[rel].label)}</div><div class="facts">` + [...cs].sort((a, b) => b[1] - a[1]).map(([c, conf]) =>
+          `<div>${ent(c)}<span class="bar"><i style="width:${conf * 100}%"></i></span><span class="k">${Math.round(conf * 5)}/5</span></div>`).join("") + "</div>").join("")
+        : "<span class='meta'>nenhum facto extraído</span>");
+      const kws = kwOf.get(id) || [];
+      sec(`Keywords do TMDB (${kws.length})`, `<div class="chips">${kws.map(k => `<span class="chip">${html(k)}</span>`).join("")}</div>`);
+    } else if (d.k === "person") {
+      for (const [title, rel] of [["Entrou em", "starred_in"], ["Realizou", "directed"], ["Escreveu", "wrote"]])
+        if ((out[rel].get(id) || []).length) sec(title, list(out[rel].get(id)));
+    } else if (d.k === "genre") {
+      const films = filmsOfGenre.get(id) || [];
+      sec(`Filmes (${films.length})`, list(films));
+    } else if (d.k === "concept") {
+      parts.push(`<p class="meta">Valor da relação <b>${html(G.vocabulary[d.r].label)}</b> (${d.r}) no vocabulário SKOS.</p>`);
+      const films = (filmsOfConcept.get(id) || []).slice().sort((a, b) => b[1] - a[1]);
+      sec(`Filmes com este facto (${films.length})`, films.length ? `<div class="facts">` + films.map(([f, conf]) =>
+        `<div>${ent(f)}<span class="bar"><i style="width:${conf * 100}%"></i></span><span class="k">${Math.round(conf * 5)}/5</span></div>`).join("") + "</div>"
+        : "<span class='meta'>o extrator nunca escolheu este valor</span>");
+    } else if (d.k === "keyword") {
+      sec("Filmes", list(filmsOfKeyword.get(id) || []));
+    }
+    return parts.join("");
+  }
+  function renderEntity(id) {
+    const right = $("right");
+    right.hidden = false;
+    right.innerHTML = entityHtml(id) + `<p class="meta" style="margin-top:12px">Clica noutra entidade, ou no fundo para limpar.</p>`;
+  }
+  function renderRight() {
+    const right = $("right");
+    if (state.mode === "explore") {
+      right.hidden = false;
+      right.innerHTML = `<div class="label">Como ler</div><h2 class="qtext">Cada ponto é uma entidade do grafo</h2>
+        <p class="meta">Filmes a azul, pessoas a areia, géneros a violeta e, no grafo enriquecido, os valores do enredo a amarelo:
+        cada um liga aos filmes onde o LLM o extraiu, mais forte quanto maior a confiança. As pessoas com mais filmes são maiores.</p>
+        <p class="meta">Procura uma entidade à esquerda ou clica num ponto. Em <b>Uma pergunta</b> vês todos os caminhos que o S3
+        podia escolher a partir da entidade da pergunta, e o que cada sistema escolheu.</p>`;
+    }
+  }
+  $("right").addEventListener("click", e => {
+    const b = e.target.closest("[data-id]");
+    if (b) { const id = Number(b.dataset.id); if (state.mode === "explore") { ensureVisible(id); select(id, true); } else showEntity(id); return; }
+    const w = e.target.closest("[data-walk]");
+    if (w) { pickWalk(w.dataset.walk); return; }
+  });
+  function ensureVisible(id) {
+    const k = N[id].k;
+    if (!state.layers.has(k)) {
+      state.layers.add(k);
+      document.querySelector(`[data-layer="${k}"]`).checked = true;
+      state.selected = id; showExplore();
+    }
+  }
+
+  // ---------- question mode ----------
+  const SYSTEMS = ["S3", "S3F", "S1", "S2", "GOLD"];
+  const SYS_PT = { S3: "S3", S3F: "S3F", S1: "S1", S2: "S2", GOLD: "Certo" };
+  function regionData(topic, enriched) {
+    const depth = new Map([[topic, 0]]);
+    let frontier = [topic];
+    for (let d = 1; d <= 3; d++) {
+      const next = [];
+      for (const n of frontier) {
+        if (N[n].k === "genre") continue;
+        for (const r of TRAV) for (const t of out[r].get(n) || []) if (!depth.has(t)) { depth.set(t, d); next.push(t); }
+      }
+      frontier = next;
+    }
+    if (enriched) for (const [id] of [...depth]) if (N[id].k === "film")
+      for (const cs of (plot.get(id) || new Map()).values()) for (const c of cs.keys()) if (!depth.has(c)) depth.set(c, 4);
+    const nodes = [...depth].map(([id, ring]) => {
+      const u = Math.random() * 2 - 1, phi = Math.random() * Math.PI * 2, r = ring * 70, s = Math.sqrt(1 - u * u);
+      return { id, ring, x: r * s * Math.cos(phi), y: r * s * Math.sin(phi), z: r * u };
+    });
+    const topicNode = nodes.find(n => n.id === topic); topicNode.fx = topicNode.fy = topicNode.fz = 0;
+    const links = G.edges.filter(([s, t]) => depth.has(s) && depth.has(t)).map(([s, t, c]) => ({ source: s, target: t, t: c }));
+    if (enriched) links.push(...G.facts.filter(([f, c]) => depth.has(f) && depth.has(c)).map(([f, c, ri, conf]) => ({ source: f, target: c, t: 4, c: conf, r: PLOT[ri] })));
+    return { nodes, links };
+  }
+  function questionTopic(q, graph) {
+    const run = q.runs[`S3/${graph}`] || q.runs[`S3F/${graph}`];
+    return run && run.topic != null ? run.topic : q.runs["GOLD/enriched"].topic;
+  }
+  function openQuestion(id, keepWalk) {
+    const q = byQ[id]; if (!q) return;
+    state.q = q;
+    if (location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
+    $("to2d").href = $("to2d").dataset.base + "#" + id;
+    for (const b of document.querySelectorAll(".qitem")) b.setAttribute("aria-current", b.dataset.q === id ? "true" : "false");
+    const V = VIEWS[state.graph], topic = questionTopic(q, state.graph);
+    state.topic = topic;
+    const gold = new Set(q.gold);
+    const t0 = performance.now();
+    const all = topic != null ? enumeratePaths(V, topic) : [];
+    for (const w of all) w.asked = endsAsAsked(V, w, q.q);
+    state.walks = all; state.walkMs = performance.now() - t0;
+    state.chosen = {};
+    for (const s of SYSTEMS) {
+      const run = q.runs[s === "GOLD" ? "GOLD/enriched" : `${s}/${state.graph}`];
+      if (run && run.walks && run.walks[0]) state.chosen[s] = { text: run.walks[0].text, run };
+    }
+    Graph.d3Force("shells", shells(70));
+    const data = topic != null ? regionData(topic, state.graph === "enriched") : { nodes: [], links: [] };
+    indexLinks(data.links);
+    state.roles = new Map(); state.hl = null; state.hlLinks = new Set();
+    Graph.graphData(data);
+    setTimeout(() => Graph.cameraPosition({ x: 0, y: 60, z: 520 }, { x: 0, y: 0, z: 0 }, 900), 50);
+    const first = keepWalk && state.walkKey ? state.walkKey : (state.chosen.S3 ? "sys:S3" : state.chosen.GOLD && state.graph === "enriched" ? "sys:GOLD" : null);
+    renderQuestion();
+    if (first) pickWalk(first); else { applyWalk(null); }
+  }
+  function walkFor(key) {
+    const q = state.q, gold = new Set(q.gold), V = VIEWS[state.graph];
+    if (key.startsWith("sys:")) {
+      const s = key.slice(4), c = state.chosen[s]; if (!c) return null;
+      if (s === "GOLD" && state.graph === "base")
+        return { ...fromReplay(V, state.topic, c.text.split(" > ").map(parseStep), gold), text: c.text, sys: s };
+      if (!c.run.steps) return { topic: state.topic, final: new Set(), steps: [], text: c.text, sys: s };
+      return { ...fromStored(c.run), text: c.text, sys: s };
+    }
+    const w = state.walks[Number(key.slice(2))];
+    return { ...fromReplay(V, state.topic, w.steps, gold), text: w.text };
+  }
+  function pickWalk(key) {
+    state.walkKey = key;
+    for (const b of document.querySelectorAll("[data-walk]")) b.setAttribute("aria-current", b.dataset.walk === key ? "true" : "false");
+    applyWalk(walkFor(key));
+  }
+  function applyWalk(walk) {
+    const q = state.q, gold = new Set(q.gold);
+    const inScene = new Set(Graph.graphData().nodes.map(n => n.id));
+    state.roles = new Map(); state.hlLinks = new Set(); state.linkKind = new Map();
+    const hl = new Set(state.topic != null ? [state.topic] : []);
+    const labelItems = [];
+    if (state.topic != null) { state.roles.set(state.topic, "topic"); labelItems.push({ id: state.topic, cls: "topic" }); }
+    if (walk) {
+      // Every entity the walk reaches is lit. Per step, the edges toward an answer the walk gives are white, those toward a
+      // gold answer a filter dropped are amber (the dashed edges of the 2D page), and dead branches are faint.
+      const toAnswers = walk.steps.map(() => new Set());
+      let want = new Set(walk.final);
+      for (let i = walk.steps.length - 1; i >= 0; i--) {
+        const s = walk.steps[i];
+        toAnswers[i] = new Set([...s.reached].filter(n => want.has(n)));
+        want = new Set(s.edges.filter(([, t]) => toAnswers[i].has(t)).map(([a]) => a));
+      }
+      const mark = (l, i, n) => {
+        if (!l) return;
+        state.hlLinks.add(l);
+        state.linkKind.set(l, toAnswers[i].has(n) ? "ans" : walk.steps[i].marked.has(n) ? "lost" : "dead");
+      };
+      let previous = new Set([walk.topic]);
+      walk.steps.forEach((s, i) => {
+        const st = s.step;
+        for (const n of s.reached) hl.add(n);
+        for (const n of s.marked) hl.add(n);
+        if (st.op === "follow") {
+          for (const [a, b] of s.edges) if (previous.has(a) && (s.reached.has(b) || s.marked.has(b))) mark(linkBetween(a, b, CODE[st.relation]), i, b);
+        } else if (st.op === "filter") {
+          const c = st.relation !== "keyword" && conceptOf[st.relation] ? conceptOf[st.relation].get(String(st.value).toLowerCase()) : null;
+          for (const [n, ev] of s.ev) {
+            const film = ev.film != null ? ev.film : n;
+            if (film !== n) { mark(linkBetween(n, film, CODE[st.via] ?? 0) || linkBetween(n, film, 1), i, n); if (inScene.has(film)) hl.add(film); }
+            if (ev.src === "fact" && c != null) { mark(linkBetween(film, c, 4), i, n); hl.add(film); }
+          }
+          if (c != null && inScene.has(c)) { hl.add(c); labelItems.push({ id: c, cls: "concept", text: `${st.value} (${st.relation})` }); }
+        }
+        previous = new Set([...s.reached, ...s.marked]);
+      });
+      for (const n of walk.final) { state.roles.set(n, gold.has(n) ? "ok" : "bad"); hl.add(n); labelItems.push({ id: n, cls: gold.has(n) ? "ok" : "bad", text: (gold.has(n) ? "★ " : "") + N[n].l }); }
+    }
+    for (const g of gold) if (!walk || !walk.final.has(g)) { if (inScene.has(g)) { state.roles.set(g, "lost"); hl.add(g); labelItems.push({ id: g, cls: "lost", text: "★ " + N[g].l }); } }
+    if (walk) for (const s of walk.steps) for (const n of s.marked) if (!state.roles.has(n) && N[n].k !== "concept") labelItems.push({ id: n });
+    state.hl = hl;
+    refresh();
+    setLabels(labelItems);
+    renderWalkSummary(walk);
+  }
+  function renderWalkSummary(walk) {
+    const box = $("walk-summary"); if (!box) return;
+    if (!walk) { box.innerHTML = `<span class="meta">Escolhe um caminho para o ver no grafo.</span>`; return; }
+    const gold = new Set(state.q.gold), final = [...walk.final];
+    const right = final.filter(n => gold.has(n)).length;
+    const lost = state.q.gold.filter(g => !walk.final.has(g));
+    box.innerHTML = `<div class="mono">${html(walk.text)}</div>
+      <div class="meta" style="margin-top:4px">${final.length} entidade${final.length === 1 ? "" : "s"} no fim · ${right} de ${gold.size} respostas certas</div>
+      <div class="chips">${final.slice(0, 16).map(n => `<span class="chip ${gold.has(n) ? "ok" : "bad"}">${gold.has(n) ? "✓ " : "✗ "}${html(N[n].l)}</span>`).join("")}
+      ${final.length > 16 ? `<span class="meta">e mais ${final.length - 16}</span>` : ""}
+      ${lost.map(g => `<span class="chip lost">★ ${html(N[g].l)} (não alcançada)</span>`).join("")}</div>`;
+  }
+  function renderQuestion() {
+    const q = state.q, right = $("right");
+    right.hidden = false;
+    const V = VIEWS[state.graph];
+    const shown = state.walks.map((w, i) => ({ w, i })).filter(({ w }) => !state.onlyAsked || w.asked);
+    const asked = state.walks.filter(w => w.asked).length;
+    const listed = state.onlyAsked && asked === 0 ? state.walks.map((w, i) => ({ w, i })) : shown;
+    // every walk a system chose gets its badge (S3 may choose a few; its trace follows the first)
+    const badgesFor = text => SYSTEMS.filter(s => state.chosen[s] && state.chosen[s].run.walks.some(w => w.text === text))
+      .map(s => `<span class="badge b-${s}">${SYS_PT[s]}</span>`).join("");
+    const groups = [1, 2, 3].map(len => ({ len, items: listed.filter(({ w }) => w.steps.length === len) })).filter(g => g.items.length);
+    const stored = (q.runs[`S3/${state.graph}`] || {}).count;
+    const sysRows = SYSTEMS.filter(s => state.chosen[s]).map(s => {
+      const c = state.chosen[s], f1 = c.run.f1 != null ? Math.round(c.run.f1 * 100) + "%" : "";
+      const note = s === "GOLD" && state.graph === "base" ? " (corrido no grafo base)" : "";
+      return `<button type="button" class="sysrow" data-walk="sys:${s}"><span><span class="badge b-${s}">${SYS_PT[s]}</span></span>
+        <span class="mono">${html(c.text)}${note}</span><span class="f1">${s === "GOLD" && state.graph === "base" ? "" : f1}</span></button>`;
+    }).join("");
+    right.innerHTML = `<div class="label">${q.id} · ${q.hops} passo${q.hops === 1 ? "" : "s"} · grafo ${state.graph === "enriched" ? "enriquecido" : "base"}</div>
+      <h2 class="qtext">${html(q.q)}</h2>
+      <div class="chips">${q.gold.map(g => `<span class="chip ok">★ ${ent(g)}</span>`).join("")}</div>
+      <div class="summary" id="walk-summary"></div>
+      <div class="sec"><h3>O caminho de cada sistema (F1)</h3>${sysRows || "<span class='meta'>sem caminhos guardados</span>"}</div>
+      <div class="sec"><h3>Todos os caminhos que existem a partir de ${state.topic != null ? html(N[state.topic].l) : "—"}</h3>
+        <p class="meta">${state.walks.length} caminhos de 1 a 3 passos, ${asked} acabam no tipo de entidade que a pergunta pede: é desta lista
+        que o S3 escolhe (e o S3F descodifica)${stored != null ? `; a corrida guardada tinha ${stored}` : ""}.</p>
+        <label class="check"><input type="checkbox" id="only-asked" ${state.onlyAsked ? "checked" : ""}> Só a lista do S3 (tipo de entidade pedido)</label>
+        <input type="search" id="wsearch" placeholder="Procurar nos caminhos (ex.: timePeriod)" aria-label="Procurar nos caminhos">
+        <div id="walklist">${groups.map(g => `<div class="rel" style="margin-top:8px">${g.len} passo${g.len === 1 ? "" : "s"} · ${g.items.length}</div>` +
+          g.items.map(({ w, i }) => `<button type="button" class="walk" data-walk="w:${i}" data-text="${html(w.text.toLowerCase())}"><span class="t">${badgesFor(w.text)}${html(w.text)}</span><span class="n">${w.reached.size}</span></button>`).join("")).join("")}</div>
+      </div>`;
+    $("only-asked").addEventListener("change", e => { state.onlyAsked = e.target.checked; renderQuestion(); if (state.walkKey) pickWalk(state.walkKey); });
+    $("wsearch").addEventListener("input", e => {
+      const s = e.target.value.toLowerCase().trim();
+      for (const b of document.querySelectorAll("#walklist .walk")) b.hidden = s && !b.dataset.text.includes(s);
+    });
+    for (const b of document.querySelectorAll("[data-walk]")) b.setAttribute("aria-current", b.dataset.walk === state.walkKey ? "true" : "false");
+  }
+  function showEntity(id) {
+    // in question mode a click names the entity in the summary box, without leaving the question
+    const box = $("walk-summary");
+    if (box) box.insertAdjacentHTML("afterbegin", `<div class="meta">${KIND_PT[N[id].k] || ""}: <b>${html(N[id].l)}</b></div>`);
+  }
+  function renderQList(filter) {
+    const f = (filter || "").toLowerCase().trim();
+    const items = Q.filter(q => !f || q.id.toLowerCase().includes(f) || q.q.toLowerCase().includes(f))
+      .sort((a, b) => (!!b.featured - !!a.featured) || a.id.localeCompare(b.id));
+    $("qlist").innerHTML = items.map(q => `<button type="button" class="qitem" data-q="${q.id}" aria-current="${state.q && state.q.id === q.id}">
+      <span class="id">${q.featured ? "★ " : ""}${q.id}</span><span>${html(q.q)}</span></button>`).join("");
+  }
+  $("qlist").addEventListener("click", e => { const b = e.target.closest("[data-q]"); if (b) { state.walkKey = null; openQuestion(b.dataset.q); } });
+  $("qsearch").addEventListener("input", e => renderQList(e.target.value));
+
+  // ---------- controls ----------
+  function setMode(mode) {
+    state.mode = mode;
+    for (const b of document.querySelectorAll("#mode button")) b.setAttribute("aria-pressed", b.dataset.mode === mode);
+    $("explore-controls").hidden = mode !== "explore";
+    $("question-controls").hidden = mode !== "question";
+    $("legend-q").hidden = mode !== "question";
+    if (mode === "explore") { history.replaceState(null, "", location.pathname + location.search); $("to2d").href = $("to2d").dataset.base; showExplore(); }
+    else { renderQList($("qsearch").value); openQuestion(state.q ? state.q.id : (location.hash.slice(1) in byQ ? location.hash.slice(1) : "M131"), false); }
+  }
+  $("to2d").dataset.base = $("to2d").getAttribute("href");
+  $("mode").addEventListener("click", e => { const b = e.target.closest("button"); if (b && b.dataset.mode !== state.mode) setMode(b.dataset.mode); });
+  $("graph").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b || b.dataset.graph === state.graph) return;
+    state.graph = b.dataset.graph;
+    for (const x of document.querySelectorAll("#graph button")) x.setAttribute("aria-pressed", x.dataset.graph === state.graph);
+    if (state.mode === "explore") showExplore(); else openQuestion(state.q.id, state.walkKey && state.walkKey.startsWith("sys:"));
+  });
+  for (const box of document.querySelectorAll("[data-layer]")) box.addEventListener("change", () => {
+    if (box.checked) state.layers.add(box.dataset.layer); else state.layers.delete(box.dataset.layer);
+    if (state.selected != null && !state.layers.has(N[state.selected].k)) state.selected = null;
+    showExplore();
+  });
+  const names = [];
+  for (const [id, d] of N.entries()) if (d.k !== "entity") names.push(`<option value="${html(d.l)}">${KIND_PT[d.k]}</option>`);
+  $("names").innerHTML = names.join("");
+  $("search").addEventListener("change", e => {
+    const v = e.target.value.trim().toLowerCase(); if (!v) return;
+    const order = ["film", "person", "genre", "concept", "keyword"];
+    const hits = [...N.entries()].filter(([, d]) => order.includes(d.k) && d.l.toLowerCase() === v);
+    const hit = hits.sort((a, b) => order.indexOf(a[1].k) - order.indexOf(b[1].k))[0]
+      || [...N.entries()].find(([, d]) => order.includes(d.k) && d.l.toLowerCase().includes(v));
+    if (hit) { ensureVisible(hit[0]); select(hit[0], true); }
+  });
+  $("toggle").addEventListener("click", () => document.body.classList.toggle("collapsed"));
+
+  // a check that the page lists the same walks as S3 did: compare with the counts stored in the runs
+  window.checkWalkCounts = () => {
+    const rows = [];
+    for (const q of Q) for (const graph of ["base", "enriched"]) {
+      const run = q.runs[`S3/${graph}`]; if (!run || run.topic == null) continue;
+      const V = VIEWS[graph], all = enumeratePaths(V, run.topic), asked = all.filter(w => endsAsAsked(V, w, q.q)).length;
+      rows.push({ id: q.id, graph, page: asked || all.length, stored: run.count });
+    }
+    const same = rows.filter(r => r.page === r.stored).length;
+    return { checked: rows.length, same, differ: rows.filter(r => r.page !== r.stored).slice(0, 10) };
+  };
+
+  window.addEventListener("hashchange", () => {
+    const id = location.hash.slice(1);
+    if (!(id in byQ) || (state.q && state.q.id === id && state.mode === "question")) return;
+    state.q = byQ[id]; state.walkKey = null;
+    if (state.mode === "question") { renderQList($("qsearch").value); openQuestion(id); } else setMode("question");
+  });
+
+  status.hidden = true;
+  const start = location.hash.slice(1);
+  if (start in byQ) { state.q = byQ[start]; setMode("question"); } else showExplore();
+})();
+</script>
+</body>
+</html>

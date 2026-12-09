@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--content-->
+<title>Caminhos no grafo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --bg: #FBFBF8; --surface: #FFFFFF; --surface2: #EEF1F5; --ink: #14213D; --muted: #5B6478; --line: #D5DAE3;
+  --accent: #1a5fb4; --ok: #1E7F4F; --ok-bg: #E3F3EA; --bad: #B3261E; --bad-bg: #FBE7E5; --warn: #A15C00; --warn-bg: #FFF1D6;
+  --film: #E8EEF8; --person: #F3ECE2; --genre: #ECE8F3; --edge: #A9B2C3; --edge-strong: #14213D;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s3f: #f2a600; --gold: #8a6d00;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #10141C; --surface: #171D28; --surface2: #202838; --ink: #E7ECF4; --muted: #9AA4B8; --line: #2E3748;
+  --accent: #7FB0F0; --ok: #5FD198; --ok-bg: #173226; --bad: #F08A80; --bad-bg: #3A1D1B; --warn: #F2B65A; --warn-bg: #3A2C12;
+  --film: #1E2A3E; --person: #33291F; --genre: #2A2438; --edge: #4A5568; --edge-strong: #E7ECF4; --gold: #F2C94C; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #10141C; --surface: #171D28; --surface2: #202838; --ink: #E7ECF4; --muted: #9AA4B8; --line: #2E3748;
+  --accent: #7FB0F0; --ok: #5FD198; --ok-bg: #173226; --bad: #F08A80; --bad-bg: #3A1D1B; --warn: #F2B65A; --warn-bg: #3A2C12;
+  --film: #1E2A3E; --person: #33291F; --genre: #2A2438; --edge: #4A5568; --edge-strong: #E7ECF4; --gold: #F2C94C; color-scheme: dark }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.5 Inter, "Segoe UI", system-ui, sans-serif; }
+.wrap { max-width: 1440px; margin: 0 auto; padding-block: 20px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: "Space Grotesk", Inter, system-ui, sans-serif; text-wrap: balance; margin: 0; }
+h1 { font-size: 26px; font-weight: 600; }
+.lede { color: var(--muted); max-width: 72ch; margin: 4px 0 18px; }
+.lede a { color: var(--accent); font-weight: 500; }
+.mono { font-family: "JetBrains Mono", Consolas, monospace; font-size: 12px; }
+.layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 20px; align-items: start; }
+.list { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px; position: sticky; top: 12px;
+  max-height: calc(100vh - 24px); overflow: auto; min-width: 0; }
+.list input, .list select { width: 100%; font: inherit; color: var(--ink); background: var(--surface2); border: 1px solid var(--line);
+  border-radius: 6px; padding: 6px 8px; margin-bottom: 6px; }
+.list h3 { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 10px 4px 4px; font-family: Inter, sans-serif; }
+.qitem { display: grid; grid-template-columns: 10px 44px minmax(0, 1fr); gap: 6px; align-items: start; width: 100%; text-align: left;
+  border: 0; background: none; color: inherit; font: inherit; font-size: 12.5px; padding: 5px 6px; border-radius: 6px; cursor: pointer; }
+.qitem:hover { background: var(--surface2); }
+.qitem[aria-current="true"] { background: var(--surface2); box-shadow: inset 3px 0 0 var(--accent); }
+.qitem .id { color: var(--muted); font-family: "JetBrains Mono", monospace; font-size: 11px; padding-top: 1px; }
+.dot { width: 9px; height: 9px; border-radius: 50%; margin-top: 5px; background: var(--line); }
+.dot.ok { background: var(--ok); } .dot.part { background: var(--warn); } .dot.bad { background: var(--bad); }
+main { min-width: 0; }
+@media (max-width: 900px) { .layout { grid-template-columns: minmax(0, 1fr); } .list { position: static; max-height: 300px; } }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin-bottom: 14px; min-width: 0; }
+.qmeta { color: var(--muted); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+.qtext { font-family: "Space Grotesk", Inter, sans-serif; font-size: 22px; font-weight: 500; margin: 4px 0 10px; text-wrap: balance; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); background: var(--surface2); border-radius: 999px; padding: 2px 10px; font-size: 12.5px; }
+.chip.gold { border-color: var(--gold); }
+.chip.ok { background: var(--ok-bg); border-color: var(--ok); } .chip.bad { background: var(--bad-bg); border-color: var(--bad); }
+.chip.warn { background: var(--warn-bg); border-color: var(--warn); }
+.featured { background: var(--warn-bg); border-left: 3px solid var(--warn); padding: 8px 12px; border-radius: 6px; margin-top: 10px; }
+.controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 14px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; flex-wrap: wrap; }
+.seg button { font: inherit; border: 0; background: var(--surface); color: var(--ink); padding: 7px 12px; cursor: pointer; border-right: 1px solid var(--line); }
+.seg button:last-child { border-right: 0; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.seg button:disabled { opacity: .45; cursor: default; }
+.seg .f1 { font-size: 11px; opacity: .75; margin-left: 4px; }
+.sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; vertical-align: 0; }
+.choice ol { margin: 6px 0 0; padding-left: 22px; }
+.choice li { margin: 2px 0; }
+.choice li.first { font-weight: 600; }
+.prob { display: inline-block; min-width: 54px; text-align: right; margin-right: 8px; color: var(--muted); }
+.summary { font-size: 15px; max-width: 90ch; }
+.diagram { overflow-x: auto; padding: 4px 0 6px; }
+.diagram svg { display: block; }
+.diagram text { font-family: Inter, "Segoe UI", sans-serif; fill: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: 12px; margin-top: 8px; }
+.legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -2px;
+  border: 2px solid var(--line); background: var(--surface); }
+.legend .l-ok::before { border-color: var(--ok); background: var(--ok-bg); }
+.legend .l-bad::before { border-color: var(--bad); background: var(--bad-bg); }
+.legend .l-lost::before { border-color: var(--warn); border-style: dashed; background: var(--warn-bg); }
+.legend .l-note::before { display: none; }
+.legend .l-gold::before { content: "★"; border: 0; width: auto; height: auto; color: var(--gold); background: none; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; color: var(--muted); font-size: 12px; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.abstain td { opacity: .4; text-decoration: line-through; }
+.slider { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 4px 0 10px; }
+.slider input { width: 200px; max-width: 100%; }
+.cols2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.muted { color: var(--muted); }
+.ok-t { color: var(--ok); font-weight: 600; } .bad-t { color: var(--bad); font-weight: 600; }
+.empty { color: var(--muted); padding: 18px 0; }
+footer { color: var(--muted); font-size: 12px; margin-top: 18px; max-width: 100ch; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Caminhos no grafo</h1>
+  <p class="lede">Como cada sistema chegou à resposta: o caminho que escolheu, repetido passo a passo no grafo de filmes.
+  São as 150 perguntas mistas do teste. Os caminhos vêm das corridas guardadas, nada é perguntado de novo ao LLM, e cada
+  caminho repetido dá exatamente as respostas da corrida. Para ver todos os caminhos que o S3 podia escolher, e navegar
+  pelo grafo inteiro, abre esta pergunta <a id="to3d" href="grafo3d.html">em 3D</a>.</p>
+  <div class="layout">
+    <nav class="list" aria-label="Perguntas">
+      <input id="search" type="search" placeholder="Procurar pergunta, filme ou pessoa" aria-label="Procurar">
+      <select id="outcome" aria-label="Filtrar por resultado">
+        <option value="all">Todas as perguntas</option>
+        <option value="ok">Certas (F1 = 1) no sistema escolhido</option>
+        <option value="part">Parciais</option>
+        <option value="bad">Erradas (F1 = 0)</option>
+      </select>
+      <div id="qlist"></div>
+    </nav>
+    <main>
+      <div class="card" id="qcard"></div>
+      <div class="controls">
+        <div class="seg" id="systems" role="group" aria-label="Sistema"></div>
+        <div class="seg" id="graphs" role="group" aria-label="Grafo"></div>
+      </div>
+      <div class="card choice" id="choice"></div>
+      <div class="card">
+        <p class="summary" id="summary"></p>
+        <div class="diagram" id="diagram"></div>
+        <div class="legend">
+          <span class="l-ok">resposta certa</span><span class="l-bad">resposta errada</span>
+          <span class="l-lost">resposta certa eliminada neste passo</span><span class="l-gold">resposta certa (gold)</span>
+          <span class="l-note">o número à direita de um nó é a confiança do facto do enredo que o deixou passar (kw: uma keyword do TMDB)</span>
+        </div>
+      </div>
+      <div class="cols2">
+        <div class="card" id="answers"></div>
+        <div class="card" id="nograph"></div>
+      </div>
+      <footer>Gerado por <span class="mono">src/p10_qa/walk_traces.py</span> a partir de <span class="mono">data/qa/runs</span>.
+      O caminho certo (gold) é corrido no grafo enriquecido; as respostas certas das perguntas mistas vêm da anotação de
+      referência feita pelo Claude, e não do extrator. O S2 corre sem as opções afinadas no desenvolvimento, como no teste.</footer>
+    </main>
+  </div>
+</div>
+<script src="caminhos_data.js"></script>
+<script>
+(async function () {
+  let D = window.WALKS;
+  if (!D) {
+    try { D = await (await fetch("walks.json")).json(); } catch (e) { D = null; }
+  }
+  if (!D) { document.getElementById("qcard").textContent = "Não encontrei os dados (caminhos_data.js). Corra src/p10_qa/walk_traces.py."; return; }
+  const N = D.nodes, Q = D.questions, byId = Object.fromEntries(Q.map(q => [q.id, q]));
+  const SYS = [["S3", "S3: o LLM escolhe entre caminhos que existem", "--s3"], ["S3F", "S3F: modelo afinado de 0.5B", "--s3f"],
+               ["S1", "S1: plano numa chamada", "--s1"], ["S2", "S2: agente passo a passo", "--s2"], ["GOLD", "Caminho certo", "--gold"]];
+  const REL = { starred_in: "entrou em", cast: "elenco", directed: "realizou", directed_by: "realizado por", wrote: "escreveu",
+                written_by: "escrito por", genre: "género" };
+  const PLOT = { protagonistOccupation: "profissão do protagonista", protagonistGoal: "objetivo do protagonista",
+                 protagonistAgeGroup: "idade do protagonista", antagonistType: "tipo de antagonista", settingEnvironment: "ambiente",
+                 narrativeLocation: "local da ação", timePeriod: "época", theme: "tema", plotEvent: "acontecimento", keyword: "keyword do TMDB" };
+  const KIND = { film: "filme", person: "pessoa", genre: "género" };
+  const state = { qid: Q[0].id, sys: "S3", graph: "enriched", t: 0 };
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const lab = i => N[i] ? N[i].l : "?";
+  const runKey = () => state.sys === "GOLD" ? "GOLD/enriched" : `${state.sys}/${state.graph}`;
+  const pct = x => `${Math.round(100 * x)}%`;
+
+  function gloss(text) {
+    let m = /^follow (\S+)$/.exec(text);
+    if (m) return `segue «${REL[m[1]] || m[1]}»`;
+    m = /^filter (\S+) = (.*?)(?: via (\S+))?$/.exec(text);
+    if (m) return `${m[1] === "keyword" ? "keyword contém" : (PLOT[m[1]] || m[1]) + " ="} «${m[2]}»` + (m[3] ? `, nos filmes que ${m[3] === "starred_in" ? "a pessoa entrou" : m[3] === "directed" ? "realizou" : REL[m[3]] || m[3]}` : "");
+    m = /^exclude (.*)$/.exec(text);
+    if (m) return `exclui o que se alcança por ${m[1].split(" > ").map(r => "«" + (REL[r] || r) + "»").join(" → ")}`;
+    return text;
+  }
+  function f1class(f) { return f == null ? "" : f >= 1 ? "ok" : f > 0 ? "part" : "bad"; }
+
+  // ---------------------------------------------------------------- question list
+  function renderList() {
+    const term = document.getElementById("search").value.trim().toLowerCase();
+    const outcome = document.getElementById("outcome").value;
+    const key = runKey();
+    const match = q => {
+      if (term && !(q.q.toLowerCase().includes(term) || q.id.toLowerCase().includes(term))) return false;
+      if (outcome === "all") return true;
+      const r = q.runs[key];
+      return r && f1class(r.f1) === outcome;
+    };
+    const item = q => {
+      const r = q.runs[key];
+      return `<button class="qitem" data-id="${q.id}" aria-current="${q.id === state.qid}"><span class="dot ${f1class(r && r.f1)}"></span>` +
+             `<span class="id">${q.id}</span><span>${esc(q.q)}</span></button>`;
+    };
+    const featured = Q.filter(q => q.featured && match(q));
+    const rest = Q.filter(q => match(q));
+    document.getElementById("qlist").innerHTML =
+      (featured.length ? `<h3>Em destaque</h3>${featured.map(item).join("")}` : "") +
+      `<h3>Todas (${rest.length})</h3>${rest.map(item).join("")}`;
+  }
+
+  // ---------------------------------------------------------------- question header and controls
+  function renderHead(q) {
+    const gold = new Set(q.gold);
+    document.getElementById("qcard").innerHTML =
+      `<div class="qmeta"><span class="mono">${q.id}</span><span>${q.hops} saltos</span><span>modelo ${esc(q.template)}</span>` +
+      `<span>filtro do enredo: ${esc(PLOT[q.plot.relation] || q.plot.relation)} = ${esc(q.plot.value)}</span>` +
+      (q.kw ? `<span>as keywords do TMDB também respondem</span>` : "") + `</div>` +
+      `<p class="qtext">${esc(q.q)}</p>` +
+      `<div class="chips"><span class="muted" style="margin-right:4px">Resposta certa:</span>${[...gold].map(i => `<span class="chip gold">★ ${esc(lab(i))}</span>`).join("")}</div>` +
+      (q.featured ? `<div class="featured"><b>Porque está em destaque:</b> ${esc(q.featured)}</div>` : "");
+    document.getElementById("systems").innerHTML = SYS.map(([id, name, colour]) => {
+      const r = q.runs[id === "GOLD" ? "GOLD/enriched" : `${id}/${state.graph}`];
+      return `<button data-sys="${id}" aria-pressed="${state.sys === id}" title="${esc(name)}"><span class="sw" style="background:var(${colour})"></span>${id === "GOLD" ? "Caminho certo" : id}` +
+             (r ? `<span class="f1">F1 ${pct(r.f1)}</span>` : "") + `</button>`;
+    }).join("");
+    document.getElementById("graphs").innerHTML = ["enriched", "base"].map(g =>
+      `<button data-graph="${g}" aria-pressed="${state.graph === g}" ${state.sys === "GOLD" ? "disabled" : ""}>${g === "enriched" ? "Grafo enriquecido" : "Grafo base (sem factos do enredo)"}</button>`).join("");
+  }
+
+  // ---------------------------------------------------------------- how the walk was chosen
+  function renderChoice(q, r) {
+    const el = document.getElementById("choice");
+    if (!r) { el.innerHTML = `<p class="empty">Este sistema não correu esta pergunta neste grafo.</p>`; return; }
+    const topic = r.topic != null ? `<b>${esc(lab(r.topic))}</b>` : "nenhuma";
+    let html = `<h3>Como escolheu o caminho</h3>`;
+    const walks = (r.walks || []).map(w => w.text);
+    if (state.sys === "S3") {
+      html += `<p>A entidade da pergunta, encontrada só no texto, é ${topic}. A partir dela existem ${r.count ?? "?"} caminhos no grafo; o LLM (Qwen2.5 7B) recebeu-os todos numa lista fechada e escolheu ${walks.length}. O S3 responde com tudo o que o primeiro alcança.</p>`;
+      html += walks.length ? `<ol>${walks.map((w, i) => `<li class="${i ? "" : "first"}"><span class="mono">${esc(w)}</span> <span class="muted">— ${esc(w.split(" > ").map(gloss).join(" → "))}</span></li>`).join("")}</ol>` : "";
+    } else if (state.sys === "S3F") {
+      html += `<p>A entidade da pergunta é ${topic}. Dos ${r.count ?? "?"} caminhos que existem, o modelo afinado (Qwen2-0.5B com LoRA) escreve o caminho com descodificação restrita a essa lista; estes são os 5 feixes, com a probabilidade de cada um. Nenhuma chamada ao LLM partilhado.</p>`;
+      html += `<ol>${(r.walks || []).map((w, i) => `<li class="${i ? "" : "first"}"><span class="prob">${w.p != null ? (100 * w.p).toFixed(w.p > 0.001 ? 1 : 3) + "%" : ""}</span><span class="mono">${esc(w.text)}</span></li>`).join("")}</ol>`;
+    } else if (state.sys === "S1") {
+      html += `<p>A entidade da pergunta é ${topic}. Numa só chamada, o LLM escreveu o plano inteiro, que depois corre no grafo (é o mesmo que uma consulta SPARQL).</p>`;
+      if (r.planned) html += `<p class="muted">Plano escrito pelo LLM: <span class="mono">${esc(r.planned)}</span>; uma relação seguida no sentido errado foi corrigida antes de correr.</p>`;
+      html += walks.length ? `<p>Plano corrido: <span class="mono">${esc(walks[0])}</span></p>` : `<p class="empty">O plano não deu nenhum passo que o grafo possa correr.</p>`;
+    } else if (state.sys === "S2") {
+      html += `<p>A entidade da pergunta é ${topic}. O agente dividiu a pergunta em sub-objetivos e depois escolheu uma ação de cada vez (${r.calls ?? "?"} chamadas ao LLM). Becos sem saída são desfeitos.</p>`;
+      if ((r.objectives || []).length) html += `<ol>${r.objectives.map(o => `<li>${esc(o)}</li>`).join("")}</ol>`;
+      html += walks.length ? `<p>Passos que ficaram aplicados: <span class="mono">${esc(walks[0])}</span></p>` : "";
+    } else {
+      html += `<p>O caminho que define a resposta certa, a partir de ${topic}, corrido no grafo enriquecido: é o «oráculo» da análise de erros. Mesmo este caminho falha quando o extrator não encontrou um facto, porque as respostas certas vêm da anotação de referência e não do grafo.</p>`;
+      html += `<p><span class="mono">${esc(walks[0] || "")}</span></p>`;
+    }
+    el.innerHTML = html;
+  }
+
+  // ---------------------------------------------------------------- the diagram
+  function renderDiagram(q, r) {
+    const box = document.getElementById("diagram"), summary = document.getElementById("summary");
+    if (!r || !r.steps) {
+      box.innerHTML = "";
+      summary.innerHTML = !r ? "" : r.topic == null ? "O sistema não encontrou a entidade da pergunta no texto, por isso não andou no grafo." :
+        "O sistema não deu nenhum passo que o grafo possa correr.";
+      return;
+    }
+    const gold = new Set(q.gold), answers = new Map(r.answers.map(([i, s, c]) => [i, { s, c }]));
+    const count = r.steps.length + 1, G = 60, H = 26, GAP = 6, TOP = 58;
+    const W = Math.max(160, Math.min(230, Math.floor(((box.clientWidth || 1000) - (count - 1) * G) / count)));
+    const fit = Math.floor((W - 16) / 7), headFit = Math.floor(W / 6.6);
+    const cols = [{ head: "", sub: "entidade da pergunta", nodes: [[r.topic, 1, true]], dropped: [], n: 1, dn: 0, ev: {}, op: "start" }]
+      .concat(r.steps.map(s => ({ head: s.text, sub: gloss(s.text), nodes: s.nodes, dropped: s.dropped, n: s.n, dn: s.dn, ev: s.ev, op: s.op, edges: s.edges })));
+    const lostAt = new Map(r.lost.filter(l => l[1] != null).map(([i, w]) => [i, w + 1]));
+    const pos = cols.map(() => new Map());
+    let height = 0;
+    const parts = [];
+    cols.forEach((col, ci) => {
+      const x = ci * (W + G);
+      let y = TOP;
+      const last = ci === cols.length - 1;
+      parts.push(`<text x="${x}" y="16" font-size="12.5" font-weight="600">${ci === 0 ? "início" : "passo " + ci}<tspan fill="var(--muted)" font-weight="400"> · ${col.n} ${col.n === 1 ? "entidade" : "entidades"}</tspan></text>`);
+      parts.push(`<text x="${x}" y="33" font-size="11" class="mono" fill="var(--muted)">${esc(trim(col.head, headFit))}<title>${esc(col.head)}</title></text>`);
+      parts.push(`<text x="${x}" y="48" font-size="11" fill="var(--muted)">${esc(trim(col.sub, headFit))}<title>${esc(col.sub)}</title></text>`);
+      col.nodes.forEach(([id, score, mark]) => {
+        pos[ci].set(id, y + H / 2);
+        const ans = last ? answers.get(id) : null;
+        const fill = ans ? (ans.c ? "var(--ok-bg)" : "var(--bad-bg)") : `var(--${(N[id] || {}).k === "person" ? "person" : (N[id] || {}).k === "genre" ? "genre" : "film"})`;
+        const stroke = ans ? (ans.c ? "var(--ok)" : "var(--bad)") : mark ? "var(--edge-strong)" : "var(--line)";
+        const ev = col.ev[id];
+        const badge = ev ? `${ev.src === "keyword" ? "kw " : ""}${ev.c.toFixed(1)}` : "";
+        const tip = `${lab(id)} (${KIND[(N[id] || {}).k] || "entidade"})` + (ev ? ` — passou com ${ev.src === "keyword" ? "uma keyword do TMDB" : "um facto do enredo"} de confiança ${ev.c}` + (ev.film != null ? `, pelo filme ${lab(ev.film)}` : "") : "") +
+                    (last && ans ? ` — resposta ${ans.c ? "certa" : "errada"}, pontuação ${ans.s}` : "");
+        parts.push(`<g><title>${esc(tip)}</title><rect x="${x}" y="${y}" width="${W}" height="${H}" rx="6" fill="${fill}" stroke="${stroke}" stroke-width="${ans || mark ? 1.6 : 1}"/>` +
+          `<text x="${x + 8}" y="${y + 17}" font-size="12">${gold.has(id) ? '<tspan fill="var(--gold)">★ </tspan>' : ""}${esc(trim(lab(id), badge ? fit - 5 : fit))}</text>` +
+          (badge ? `<text x="${x + W - 7}" y="${y + 17}" font-size="11" text-anchor="end" fill="var(--muted)">${badge}</text>` : "") + `</g>`);
+        y += H + GAP;
+      });
+      if (col.n > col.nodes.length) { parts.push(`<text x="${x + 8}" y="${y + 13}" font-size="11.5" fill="var(--muted)">+ ${col.n - col.nodes.length} não mostradas</text>`); y += 22; }
+      if (col.dn) {
+        y += 6;
+        parts.push(`<line x1="${x}" x2="${x + W}" y1="${y}" y2="${y}" stroke="var(--line)" stroke-dasharray="4 3"/>`);
+        parts.push(`<text x="${x}" y="${y + 15}" font-size="11" fill="var(--muted)">${col.op === "exclude" ? "excluídas" : "eliminadas pelo filtro"}: ${col.dn}</text>`);
+        y += 22;
+        col.dropped.forEach(([id, info]) => {
+          const lost = lostAt.get(id) === ci;
+          const why = info.excl ? "excluída pelo passo" : info.has ? (info.has.length ? "o extrator deu: " + info.has.map(([v, c]) => `${v} (${c})`).join(", ") : "o extrator não deu nenhum valor desta relação") :
+                      info.films != null ? (info.films === 1 ? "o filme não tem este valor" : `nenhum dos ${info.films} filmes tem este valor`) : "";
+          parts.push(`<g opacity="${lost ? 1 : 0.55}"><title>${esc(lab(id) + (lost ? " — resposta certa perdida aqui. " : " — ") + why)}</title>` +
+            `<rect x="${x}" y="${y}" width="${W}" height="${H - 4}" rx="5" fill="${lost ? "var(--warn-bg)" : "none"}" stroke="${lost ? "var(--warn)" : "var(--line)"}" stroke-dasharray="${lost ? "5 3" : "3 3"}"/>` +
+            `<text x="${x + 8}" y="${y + 15}" font-size="11.5" ${lost ? "" : 'text-decoration="line-through"'}>${gold.has(id) ? '<tspan fill="var(--gold)">★ </tspan>' : ""}${esc(trim(lab(id), fit))}</text></g>`);
+          y += H - 4 + 4;
+        });
+        if (col.dn > col.dropped.length) { parts.push(`<text x="${x + 8}" y="${y + 12}" font-size="11" fill="var(--muted)">+ ${col.dn - col.dropped.length}</text>`); y += 18; }
+      }
+      height = Math.max(height, y);
+    });
+    const edges = [];
+    cols.forEach((col, ci) => {
+      if (!ci) return;
+      const x1 = (ci - 1) * (W + G) + W, x2 = ci * (W + G);
+      (col.edges || []).forEach(([s, t]) => {
+        const y1 = pos[ci - 1].get(s), y2 = pos[ci].get(t);
+        if (y1 == null || y2 == null) return;
+        const strong = (cols[ci].nodes.find(n => n[0] === t) || [])[2];
+        edges.push(`<path d="M${x1} ${y1} C${x1 + G / 2} ${y1} ${x2 - G / 2} ${y2} ${x2} ${y2}" fill="none" stroke="${strong ? "var(--edge-strong)" : "var(--edge)"}" stroke-width="${strong ? 1.4 : 0.8}" opacity="${strong ? 0.8 : 0.5}"/>`);
+      });
+    });
+    const width = cols.length * (W + G) - G;
+    box.innerHTML = `<svg width="${width}" height="${height + 6}" viewBox="0 0 ${width} ${height + 6}" role="img" aria-label="Caminho de ${esc(state.sys)} no grafo para a pergunta ${q.id}">${edges.join("")}${parts.join("")}</svg>`;
+    summary.innerHTML = sentence(q, r);
+  }
+  function why(step, id) {
+    const hit = (step.dropped || []).find(d => d[0] === id);
+    const info = hit ? hit[1] : {};
+    if (info.has) return info.has.length ? `: o extrator deu-lhe ${info.has.map(([v, c]) => `«${esc(v)}» (${c})`).join(", ")}` : ": o extrator não lhe deu nenhum valor desta relação";
+    if (info.films > 1) return `: nenhum dos seus ${info.films} filmes tem esse valor`;
+    return "";
+  }
+  function trim(s, n) { s = String(s); return s.length > n ? s.slice(0, n - 1) + "…" : s; }
+
+  function sentence(q, r) {
+    const name = state.sys === "GOLD" ? "O caminho certo" : state.sys;
+    const right = r.answers.filter(a => a[2]), wrong = r.answers.filter(a => !a[2]);
+    let s = `<b>${name}</b> partiu de <b>${esc(lab(r.topic))}</b>, deu ${r.steps.length} ${r.steps.length === 1 ? "passo" : "passos"} e respondeu com ${r.answers.length} ${r.answers.length === 1 ? "entidade" : "entidades"}: ` +
+            `<span class="ok-t">${right.length} ${right.length === 1 ? "certa" : "certas"}</span> de ${q.gold.length}`;
+    if (wrong.length) s += `, <span class="bad-t">${wrong.length} a mais</span> (${wrong.slice(0, 3).map(([i, sc]) => `${esc(lab(i))}, ${sc.toFixed(2)}`).join("; ")}${wrong.length > 3 ? "; …" : ""})`;
+    s += `. F1 ${pct(r.f1)}.`;
+    const lost = r.lost || [];
+    if (lost.length) s += " " + lost.map(([i, w]) => `${esc(lab(i))} perdeu-se ${w != null ? `no passo ${w + 1} (${esc(gloss(r.steps[w].text))})${why(r.steps[w], i)}` : "porque o caminho nunca lá chega"}`).join("; ") + ".";
+    return s;
+  }
+
+  // ---------------------------------------------------------------- answers, threshold and the systems without a graph
+  function renderAnswers(q, r) {
+    const el = document.getElementById("answers");
+    if (!r) { el.innerHTML = ""; return; }
+    const kept = r.answers.filter(a => a[1] >= state.t), keptRight = kept.filter(a => a[2]).length;
+    el.innerHTML = `<h3>Respostas e abstenção</h3>
+      <p class="muted">Pontuação = relevância do caminho × produto das confianças dos factos do enredo no caminho. Abaixo do limiar o sistema não responde (H3).</p>
+      <div class="slider"><label for="thr">Limiar</label><input id="thr" type="range" min="0" max="1" step="0.2" value="${state.t}"><b>${state.t.toFixed(1)}</b>
+      <span class="muted">mantém ${kept.length} de ${r.answers.length}${kept.length ? `, ${keptRight} ${keptRight === 1 ? "certa" : "certas"} (${pct(keptRight / kept.length)})` : ""}</span></div>
+      ${r.answers.length ? `<table><thead><tr><th>Resposta</th><th class="num">Pontuação</th><th>Gold</th></tr></thead><tbody>${r.answers.map(([i, s, c]) =>
+        `<tr class="${s < state.t ? "abstain" : ""}"><td>${esc(lab(i))}</td><td class="num">${s.toFixed(2)}</td><td>${c ? '<span class="ok-t">certa</span>' : '<span class="bad-t">errada</span>'}</td></tr>`).join("")}</tbody></table>` : `<p class="empty">Sem respostas.</p>`}`;
+    document.getElementById("thr").addEventListener("input", e => { state.t = Number(e.target.value); renderAnswers(q, r); });
+  }
+  function renderNoGraph(q) {
+    const part = (key, title) => {
+      const r = q.runs[key];
+      if (!r) return "";
+      const chips = r.answers.map(([i, , c]) => `<span class="chip ${c ? "ok" : "bad"}">${esc(lab(i))}</span>`).join("") +
+                    (r.unresolved || []).map(u => `<span class="chip warn" title="não é uma entidade do grafo">${esc(u)} ✗ fora do grafo</span>`).join("");
+      return `<p style="margin:10px 0 4px"><b>${title}</b> <span class="muted">F1 ${pct(r.f1)}</span></p><div class="chips">${chips || '<span class="muted">sem respostas</span>'}</div>`;
+    };
+    document.getElementById("nograph").innerHTML = `<h3>Sem grafo, para comparar</h3>` + part("B0/none", "B0: o LLM sozinho") + part("B1/none", "B1: BM25 + embeddings sobre um documento por filme") +
+      `<p class="muted" style="margin-top:10px">A amarelo, nomes que o sistema deu e que não existem no grafo (a alucinação da H2).</p>`;
+  }
+
+  // ---------------------------------------------------------------- wiring
+  function render() {
+    const q = byId[state.qid];
+    const r = q.runs[runKey()];
+    renderHead(q); renderChoice(q, r); renderDiagram(q, r); renderAnswers(q, r); renderNoGraph(q); renderList();
+    const to3d = document.getElementById("to3d"); to3d.href = to3d.getAttribute("href").split("#")[0] + "#" + q.id;
+  }
+  function select(id) { if (byId[id]) { state.qid = id; state.t = 0; if (location.hash !== "#" + id) history.replaceState(null, "", "#" + id); render(); } }
+  document.getElementById("qlist").addEventListener("click", e => { const b = e.target.closest(".qitem"); if (b) select(b.dataset.id); });
+  document.getElementById("systems").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { state.sys = b.dataset.sys; render(); } });
+  document.getElementById("graphs").addEventListener("click", e => { const b = e.target.closest("button"); if (b && !b.disabled) { state.graph = b.dataset.graph; render(); } });
+  document.getElementById("search").addEventListener("input", renderList);
+  document.getElementById("outcome").addEventListener("change", renderList);
+  window.addEventListener("hashchange", () => select(location.hash.slice(1)));
+  let resizing;
+  window.addEventListener("resize", () => { clearTimeout(resizing); resizing = setTimeout(() => { const q = byId[state.qid]; renderDiagram(q, q.runs[runKey()]); }, 150); });
+  const first = Q.find(q => q.featured);
+  state.qid = byId[location.hash.slice(1)] ? location.hash.slice(1) : (first || Q[0]).id;
+  render();
+})();
+</script>
+</body>
+</html>

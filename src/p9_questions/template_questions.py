@@ -15,7 +15,7 @@ from typing import Any
 import rdflib
 import requests
 
-from p0_commons.config import Settings, load_settings, setup_logging, write_json
+from p0_commons.config import Settings, load_settings, read_json, setup_logging, write_json
 
 logger = logging.getLogger(__name__)
 
@@ -198,14 +198,49 @@ def run(settings: Settings, graph_path: Path, verify: bool) -> Path:
     return target
 
 
+def run_dev(settings: Settings, graph_path: Path) -> Path:
+    """A development set for tuning the systems: drawn with another seed, never repeating a test (template, topic)."""
+    config = settings["benchmark"]
+    graph = rdflib.Graph()
+    graph.parse(graph_path)
+    test = read_json(settings.path("benchmark") / "template_questions.json")["questions"]
+    taken = {(q["template"], q["topic_entities"][0]["iri"]) for q in test}
+    pool = [q for q in generate(graph, config["questions_per_hop"], config["max_answers"], config["dev_seed"])
+            if (q["template"], q["topic_entities"][0]["iri"]) not in taken]
+    questions = []
+    for hops in sorted({q["hops"] for q in pool}):
+        by_template: dict[str, list[dict[str, Any]]] = defaultdict(list)
+        for question in pool:
+            if question["hops"] == hops:
+                by_template[question["template"]].append(question)
+        picked: list[dict[str, Any]] = []
+        while len(picked) < config["dev_template_per_hop"] and any(by_template.values()):
+            for name in sorted(by_template):
+                if by_template[name] and len(picked) < config["dev_template_per_hop"]:
+                    picked.append(by_template[name].pop(0))
+        questions += picked
+    for number, question in enumerate(questions, start=1):
+        question["id"] = f"TD{number:03d}"
+    target = settings.path("benchmark") / "template_dev_questions.json"
+    write_json(target, {"graph": str(graph_path.relative_to(settings.root)).replace("\\", "/"), "summary": summary(questions),
+                        "questions": questions})
+    logger.info("Wrote %d template dev questions to %s", len(questions), target)
+    return target
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate metadata-only template questions with SPARQL gold answers.")
     parser.add_argument("--graph", type=Path, default=None, help="defaults to <paths.rdf>/base.ttl")
     parser.add_argument("--verify-fuseki", action="store_true", help="re-run every gold query on Fuseki and compare")
+    parser.add_argument("--dev", action="store_true", help="write the development set (no test question repeated)")
     args = parser.parse_args()
     setup_logging()
     settings = load_settings()
-    run(settings, (args.graph or settings.path("rdf") / "base.ttl").resolve(), args.verify_fuseki)
+    graph_path = (args.graph or settings.path("rdf") / "base.ttl").resolve()
+    if args.dev:
+        run_dev(settings, graph_path)
+    else:
+        run(settings, graph_path, args.verify_fuseki)
 
 
 if __name__ == "__main__":

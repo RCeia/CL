@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anotar folhas</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #ffffff; --fg: #1d1c1a; --muted: #6b6860; --line: #dedbd2;
+    --accent: #2f5d8a; --yes: #2e7d4f; --no: #b3412f; --chip: #eeece6; --chip-on: #2f5d8a; --chip-on-fg: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #171716; --card: #21211f; --fg: #ebe9e3; --muted: #a29f96; --line: #3a3935;
+      --accent: #7fb0e0; --yes: #5fbf86; --no: #e07a66; --chip: #2d2d2a; --chip-on: #7fb0e0; --chip-on-fg: #10161c; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; padding: 14px 24px; border-bottom: 1px solid var(--line); background: var(--card); }
+  header h1 { font-size: 17px; margin: 0 8px 0 0; }
+  label.small { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; }
+  select, input[type=text], textarea { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; }
+  button { font: inherit; cursor: pointer; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--fg); padding: 7px 14px; }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: var(--accent); color: var(--chip-on-fg); border-color: var(--accent); }
+  main { max-width: 900px; margin: 0 auto; padding: 24px; }
+  .empty { text-align: center; color: var(--muted); padding: 60px 20px; border: 2px dashed var(--line); border-radius: 12px; }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin: 4px 0 18px; }
+  .bar > div { height: 100%; background: var(--accent); width: 0; }
+  .meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; flex-wrap: wrap; gap: 8px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px 26px; }
+  .card h2 { margin: 0 0 4px; font-size: 22px; }
+  .overview { font-size: 18px; line-height: 1.65; margin: 14px 0 20px; max-width: 68ch; }
+  .task { border-top: 1px solid var(--line); padding-top: 16px; }
+  .statement { font-size: 20px; font-weight: 600; margin: 0 0 6px; }
+  .hint { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+  .answer { display: flex; gap: 12px; flex-wrap: wrap; }
+  .answer button { min-width: 150px; padding: 10px 18px; font-weight: 600; }
+  .answer button.yes.on { background: var(--yes); border-color: var(--yes); color: #fff; }
+  .answer button.no.on { background: var(--no); border-color: var(--no); color: #fff; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .chip { background: var(--chip); border: 1px solid var(--line); border-radius: 999px; padding: 5px 13px; font-size: 15px; }
+  .chip.on { background: var(--chip-on); color: var(--chip-on-fg); border-color: var(--chip-on); }
+  .chip.none.on { background: var(--muted); border-color: var(--muted); }
+  .notes { margin-top: 16px; display: flex; gap: 8px; align-items: center; }
+  .notes input { flex: 1; }
+  .nav { display: flex; justify-content: space-between; margin-top: 16px; gap: 10px; flex-wrap: wrap; }
+  .others { margin-top: 12px; font-size: 14px; color: var(--muted); }
+  .keys { margin-top: 26px; font-size: 13px; color: var(--muted); }
+  kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; font-size: 12px; background: var(--card); }
+  .saved { font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Anotar folhas</h1>
+  <label class="small">Folha <input type="file" id="file" accept=".csv"></label>
+  <label class="small">Coluna
+    <select id="column">
+      <option value="annotator_1">anotador 1</option>
+      <option value="annotator_2">anotador 2</option>
+      <option value="final">final (desacordos)</option>
+    </select>
+  </label>
+  <button id="next-empty">Próximo por fazer</button>
+  <button id="save" class="primary">Guardar CSV</button>
+  <span class="saved" id="saved"></span>
+</header>
+<main id="main">
+  <div class="empty">
+    <p><strong>Abre uma das folhas</strong> de <code>data/annotation/</code>:</p>
+    <p><code>precision_sheet.csv</code> (a sinopse diz isto?), <code>recall_sheet.csv</code> (que valores a sinopse diz?) ou
+      <code>mixed_audit_sheet.csv</code> (este filme cumpre a restrição da pergunta?).</p>
+    <p>Escolhe a tua coluna. Não vês o que o outro anotador pôs. No fim, <strong>Guardar CSV</strong> e substitui o ficheiro.
+      O progresso fica guardado neste browser se fechares a página.</p>
+  </div>
+</main>
+<script>
+"use strict";
+let header = [], rows = [], fileName = "", kind = "", index = 0, column = "annotator_1", delimiter = ";";
+const $ = (id) => document.getElementById(id);
+
+function parseCsv(text) {
+  if (text.charCodeAt(0) === 0xfeff) text = text.slice(1);
+  const first = text.slice(0, text.indexOf("\n"));
+  delimiter = [";", ",", "\t"].reduce((a, b) => (first.split(b).length > first.split(a).length ? b : a));
+  const out = []; let row = [], field = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+      else if (c === '"') quoted = false;
+      else field += c;
+    } else if (c === '"') quoted = true;
+    else if (c === delimiter) { row.push(field); field = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(field); field = "";
+      if (row.some((v) => v !== "")) out.push(row);
+      row = [];
+    } else field += c;
+  }
+  if (field !== "" || row.length) { row.push(field); if (row.some((v) => v !== "")) out.push(row); }
+  return out;
+}
+
+function toCsv() {
+  const quote = (v) => (/[";\n\r,\t]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v);
+  const lines = [header.join(delimiter)];
+  for (const r of rows) lines.push(header.map((h) => quote(r[h] ?? "")).join(delimiter));
+  return "﻿" + lines.join("\r\n") + "\r\n";
+}
+
+const storeKey = () => `anotar:${fileName}:${column}`;
+function persist() {
+  try { localStorage.setItem(storeKey(), JSON.stringify(rows.map((r) => [r.item || r.id, r[column], r.notes]))); } catch (e) {}
+}
+function restore() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storeKey()) || "null");
+    if (!saved) return 0;
+    const byItem = new Map(saved.map(([item, value, notes]) => [item, [value, notes]]));
+    let n = 0;
+    for (const r of rows) {
+      const s = byItem.get(r.item || r.id);
+      if (s && s[0] && !r[column]) { r[column] = s[0]; n++; }
+      if (s && s[1] && !r.notes) r.notes = s[1];
+    }
+    return n;
+  } catch (e) { return 0; }
+}
+
+function visible() {
+  if (column !== "final") return rows.map((_, i) => i);
+  return rows.map((r, i) => [r, i]).filter(([r]) => r.annotator_1 && r.annotator_2 && norm(r.annotator_1) !== norm(r.annotator_2)).map(([, i]) => i);
+}
+const norm = (v) => (v || "").split(/[;|,]/).map((s) => s.trim().toLowerCase()).filter(Boolean).sort().join("|");
+
+function render() {
+  const list = visible();
+  const main = $("main");
+  if (!rows.length) return;
+  if (!list.length) { main.innerHTML = `<div class="empty"><p>Não há linhas para esta coluna${column === "final" ? " (sem desacordos entre os dois anotadores)" : ""}.</p></div>`; return; }
+  index = Math.max(0, Math.min(index, list.length - 1));
+  const r = rows[list[index]];
+  const done = list.filter((i) => rows[i][column]).length;
+  const title = kind === "audit" || kind === "precision" ? r.statement : (r.relation_label || r.relation);
+  let task = "";
+  if (kind === "recall") {
+    const chosen = new Set(norm(r[column]).split("|").filter(Boolean));
+    const none = (r[column] || "").trim() === "-";
+    const values = r.allowed_values.split("|").map((v) => v.trim()).filter(Boolean);
+    task = `<p class="statement">${esc(title)}</p>
+      <p class="hint">Marca todos os valores que a sinopse diz claramente ou implica com segurança. Se não diz nenhum, escolhe "nenhum".</p>
+      <div class="chips">${values.map((v) => `<button class="chip ${chosen.has(v.toLowerCase()) ? "on" : ""}" data-v="${esc(v)}">${esc(v)}</button>`).join("")}
+      <button class="chip none ${none ? "on" : ""}" data-v="-">nenhum</button></div>
+      <button class="primary" id="confirm">Confirmar e seguir <kbd>Enter</kbd></button>`;
+  } else {
+    const v = (r[column] || "").trim();
+    const question = kind === "audit" ? "Pela sinopse, o filme cumpre isto?" : "A sinopse diz ou implica isto sobre o filme?";
+    task = `<p class="statement">${esc(title)}</p><p class="hint">${question}</p>
+      <div class="answer"><button class="yes ${v === "1" ? "on" : ""}" data-v="1">Sim <kbd>1</kbd></button>
+      <button class="no ${v === "0" ? "on" : ""}" data-v="0">Não <kbd>0</kbd></button></div>`;
+  }
+  const others = column === "final" ? `<p class="others">Anotador 1: <strong>${esc(r.annotator_1)}</strong> · Anotador 2: <strong>${esc(r.annotator_2)}</strong></p>` : "";
+  main.innerHTML = `
+    <div class="meta"><span>${esc(r.item || r.id)} · ${index + 1} de ${list.length}</span><span>${done} feitas</span></div>
+    <div class="bar"><div style="width:${(100 * done) / list.length}%"></div></div>
+    <article class="card">
+      <h2>${esc(r.title)} <span style="color:var(--muted);font-weight:400">${esc(r.year || "")}</span></h2>
+      <p class="overview">${esc(r.overview)}</p>
+      <div class="task">${task}${others}
+        <div class="notes"><label class="small" for="notes">Notas</label><input type="text" id="notes" value="${esc(r.notes || "")}"></div>
+      </div>
+    </article>
+    <div class="nav"><button id="prev">← Anterior</button><button id="next">Seguinte →</button></div>
+    <p class="keys"><kbd>1</kbd> sim · <kbd>0</kbd> não · <kbd>←</kbd> <kbd>→</kbd> navegar · <kbd>Enter</kbd> confirmar · <kbd>N</kbd> notas · <kbd>Esc</kbd> sair das notas</p>`;
+  main.querySelectorAll(".answer button").forEach((b) => b.onclick = () => { r[column] = b.dataset.v; persist(); move(1); });
+  main.querySelectorAll(".chip").forEach((b) => b.onclick = () => toggle(r, b.dataset.v));
+  const confirm = $("confirm"); if (confirm) confirm.onclick = () => { if (!r[column]) r[column] = "-"; persist(); move(1); };
+  $("notes").oninput = (e) => { r.notes = e.target.value; persist(); };
+  $("prev").onclick = () => move(-1); $("next").onclick = () => move(1);
+}
+
+function toggle(r, v) {
+  if (v === "-") r[column] = (r[column] || "").trim() === "-" ? "" : "-";
+  else {
+    const set = new Set((r[column] || "").split("|").map((s) => s.trim()).filter((s) => s && s !== "-"));
+    set.has(v) ? set.delete(v) : set.add(v);
+    r[column] = [...set].join(" | ");
+  }
+  persist(); render();
+}
+
+function move(step) { index += step; render(); window.scrollTo(0, 0); }
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+$("file").onchange = async (e) => {
+  const file = e.target.files[0]; if (!file) return;
+  fileName = file.name;
+  const table = parseCsv(await file.text());
+  header = table[0].map((h) => h.trim());
+  rows = table.slice(1).map((cells) => Object.fromEntries(header.map((h, i) => [h, cells[i] ?? ""])));
+  kind = header.includes("allowed_values") ? "recall" : (fileName.includes("audit") ? "audit" : "precision");
+  column = $("column").value; index = 0;
+  const restored = restore();
+  $("saved").textContent = `${rows.length} linhas${restored ? `, ${restored} recuperadas deste browser` : ""}`;
+  firstEmpty(); render();
+};
+$("column").onchange = (e) => { column = e.target.value; index = 0; if (rows.length) { restore(); firstEmpty(); render(); } };
+function firstEmpty() { const list = visible(); const i = list.findIndex((k) => !rows[k][column]); index = i < 0 ? 0 : i; }
+$("next-empty").onclick = () => { if (rows.length) { firstEmpty(); render(); } };
+$("save").onclick = () => {
+  if (!rows.length) return;
+  const blob = new Blob([toCsv()], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = fileName; a.click();
+  $("saved").textContent = `Guardado ${new Date().toLocaleTimeString()}: substitui data/annotation/${fileName}`;
+};
+document.addEventListener("keydown", (e) => {
+  if (!rows.length) return;
+  const typing = e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA";
+  if (typing) { if (e.key === "Escape") e.target.blur(); return; }
+  const r = rows[visible()[index]]; if (!r) return;
+  if (kind !== "recall" && (e.key === "1" || e.key === "0")) { r[column] = e.key; persist(); move(1); }
+  else if (e.key === "ArrowRight") move(1);
+  else if (e.key === "ArrowLeft") move(-1);
+  else if (e.key === "Enter" && kind === "recall") { if (!r[column]) r[column] = "-"; persist(); move(1); }
+  else if (e.key.toLowerCase() === "n") { e.preventDefault(); $("notes").focus(); }
+});
+</script>
+</body>
+</html>

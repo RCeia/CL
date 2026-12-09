@@ -1,0 +1,479 @@
+%% Knowledge and Language 2026/2027 -- Final Report
+%% Compile with the official IJCAI-27 author kit (ijcai27.sty and named.bst, copied here from https://www.ijcai.org/authors_kit),
+%% together with references.bib and the figures/ folder (made by report/make_figures.py from the pipeline's reports).
+%% Values that wait for the team's annotation are typeset in red with \pending{...}. After the annotation, run
+%% `python report/fill_annotation.py`: it writes human_values.tex (upload it to Overleaf too) and redraws the figures.
+
+\documentclass{article}
+\pdfpagewidth=8.5in
+\pdfpageheight=11in
+
+\IfFileExists{ijcai27.sty}{\usepackage{ijcai27}}{%
+  % Draft preview without the kit (same text block as IJCAI); the submitted version uses ijcai27.sty.
+  \setlength{\textwidth}{6.875in}\setlength{\textheight}{9.25in}\setlength{\columnsep}{0.25in}
+  \setlength{\oddsidemargin}{-0.1875in}\setlength{\headheight}{0pt}\setlength{\headsep}{0pt}\setlength{\topmargin}{-0.125in}
+  \AtBeginDocument{\twocolumn}
+  \newcommand{\affiliations}{\\}\newcommand{\emails}{\\}
+  \newcommand{\shortcite}[1]{\cite{##1}}
+  \AtBeginDocument{\let\kitbibstyle\bibliographystyle\renewcommand{\bibliographystyle}[1]{\kitbibstyle{plain}}}}
+
+\usepackage{times}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[utf8]{inputenc}
+\usepackage[small]{caption}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\urlstyle{same}
+
+\newcommand{\pending}[1]{\textcolor{red}{#1}}
+\newcommand{\sys}[1]{\textsf{#1}}
+% Values from the team's annotation. report/fill_annotation.py scores the sheets and writes human_values.tex, which
+% redefines these; without that file (or for a sheet not yet complete) they stay red.
+\newcommand{\ReliabilitySource}{reference annotation}
+\newcommand{\ReliabilityNote}{, as does Figure~\ref{fig:reliability}}
+\newcommand{\HumanExtraction}{\pending{precision X.XX, recall X.XX, $\kappa$ X.XX, ECE X.XX}}
+\newcommand{\HumanAudit}{\pending{$\kappa$ X.XX between annotators; the reference annotation agrees on X\% of the
+pairs; F1 of S3 under the team's gold X\%}}
+\InputIfFileExists{human_values.tex}{}{}
+
+\title{Enriching a Movie Knowledge Graph with LLM-Extracted Plot Facts:\\ Grounded Multi-hop Answers and When to Abstain}
+
+\author{
+Rodrigo Martins Ceia (n.\textsuperscript{o}~2023222356)\and
+Ivan Caldeira Funenga (n.\textsuperscript{o}~2023222432)\\
+\affiliations
+Department of Informatics Engineering, University of Coimbra\\
+\emails
+\{uc2023222356, uc2023222432\}@student.uc.pt
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Movie databases record who made a film but not what happens in it: TMDB's keywords are flat tags, and the facts that
+questions such as ``which actors who worked with Joss Whedon starred in a film set in World War~II?'' need are only in
+the free-text overview. We build an RDF knowledge graph (KG) of 100 TMDB films linked to Wikidata, enrich it with nine
+plot relations extracted by an open LLM, each triple carrying a self-consistency confidence, and compare three
+baselines and three reasoning strategies on the base and the enriched graph, under a protocol where systems see only
+the question text and are tuned on separate development questions. On 150 mixed metadata--plot questions the
+enrichment raises F1 of every graph-based system by 17--27 points (also on the 127 questions that keywords cannot
+answer), while 300 metadata-only questions show no change. Grounded systems name no entity outside the graph, against
+49.8\% of answers for the LLM alone and 3.2\% for text retrieval. The best strategy lets the LLM choose among the
+walks that exist in the graph (67.6\% F1, against 33.8\% for retrieval); a fine-tuned 0.5B model choosing the same
+way matches it (68.4\%) without calling the LLM. Extraction confidence is over-confident, but abstaining on it raises
+the precision of the kept answers by 8--12 points over abstaining at random (21--26 when the walk's probability is
+part of the score).
+\end{abstract}
+
+\section{Introduction}
+
+TMDB, The Movie Database, records cast, crew, genres, keywords and a short overview for each film. Keywords such as
+``heist'' are tags on the film; they do not say who the protagonist is, what they want or where the story happens. A
+question like ``which films directed by Christopher Nolan have a protagonist who wants success?'' therefore needs the
+metadata for the hops and a role-bound fact that only the overview states. An LLM alone answers it from memory and
+often invents films, and KG-grounded methods fall back on memory when the fact is missing from the
+graph~\cite{zhou2026brink}.
+
+Our goal, set in the project proposal, is to build an RDF KG from TMDB linked to Wikidata, enrich it with
+LLM-extracted plot facts that carry confidence scores, and compare reasoning strategies on the base and the enriched
+graph. Three hypotheses follow from the research questions of our literature review:
+\textbf{H1}: enrichment improves accuracy on mixed metadata--plot questions beyond what keywords give;
+\textbf{H2}: graph-grounded strategies hallucinate less than an LLM alone or text retrieval;
+\textbf{H3}: confidence is good enough that abstaining raises precision at a measurable cost in coverage.
+
+Our contributions are (i) a reproducible pipeline from the TMDB API to a SHACL-validated base graph and an enriched
+graph whose plot triples carry provenance and confidence; (ii) a benchmark of 300 metadata questions with SPARQL gold
+and 150 mixed questions whose plot answers come from an annotation independent of the extractor; (iii) a controlled
+comparison of an LLM alone, text retrieval, text-to-SPARQL, a one-call planner, a Plan-on-Graph style agent and
+graph-constrained path selection (with an LLM and with a fine-tuned 0.5B model) on both graphs, tuned only on
+development questions; and (iv) an analysis of where answers fail and of whether extraction confidence can decide
+when to answer. H1 and H2 are supported; H3 is supported for precision, while the confidence itself is not calibrated.
+
+\section{Related Work}
+
+\textbf{Building the graph.} Fiorelli and Stellato~\shortcite{fiorelli2021lifting} survey tools that lift tables to
+RDF, and Van Assche et al.~\shortcite{vanassche2023declarative} review declarative mapping languages and engines for
+heterogeneous sources. TMDB returns nested JSON, so we use a declarative JSON mapping (YARRRML executed by
+Morph-KGC~\cite{arenas2024morph}); neither survey deals with facts stated in text.
+\textbf{Extraction.} Zhao et al.~\shortcite{zhao2024relation} note that prompted LLMs do well when annotations are
+scarce, but that open extraction needs canonicalisation; we avoid it by restricting the LLM to a closed schema whose
+values come from a SKOS vocabulary.
+\textbf{Reasoning over KGs.} Plan-on-Graph (PoG)~\cite{chen2024pog} is a training-free agent with sub-objectives,
+memory and reflection; Shrestha and Kim~\shortcite{shrestha2025efficient} plan the whole relation path in one LLM call
+on MetaQA~\cite{zhang2018metaqa}, a movie KB; Graph-Constrained Reasoning (GCR)~\cite{luo2025gcr} indexes KG paths in
+a trie so a fine-tuned LLM can only decode existing paths. All three assume the topic entity is given and the graph
+is fixed and complete.
+\textbf{Evaluation.} KGQAGen~\cite{zhang2025kgqagen} finds that audited KGQA benchmarks average 57\% factual
+correctness, and BRINK~\cite{zhou2026brink} shows that KG-RAG methods degrade and rely on memorisation when facts are
+missing; hence our own gold, strict matching and an LLM-only baseline.
+\textbf{Confidence.} Jiang et al.~\shortcite{jiang2024graph} estimate claim confidence from agreement across sampled
+outputs (self-consistency~\cite{wang2023selfconsistency} is its degree centrality) but do not test calibration;
+Debate-on-Graph~\cite{yu2026dog} ranks paths by relevance times triple confidence, with scores taken as given.
+Debate over Mixed-knowledge~\cite{liu2026dom} fills KG gaps from text at inference time; we enrich the graph offline,
+so each added triple has a confidence that can be evaluated. We combine these threads: the enrichment changes the
+graph the reasoners assume fixed, and the confidence comes from extraction and is tested, as a decision to abstain.
+
+\section{Data and Approach}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_pipeline.pdf}
+\caption{The pipeline. The base graph holds TMDB metadata and keywords; the enrichment (blue) adds plot facts
+extracted from the overviews, each with the share of five samples that agree on it. Every QA system receives only
+the question text; graph systems answer with graph entities and may abstain when an answer's score is low.}
+\label{fig:pipeline}
+\end{figure*}
+
+\textbf{Films.} We collect the 100 most-voted TMDB films released between 1980 and 2025 with their cast, crew,
+keywords and overview, and align films, people, countries and languages to Wikidata through external identifiers
+(100/100 films, 984/1,028 people). The proposal planned 2--3k films, with the number fixed by a throughput pilot. The
+pilot settled it: the extractor we chose takes 97\,s per film on our 4\,GB GPU (about 54\,h for 2,000 films, before
+the five-model comparison and the QA runs), and every mixed question needs hand-checkable gold for all its
+candidates, which only a small catalogue allows.
+
+\textbf{Base graph.} The ontology reuses schema.org (\texttt{schema:actor}, \texttt{director}, \texttt{genre},
+\texttt{keywords}) and adds a small \texttt{kl:} namespace for credits, writers and identifiers. Cast and crew credits
+are nodes, so a character name and billing order stay attached to the right person. The graph has 22,855 triples
+(100 films, 1,028 people, 1,094 keywords, 17 genres, 1,115 \texttt{owl:sameAs} links), conforms to its SHACL
+shapes~\cite{knublauch2017shacl} with no violations, and is loaded into Fuseki as one named graph.
+
+\textbf{Plot relations and extraction.} Nine relations that overviews state: protagonist occupation, goal and age
+group, antagonist type, setting environment, narrative location, time period, theme and plot event. Their 120
+allowed values form a SKOS vocabulary (nine concept schemes, 79 alternative labels) that is listed in the prompt and
+also maps the values the QA systems write (preferred or alternative labels) to concepts. For each overview the LLM returns five samples at temperature 0.7, each a JSON
+object constrained by a schema to at most three allowed values per relation; a fact's confidence is the share of
+samples that contain it (self-consistency, 0.2--1.0). An extracted fact is written twice in a separate named graph:
+as a direct triple, so multi-hop queries stay short, and as a reified \texttt{kl:PlotFact} carrying its confidence,
+support and run.
+
+\textbf{Questions.} The \emph{template} set has 300 metadata-only questions (100 each of 1, 2 and 3 hops, 16
+templates) whose answers are computed by SPARQL and re-checked on Fuseki (0 mismatches); it is the control for H1.
+The \emph{mixed} set has 150 questions from five templates (30 each: films of a director or of an actor, other films
+of a film's cast, a director's actors, an actor's directors), each combining a named anchor with one plot
+constraint; all nine relations appear (15--19 questions each), and every constraint must remove some candidates.
+Answers average 1.7 per question. The metadata part of the gold comes from the base graph and the plot part from an
+annotation of all 100 overviews that is independent of the extractor (Section~\ref{sec:limits}); 23 of the 150
+questions could be answered from TMDB keywords alone. Separate development sets (75 mixed, 45 template) are generated
+with another seed and share no question with the test sets; as the catalogue is small, 44 of the 75 mixed ones
+start from an anchor that some test question also uses.
+
+\textbf{Systems.} One open LLM (Qwen2.5-7B~\cite{qwen2024qwen25}, temperature 0) is shared by all systems and returns
+JSON constrained by a schema. Systems receive only the question text: the topic entity is the longest unambiguous film or
+person name found in it (correct for all 450 test questions), a stricter setting than PoG and GCR, where it is
+given.
+\sys{B0} is the LLM alone. \sys{B1} retrieves six film documents (metadata, keywords, overview) with BM25 and BGE-M3
+embeddings fused by reciprocal rank~\cite{robertson2009bm25,chen2024m3}. \sys{B2} writes a SPARQL query from the
+graph's schema, with one retry after an error.
+\sys{S1} plans the whole walk in one call, as Shrestha and Kim~\shortcite{shrestha2025efficient}: a list of
+\emph{follow} steps (cast, starred\_in, directed, directed\_by, written\_by, wrote, genre) and \emph{filter} steps on a
+plot relation (optionally through a person's films, e.g.\ actors who starred in a film where\dots), executed on the
+graph.
+\sys{S2} is a PoG-style agent~\cite{chen2024pog} limited to the parts its ablation ranks highest: sub-objectives, a
+memory of the explored entities, and reflection (backtracking from dead ends), for at most six steps.
+\sys{S3} follows GCR~\cite{luo2025gcr}: it lists every walk of one to three steps that exists from the topic entity
+and reaches some entity (plot filters only with values present on the candidate films; genres only as a final step,
+as hubs), and the LLM may only choose among them, through a JSON-schema enumeration of the walks. \sys{S3F} is the
+variant the proposal names for when no Freebase-trained GCR model fits: a Qwen2-0.5B fine-tuned on walks from the
+training templates decodes the walk under a token trie of the same list.
+
+\textbf{Path score and abstention.} An answer's score is relevance $\times (\prod_t c_t)^{\alpha}$ over the plot-fact
+confidences $c_t$ on its walk, as in DoG~\cite{yu2026dog}. For \sys{S1}--\sys{S3} relevance is constant (the chosen
+walk), so $\alpha$ only rescales the scores and does not change any ranking or curve; we use $\alpha=1$. For
+\sys{S3F} relevance is the walk's probability under the model. A system abstains from an answer whose score is below
+a threshold.
+
+\section{Implementation}
+
+\textbf{Pipeline.} Python 3.12 with rdflib, pySHACL and Morph-KGC; Fuseki in Docker; LLMs served by Ollama on an
+NVIDIA RTX 2050 (4\,GB). Each step is one script that reads \texttt{config/settings.yaml} and writes its outputs and a
+report; the repository README lists the commands. Seeds are fixed (2026 for test, 2027 for development); every LLM
+reply is stored with its question so runs can be rescored without new calls.
+
+\textbf{Choosing the extractor.} We extracted all 100 overviews with five open models and compared them against a
+complete reference annotation of the overviews (Table~\ref{tab:extraction}). Gemma~3 12B~\cite{gemma2025gemma3} has
+the highest precision and recall and the fewest wrong facts at full agreement, at 97\,s per film. Its run gives 964
+facts on 99 films (8,676 triples; 551 facts with 5/5 agreement), and the enriched graph also conforms to its SHACL
+shapes.
+
+\textbf{Executing walks.} \sys{S1}--\sys{S3} share one executor over an in-memory view of the graph. Plot filters
+match the extracted facts; a film without the fact also passes, with score 0.2, if one of its TMDB keywords contains
+the value as a whole word (the keyword fallback, which keeps the base graph usable). The proposal states that S1's
+plan is run by SPARQL: every plan S1 executed in the test runs (900 plans) was also compiled to one SPARQL query and
+run with rdflib, giving exactly the same answers in all 900 cases (0.01--1.3\,s per query). To show how each answer
+was reached, a script replays the stored walk of every graph system step by step, recording the entities each step
+keeps and drops and the fact or keyword behind each filter decision. The replay reproduces the stored answers in all
+1,200 test runs (150 mixed questions, four systems, two graphs), and a static page in the repository
+(\texttt{docs/caminhos.html}) draws them question by question, next to the gold walk and the answers of B0 and B1
+(Figure~\ref{fig:walk}). A second page (\texttt{docs/grafo3d.html}) draws the whole graph in 3D and, for each
+question, every walk S3 could choose, rebuilt in the browser with the same counts as the stored runs.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_walk.pdf}
+\caption{S3's walk for ``Who directed a film starring Stanley Tucci that is set in World War~II?'' on the enriched
+graph (top) and the base graph (bottom), replayed from the test run. Each column holds the entities after one step;
+$\star$ marks the gold answer, black edges lead to the system's answers, dashed boxes are entities a filter dropped.
+On the enriched graph the plot filter keeps Joe Johnston through a fact with confidence 1.0 (5 of 5 samples) and drops
+the directors of the two \emph{Hunger Games} films. The base graph has no time-period facts and no World War~II
+keyword for \emph{Captain America: The First Avenger} (only \emph{war} and \emph{nazi}); S3 chose the keyword
+\emph{based on novel or book} (kw), which keeps the two wrong directors and drops the gold answer (amber path).}
+\label{fig:walk}
+\end{figure*}
+
+\textbf{S3 details.} The list of walks is capped at 1,000 (no question needed more than 721). Walks are shown with a
+short guide to the step notation and the number of entities each reaches, and are filtered to those ending on the
+kind of entity the wording asks for (``who directed'' asks for directors); the answers are all entities of the chosen
+walk, so S3 makes one LLM call per question.
+
+\textbf{S3F training.} Following GCR's supervision by paths between question and answer entities, the training set
+pairs template questions with the walk that produces their answers: 3,973 questions over the 16 metadata and five
+mixed templates, on anchors that no development or test question uses with that template, with plot values taken
+from the extracted facts (never from the gold annotation). LoRA~\cite{hu2022lora} (rank 16, scaling 32, all attention
+and MLP projections) is trained for three epochs (learning rate $2\cdot10^{-4}$, batch 16, bf16) on 95\% of them, in
+22 minutes on the same GPU. The held-out loss is below $10^{-3}$ after the first epoch: a question's template fixes its
+walk, so held-out questions of the same templates test little, and S3F is in-distribution on the benchmark's templates
+as GCR is on its datasets' training splits; only the anchors are new. At answer time beam search (five beams) may only
+emit tokens that continue a walk of S3's list, and the walk's probability is its relevance.
+
+\textbf{Protocol without test leakage.} All design choices (S1's direction repair, the keyword fallback, S3's
+answer-type filter, guide and counts) were made on the development sets and frozen before a single run on the test
+sets; S2 performed worse with them on development (23.8\% vs 29.9\% F1) and runs without. S3F, trained later, kept
+five beams after one development run (70.2\% F1 on the mixed development questions, as S3) and was then run once on
+the test sets. For cost, B2, S3 and S3F
+answer a fixed stratified subset of 90 template questions and S2 one of 60.
+
+\textbf{Metrics.} Hits@1 and strict precision, recall and F1 over entity IRIs; the answered rate; the
+\emph{unsupported} rate of H2, the share of answers naming an entity that is not in the KG or, for B1, not in its
+retrieved documents; faithfulness, the share of answers reachable from the topic entity within the question's hops;
+LLM calls and seconds per question. Differences are tested with a paired bootstrap~\cite{efron1993bootstrap} (2,000
+resamples, 95\% intervals).
+
+\section{Experimentation}
+
+\subsection{Extraction quality}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Model & P & P$_{\geq.6}$ & R & ECE & wrong 5/5 & s/film \\
+\midrule
+Qwen2.5 3B & 18.1 & 27.9 & 60.2 & .36 & 64\% & 18 \\
+Llama 3.2 3B & 19.7 & 30.7 & 61.6 & .29 & 60\% & 18 \\
+Gemma 3 4B & 34.0 & 37.3 & 67.3 & .43 & 57\% & 47 \\
+\quad + shuffled list & 29.5 & 43.5 & 66.8 & .22 & 41\% & 38 \\
+Qwen2.5 7B & 26.9 & 34.3 & 69.7 & .39 & 60\% & 55 \\
+\textbf{Gemma 3 12B} & \textbf{44.1} & \textbf{51.3} & \textbf{76.3} & .33 & \textbf{42\%} & 97 \\
+\bottomrule
+\end{tabular}
+\caption{Extraction against the reference annotation of all 100 overviews: precision of all facts and of facts
+agreed by at least 3 of 5 samples, recall of the core values (at $\geq$3/5), expected calibration error, share of
+facts at 5/5 agreement that are wrong, and time per film. Shuffled list: a stricter prompt and the allowed values
+in a new order in each sample.}
+\label{tab:extraction}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_reliability.pdf}
+\caption{Reliability of the extraction confidence (Gemma~3 12B, \ReliabilitySource): share of correct facts at each
+agreement level, with 95\% Wilson intervals; the dashed line is perfect calibration.}
+\label{fig:reliability}
+\end{figure}
+
+Table~\ref{tab:extraction} uses the reference annotation\ReliabilityNote. The team's annotation of 200 sampled facts
+and of 50 complete overviews (Cohen's $\kappa$~\cite{cohen1960kappa} between the two of us) gives \HumanExtraction.
+Two findings hold across models. First, precision rises with agreement, so the confidence ranks facts: for Gemma~3
+12B, 58\% of facts at 5/5 are correct against 21\% at 1/5 in the reference annotation. Second, it is over-confident (ECE 0.33~\cite{guo2017calibration}): small models give the same wrong value in
+all five samples, often the first values of the allowed list when the overview says nothing. Shuffling the order of
+the allowed values in each sample breaks this agreement and lowers ECE (0.43 to 0.22 for Gemma~3 4B), at some recall.
+Location and plot events are the weakest relations; age group and occupation the strongest.
+
+\subsection{Question answering}
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4.3pt}
+\begin{tabular}{@{}ll rrrrr rrr rr@{}}
+\toprule
+ & & \multicolumn{5}{c}{Mixed questions (150)} & \multicolumn{3}{c}{Template questions} & \multicolumn{2}{c}{Cost (mixed)} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-10}\cmidrule(l){11-12}
+System & Graph & Hits@1 & F1 & Answered & Unsupported & Faithful & $n$ & Hits@1 & F1 & Calls & s/q \\
+\midrule
+B0 LLM alone & -- & 16.0 & 15.8 & 98.0 & 49.8 & 42.1 & 300 & 39.0 & 22.1 & 1.0 & 1.7 \\
+B1 BM25 + embeddings & -- & 36.0 & 33.8 & 94.7 & 3.2 & 81.7 & 300 & 62.3 & 49.4 & 1.0 & 18.7 \\
+\midrule
+B2 text-to-SPARQL & base & 0.7 & 1.1 & 1.3 & 0.0 & 100 & 90 & 55.6 & 55.6 & 2.0 & 13.8 \\
+ & enriched & 17.3 & 18.3 & 22.7 & 0.0 & 100 & 90 & 57.8 & 56.6 & 1.8 & 22.5 \\
+S1 one-call plan & base & 10.7 & 11.0 & 21.3 & 0.0 & 100 & 300 & 47.7 & 48.4 & 1.0 & 12.5 \\
+ & enriched & 36.7 & 35.9 & 58.7 & 0.0 & 100 & 300 & 49.7 & 50.6 & 1.0 & 11.1 \\
+S2 PoG-style agent & base & 12.0 & 16.9 & 100 & 0.0 & 32.5 & 60 & 53.3 & 55.4 & 5.9 & 33.2 \\
+ & enriched & 30.7 & 34.6 & 100 & 0.0 & 34.9 & 60 & 56.7 & 57.4 & 5.9 & 55.6 \\
+S3 LLM chooses a walk & base & 35.3 & 43.7 & 100 & 0.0 & 94.7 & 90 & 90.0 & 91.3 & 1.0 & 5.1 \\
+ & enriched & \textbf{68.7} & \textbf{67.6} & 100 & 0.0 & 100 & 90 & 88.9 & 90.5 & 1.0 & 10.0 \\
+S3F fine-tuned 0.5B & base & 28.0 & 41.2 & 100 & 0.0 & 85.7 & 90 & 92.2 & \textbf{95.5} & 0 & 1.2 \\
+ & enriched & \textbf{70.0} & \textbf{68.4} & 100 & 0.0 & 100 & 90 & 92.2 & \textbf{95.5} & 0 & 1.3 \\
+\bottomrule
+\end{tabular}
+\caption{Test results (\%), single run with the options frozen on the development sets. Unsupported: answers naming
+an entity outside the KG (for B1, outside its retrieved documents). Faithful: answers reachable from the topic entity
+within the question's hops. $n$: template questions answered (stratified subsets for the costlier systems). Bold:
+the best value of a question set and values not significantly different from it (paired bootstrap on F1).}
+\label{tab:qa}
+\end{table*}
+
+\textbf{H1: enrichment.} On the mixed questions the enriched graph raises F1 of every graph system: S1 +24.9 points
+(95\% CI [+17.4, +32.2]), S2 +17.8 [+11.9, +23.8], S3 +23.9 [+16.7, +31.4], S3F +27.2 [+20.2, +33.9] and B2 +17.2
+[+11.9, +23.1]. The base graph already holds the TMDB keywords, so these gains are beyond keywords; restricted to the
+127 questions that keywords alone cannot answer, they stay between +17.3 (S2) and +25.8 (S1), all with intervals
+above zero. On the template control no difference is significant (S1 +2.2 [$-$1.8, +6.3], S3 $-$0.7 [$-$3.9, +2.0],
+S3F 0.0), as expected when only metadata matter. H1 is supported; Figure~\ref{fig:walk} shows the mechanism on one
+question.
+
+\textbf{H2: hallucination.} B0 names an entity that does not exist in the graph in 49.8\% of its answers on the mixed
+questions and 43.0\% on the template ones; B1 names a film or person absent from its retrieved documents in 3.2\% and
+1.2\%. The graph systems answer only with graph entities, so their unsupported rate is zero: 49.8 points below B0
+([$-$57.3, $-$42.1]) and 3.2 below B1 ([$-$6.3, $-$0.8]). Grounding alone does not make answers right, however: S1 and
+S2 match B1's F1 (+2.1 [$-$6.6, +10.5] and +0.8 [$-$7.6, +8.9]); only S3 and S3F exceed it, by 33.8 points
+[+26.3, +41.4] and 34.5 [+26.8, +42.0].
+H2 is supported for hallucination; accuracy depends on the strategy.
+
+\textbf{Strategies (RQ2).} S3 beats S1 by 31.7 F1 points and S2 by 33.0 on the mixed questions, and both by 32--37
+points on the template ones, with one LLM call and the lowest latency. S1 and S2 are tied (mixed $-$1.3 [$-$8.3,
++5.9]) but fail differently (Table~\ref{tab:errors}): S1's plans often have the wrong length or end on the wrong kind of
+entity and return nothing (it answers only 58.7\% of the questions), while S2 always answers but takes six calls and
+stops before the plot filter in 43\% of the questions. B2's SPARQL rarely returns answers on the mixed questions
+(22.7\% answered on the enriched graph). Choosing among existing walks, filtered by the kind of answer asked for,
+removes the errors that dominate free planning: walks that reach nothing and walks that reach the wrong entities.
+S3F, whose fine-tuned 0.5B model chooses the walk without any call to the shared LLM, reaches 68.4\% F1 on the mixed
+questions, tied with S3 (+0.8 [$-$3.7, +5.2]), and 95.5\% on the template ones, 4.9 points above it [+1.3, +9.5], at
+1.3\,s per question instead of 10.0. Since it was trained on the benchmark's templates (on other anchors), this shows
+that a small model learns the mapping from wording to walk, not that it transfers to unseen question forms.
+
+\subsection{Abstention (H3)}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_abstention.pdf}
+\caption{Precision of the answers kept when answers whose score falls below a threshold (0.2--1.0) are dropped, mixed
+questions, enriched graph. Dashed lines: dropping the same number of answers at random, which keeps the precision of
+threshold 0.}
+\label{fig:abstention}
+\end{figure}
+
+An answer's score multiplies the confidences of the plot facts on its walk (0.2 for a keyword match). Dropping the
+answers below a threshold of 0.4--1.0 keeps 58--79\% of them (Figure~\ref{fig:abstention}). For S3 the precision of
+the kept answers rises from 48.8\% to 56.3--57.0\%, a gain of 7.6--8.2 points over dropping the same number at random
+(95\% CI from [+0.9, +16.8] to [+2.8, +13.5]); for S1 it rises from 42.5\% to 51.9--54.9\% (+9.3 to +12.3, all
+intervals above zero). The cost is coverage: S3 then answers 74.7--84.7\% of the questions and its F1 over all
+questions falls from 67.6\% to 54.0--61.6\%. S2 gains nothing: it often stops before the plot filter, so its scores
+do not reflect the plot facts. The confidence is therefore useful for the decision to abstain even though, as
+Figure~\ref{fig:reliability} shows, it is not calibrated: a 5/5 fact is right about 58\% of the time, so thresholds
+must be read as ranks, not probabilities. For S3F the score also multiplies the walk's probability under its model,
+which is below one, so even a threshold of 0.2 drops 44\% of its answers; the precision of the kept answers rises
+from 51.8\% to 73.1--77.4\%, 21.3 to 25.6 points over random (all intervals above zero), while it answers 56.0--66.7\%
+of the questions. H3 is supported for precision; the calibration part is not.
+
+\subsection{Error analysis}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Outcome (mixed, enriched graph) & S1 & S2 & S3 & S3F \\
+\midrule
+Correct (F1 = 1) & 26 & 18 & 46 & 47 \\
+Right walk, missing or wrong plot fact & 22 & 11 & 31 & 36 \\
+Right walk and facts, answers not kept & 0 & 0 & 2 & 0 \\
+No plot filter & 1 & 45 & 0 & 1 \\
+Keyword instead of plot relation & 0 & 0 & 1 & 0 \\
+Wrong plot relation & 8 & 2 & 5 & 1 \\
+Wrong plot value & 1 & 1 & 9 & 16 \\
+Wrong metadata path & 42 & 24 & 7 & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Cause of each question's outcome (\% of 150), from comparing the system's walk with the gold walk run on the
+enriched graph.}
+\label{tab:errors}
+\end{table}
+
+Running each question's gold walk on the enriched graph separates extraction from reasoning errors
+(Table~\ref{tab:errors}). This oracle reaches 58.6\% F1: 62 questions are perfect, 58 miss answers because a fact was
+not extracted, and 48 return extra films because of a wrong fact. It is weakest for goals (42.4\%) and plot events
+(46.9\%) and strongest for occupations (75.6\%). For S3, extraction is now the main cause of error (31\%), followed by
+the choice of plot value (9\%) or relation (5\%); S3F never fails on the metadata part, and its errors are extraction
+(36\%) and near-miss plot values (16\%). For S1, 42\% of the questions fail on the metadata part: for
+``Which films directed by Quentin Tarantino whose protagonist is an assassin?'' it plans \emph{directed $\rightarrow$
+cast $\rightarrow$ filter via starred\_in}, i.e.\ the actors, instead of filtering the films. A typical S3 error is a
+near-miss in value: ``set in United States'' answered with the \emph{urban} setting rather than the narrative
+location, or ``about friendship'' with \emph{loyalty}. The oracle is a reference, not a ceiling: S3 beats it on
+28 questions and falls below on 10. On 14 of them a neighbouring value of the same relation (``rescue'' answered
+with \emph{protect someone}) selects the right films where the gold value was not extracted; on 13 another walk
+reaches the same films by chance, because the anchor has few films (the gold walk without its plot filter already
+scores 46.5\% F1). Three-hop questions remain harder for every
+system (S3 62.3\% F1 against 75.6\% on two hops; S3F 65.0\% against 73.4\%; S1 25.0\% against 52.3\%).
+
+\textbf{Examples.} For ``Who directed a film starring Stanley Tucci that is set in World War~II?'' S3 chose
+\emph{starred\_in $\rightarrow$ directed\_by, filter time period = World War~II via directed} and answered Joe
+Johnston, the gold answer (Figure~\ref{fig:walk}); B1 answered \emph{Inglourious Basterds}, a World War~II film but not a director, and B0
+answered a film that is not in the graph. For ``Which actors who worked with George Miller
+starred in a film whose protagonist is a spy?'' S3 answered only Tom Hardy, as did B1, while B0 added Chris Hemsworth.
+A typical partial answer comes from extraction: for ``Which films directed by Christopher Nolan whose protagonist
+wants success?'' S3 walked the gold path but returned \emph{The Dark Knight} besides \emph{Inception} and
+\emph{Interstellar}, because the extractor assigned that goal to it (F1 0.8). The wrong fact has confidence 1/5, but
+so does the right one for \emph{Interstellar} (\emph{Inception} has 4/5): a threshold of 0.4 removes both, the
+trade-off behind Figure~\ref{fig:abstention}.
+
+\textbf{Ablations (development set).} Starting from S3 with 37.8\% F1 on the 75 mixed development questions, the
+answer-type filter, guide, counts, keyword fallback and answering with the whole best walk raised it to 70.2\%.
+Removing one option at a time: without the answer-type filter 48.4\% ($-$21.8), without the keyword fallback 67.8\%
+($-$2.4), without guide and counts together 66.9\% ($-$3.3). The development and test F1 of the frozen S3 agree
+(70.2\% vs 67.6\%).
+
+\textbf{Audit of the mixed gold.} A sample of 30 mixed questions has its 187 candidate (film, plot statement) pairs
+labelled blind by both team members, which re-derives their gold answers: \HumanAudit.
+
+\section{Conclusions and Future Work}
+\label{sec:limits}
+
+We built an RDF movie KG from TMDB and Wikidata, enriched it with nine plot relations extracted with
+self-consistency confidence, and compared three baselines and three reasoning strategies on both graphs under a
+protocol without test leakage. The enrichment is what makes mixed questions answerable (H1), grounded systems do not
+invent entities (H2), and choosing among existing walks doubles the F1 of text retrieval, whether the shared LLM or a
+fine-tuned 0.5B model makes the choice. Extraction confidence ranks facts well enough to abstain profitably, but it
+is over-confident (H3).
+
+\textbf{Difficulties and deviations from the proposal.} (i) A 4\,GB GPU made extraction cost 97\,s per film, so we
+kept 100 films instead of 2--3k. (ii) The plot part of the mixed gold comes from a reference annotation of all 100
+overviews made by an AI assistant (Claude) under the same rules as the extractor, not from the extractor; the team
+audits a sample, and Table~\ref{tab:extraction} uses the same annotation, so both must be read with that caveat until
+the team's labels replace it. (iii) The topic entity is linked from the question text instead of being given, which
+is harder than in PoG and GCR. (iv) S3 lists walks for any length up to three steps, since the system is not told the
+question's hop count. (v) Our first S1 and S3 runs were inspected on the test questions; we archived them, built
+separate development sets, made every later choice there and ran S1 and S3 once more with frozen options (B0, B1,
+B2 and S2 keep their earlier runs, as their code did not change).
+
+\textbf{Future work.} More films with the faster extraction prompts; calibrating confidence on annotated facts (e.g.\
+Platt or isotonic scaling) and trying closeness centrality~\cite{jiang2024graph} instead of agreement; using the
+confidence also at extraction time to drop facts; walks with exclusions (``other films'') in S3's list; and
+selective prediction with guaranteed risk~\cite{geifman2017selective}.
+
+\paragraph{Use of generative AI.} An AI assistant (Claude Code) helped write, debug and run the code, drafted the
+reference annotation of the 100 overviews (marked as such in the repository and never presented as human
+annotation), and helped draft and edit this text. We designed the study, reviewed the code, the results and the
+text, and take full responsibility for the content.
+
+\bibliographystyle{named}
+\bibliography{references}
+
+\end{document}
