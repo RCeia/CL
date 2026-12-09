@@ -217,6 +217,21 @@ details.table-view[open] summary { margin-bottom: 10px; }
 .verdict.no { background: var(--wrong-soft); color: var(--wrong); }
 .note-box { max-width: none; border-left: 3px solid var(--xform); background: var(--xform-soft); padding: 10px 14px; border-radius: 0 8px 8px 0; font-size: 14.5px; }
 footer { font-size: 13px; color: var(--muted); }
+.kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.kpi { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: var(--bg); display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.kpi b { font-family: var(--font-display); font-size: 26px; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.kpi span { font-size: 13.5px; color: var(--muted); }
+.links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; }
+.links li { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 14.5px; }
+.links li > :first-child { font-weight: 600; overflow-wrap: anywhere; }
+.links li > span:last-child { color: var(--muted); font-size: 13.5px; }
+.timeline { list-style: none; margin: 0 0 0 6px; padding: 0; display: flex; flex-direction: column; border-left: 2px solid var(--line); }
+.timeline li { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 2px 14px; padding: 9px 0 9px 18px; position: relative; font-size: 15px; }
+.timeline li::before { content: ""; position: absolute; left: -8px; top: 15px; width: 10px; height: 10px; border-radius: 50%; background: var(--surface); border: 2px solid var(--data); }
+.timeline time { font-family: var(--font-mono); font-size: 13px; color: var(--data); padding-top: 2px; }
+.timeline li > div { min-width: 0; }
+.who.done { background: var(--data-soft); color: var(--data); }
+.who.skip { background: var(--wrong-soft); color: var(--wrong); }
 
 @media (max-width: 860px) {
   .io { grid-template-columns: minmax(0, 1fr); }
@@ -228,6 +243,9 @@ footer { font-size: 13px; color: var(--muted); }
   .card { padding: 16px; }
   .files li { grid-template-columns: minmax(0, 1fr); }
   .todo-list li { grid-template-columns: minmax(0, 1fr); }
+  .timeline li { grid-template-columns: minmax(0, 1fr); }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kpi b { font-size: 22px; }
   .chart-row, .axis { grid-template-columns: minmax(0, 1fr); }
   .axis .spacer { display: none; }
 }
@@ -242,21 +260,61 @@ html { scroll-behavior: smooth; }
 <header class="hero">
   <div class="eyebrow">Knowledge and Language 2026/27 · Enriching a Movie Knowledge Graph with LLM-Extracted Plot Facts</div>
   <h1>Pipeline do KG de Filmes</h1>
-  <p class="lede">Os 11 passos do projeto, pela ordem em que correm: dos filmes ao grafo, do grafo às perguntas, das perguntas aos resultados. Para cada passo: o que recebe, o que faz à informação, o que entrega ao seguinte e que ficheiros fazem o trabalho. Um filme, o <em>Inception</em> (TMDB 27205), é seguido do princípio ao fim com os dados reais.</p>
+  <p class="lede">Os 13 passos do projeto, pela ordem em que correm: dos filmes ao grafo, do grafo às perguntas, das perguntas aos resultados e dos resultados ao relatório. Para cada passo: o que recebe, o que faz à informação, o que entrega ao seguinte e que ficheiros fazem o trabalho. Um filme, o <em>Inception</em> (TMDB 27205), é seguido do princípio ao fim com os dados reais.</p>
   <div class="legend">
     <span><i class="swatch sw-data"></i>informação que viaja entre passos</span>
     <span><i class="swatch sw-xform"></i>transformação feita pelo passo</span>
     <span><i class="swatch sw-wrong"></i>erro do modelo (para a avaliação apanhar)</span>
   </div>
-  <p class="cap hero-links"><a href="#resultados">Ir para os resultados ↓</a><a href="#falta">Ir para o que falta até à entrega ↓</a></p>
+  <p class="cap hero-links"><a href="#estado">Onde estamos ↓</a><a href="#mudou">O que mudou desde 3 Dez ↓</a><a href="#resultados">Resultados ↓</a><a href="#falta">O que falta até à entrega ↓</a></p>
 </header>
+
+<section class="panel" id="estado" aria-labelledby="estado-title">
+  <div class="todo-head"><h2 id="estado-title">Onde estamos</h2><span class="cap">estado a 9 Dez</span></div>
+  <p>Tudo o que a proposta pedia está feito, corrido uma só vez no conjunto de teste e guardado no GitHub (ramo <code>checkpoint-2</code>, commit <code>388688c</code>). O relatório está escrito (7 páginas no formato IJCAI) e os slides também (13). Falta uma coisa que só vocês podem fazer: a anotação humana das três folhas. Depois disso, um comando põe os números no relatório.</p>
+  <div class="kpis">
+    <div class="kpi"><b>100</b><span>filmes do TMDB, todos ligados ao Wikidata</span></div>
+    <div class="kpi"><b>964</b><span>factos do enredo extraídos, cada um com confiança k/5</span></div>
+    <div class="kpi"><b>450</b><span>perguntas de teste: 150 mistas e 300 de controlo</span></div>
+    <div class="kpi"><b>7</b><span>maneiras de responder; as 5 que usam o grafo correm nos dois grafos (24 corridas)</span></div>
+    <div class="kpi"><b>68.4%</b><span>melhor F1 nas mistas (S3F; o S3 tem 67.6%), contra 33.8% da pesquisa de textos</span></div>
+    <div class="kpi"><b>3</b><span>folhas por anotar: a única coisa que falta</span></div>
+  </div>
+  <h3>Onde está cada coisa</h3>
+  <ul class="links">
+    <li><a href="https://github.com/RCeia/CL/tree/checkpoint-2">GitHub · RCeia/CL, ramo checkpoint-2</a><span>Todo o código, o guia, o relatório e as páginas. Os dados (<code>data/</code>) e o <code>.env</code> não vão para o git.</span></li>
+    <li><a href="https://claude.ai/artifact/5ZkHLJEhWMDZqdb6wRcQhs">Slides · Movie KG Plot Enrichment</a><span>13 slides em inglês com notas em português; exportam para PowerPoint ou PDF. Guião em <code>report/apresentacao.md</code>.</span></li>
+    <li><a href="https://claude.ai/artifact/5Z1EJJSP2XYFTj2x4BCn7x">Caminhos no grafo</a><span>Para cada uma das 150 perguntas mistas, o caminho que cada maneira seguiu, passo a passo, nos dois grafos (passo 12).</span></li>
+    <li><a href="https://claude.ai/artifact/DrRLMSa1NVwGQCDqApKgz1">Grafo 3D</a><span>O grafo inteiro para navegar, e todos os caminhos que o S3 podia escolher em cada pergunta (passo 12).</span></li>
+    <li><span class="mono">report/final_report.pdf</span><span>O relatório, com os valores da anotação a vermelho (passo 13).</span></li>
+    <li><span class="mono">docs/GUIA_PIPELINE.md</span><span>O guia completo: como correr cada passo, todos os números, as decisões e os cuidados ao apresentar.</span></li>
+  </ul>
+  <p class="cap">Os três artefactos (slides, caminhos e 3D) são privados até serem partilhados contigo; se um link não abrir, é isso.</p>
+</section>
+
+<section class="panel" id="mudou" aria-labelledby="mudou-title">
+  <div class="todo-head"><h2 id="mudou-title">O que mudou desde 3 Dez</h2><span class="cap">para quem leu a versão anterior desta página</span></div>
+  <p>A 3 Dez a matriz de resultados estava completa, mas o S1 e o S3 tinham sido ajustados a olhar para as perguntas de teste, e os sistemas recebiam pistas além do texto da pergunta. Arquivámos essas corridas, refizemos o protocolo, afinámos só em perguntas novas de desenvolvimento, corremos o teste uma vez, juntámos a variante GCR da proposta e escrevemos o relatório. Por data:</p>
+  <ol class="timeline">
+    <li><time>3 Dez</time><div><b>Protocolo sem fugas de informação.</b> Cada sistema passa a receber só o texto da pergunta: nem as respostas, nem o nº de saltos, nem o modelo de pergunta, nem a entidade de partida, que agora é encontrada no próprio texto (acerta nas 450). Os pedidos longos ao Ollama passam a dar erro em vez de serem cortados sem aviso.</div></li>
+    <li><time>3 Dez</time><div><b>Perguntas de desenvolvimento e afinação.</b> 75 mistas e 45 de template novas, com outra semente e sem repetir as de teste. Todas as opções foram escolhidas aí. O S3 passou de 37.8% para 70.2% de F1 nas mistas de desenvolvimento, sobretudo por só listar os caminhos que acabam no tipo de resposta pedido.</div></li>
+    <li><time>3–4 Dez</time><div><b>Teste corrido uma vez</b> com as opções fixas em <code>settings.yaml</code>. Nas mistas com enredo, o S3 passou de 50.1% para 67.6% e o S1 de 18.0% para 35.9%. O B0, o B1, o B2 e o S2 não mudaram de código, por isso as corridas de 2 Dez continuam válidas.</div></li>
+    <li><time>5 Dez</time><div><b>Auditoria das perguntas mistas por candidato.</b> Em vez de olharem para 30 perguntas inteiras, cada filme candidato dessas 30 perguntas dá uma linha (filme, sinopse, afirmação) para marcarem às cegas: 187 linhas. Os vossos rótulos refazem depois as respostas certas.</div></li>
+    <li><time>5 Dez</time><div><b>S3F, a variante GCR da proposta.</b> Um Qwen2-0.5B afinado com LoRA (3973 perguntas de treino noutras entidades, 22 min na GPU) escreve o caminho, mas só pode seguir caminhos que existem. Verificado uma vez no desenvolvimento e corrido uma vez no teste: 68.4% nas mistas (empata com o S3) e 95.5% nas de controlo, sem chamar o <code>qwen2.5:7b</code>.</div></li>
+    <li><time>5 Dez</time><div><b>Verificações e análise de erros.</b> Os 900 planos do S1 foram traduzidos para SPARQL e dão exatamente as mesmas respostas. A análise de erros corre o caminho certo de cada pergunta (o "oráculo", 58.6% de F1) e dá uma causa a cada erro.</div></li>
+    <li><time>5 Dez</time><div><b>Decisões.</b> Ficam os 100 filmes (piloto: 97 s por filme, ~54 h para 2000, e cada pergunta mista tem de ser verificável à mão). α = 1 na pontuação. A H3 passa a ser medida contra abster-se ao acaso do mesmo número de respostas.</div></li>
+    <li><time>5–6 Dez</time><div><b>Relatório, slides e ferramenta de anotação.</b> Relatório no kit IJCAI-27 (7 páginas), 5 figuras, guião e 13 slides. <code>docs/anotar.html</code> para anotar no browser e <code>report/fill_annotation.py</code> para pôr os vossos números no relatório (passo 13).</div></li>
+    <li><time>6 Dez</time><div><b>Ver os caminhos.</b> Cada caminho é refeito sem chamar o LLM (1200 de 1200 dão as respostas guardadas), e duas páginas mostram-nos: os caminhos em 2D e o grafo em 3D com todos os caminhos possíveis. Daí também a figura do caminho no relatório e o slide 9 (passo 12).</div></li>
+    <li><time>9 Dez</time><div><b>No GitHub.</b> Commit <code>388688c</code> no ramo novo <code>checkpoint-2</code> (40 ficheiros), já com push. 66 testes a passar.</div></li>
+  </ol>
+</section>
 
 <section class="map" aria-label="Mapa do fluxo">
   <h2>O fluxo inteiro</h2>
   <div class="map-scroll">
-    <svg viewBox="0 0 980 372" role="img" aria-labelledby="map-title map-desc">
+    <svg viewBox="0 0 980 500" role="img" aria-labelledby="map-title map-desc">
       <title id="map-title">Mapa da pipeline</title>
-      <desc id="map-desc">Passos 1 a 4 levam do TMDB ao grafo base, que vai para o Fuseki. As sinopses do passo 1 vão para a extração (6), que dá o grafo enriquecido (7), também carregado no Fuseki, e a avaliação (8). As perguntas de template (9) saem do grafo base e são verificadas no Fuseki. As perguntas mistas (10) juntam o grafo base e a anotação do enredo; o passo 11 responde às dos passos 9 e 10 com os dois grafos e mede os resultados.</desc>
+      <desc id="map-desc">Passos 1 a 4 levam do TMDB ao grafo base, que vai para o Fuseki. As sinopses do passo 1 vão para a extração (6), que dá o grafo enriquecido (7), também carregado no Fuseki, e a avaliação (8). As perguntas de template (9) saem do grafo base e são verificadas no Fuseki. As perguntas mistas (10) juntam o grafo base e a anotação do enredo; o passo 11 responde às dos passos 9 e 10 com os dois grafos e mede os resultados. O passo 12 refaz o caminho de cada resposta para o ver em 2D e 3D; o passo 13 junta os resultados e a vossa anotação no relatório e nos slides.</desc>
       <defs>
         <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="arrowhead"/></marker>
       </defs>
@@ -279,6 +337,12 @@ html { scroll-behavior: smooth; }
       <line class="edge dashed" x1="765" y1="202" x2="797" y2="202" marker-end="url(#ah)"/>
       <line class="edge" x1="295" y1="234" x2="295" y2="287" marker-end="url(#ah)"/>
       <text class="edge-label" x="303" y="258">facts.json</text>
+      <line class="edge" x1="685" y1="354" x2="685" y2="397" marker-end="url(#ah)"/>
+      <text class="edge-label" x="693" y="380">caminhos</text>
+      <line class="edge" x1="880" y1="354" x2="880" y2="397" marker-end="url(#ah)"/>
+      <text class="edge-label" x="888" y="380">números</text>
+      <path class="edge dashed" d="M295 354 V484 H880 V467" marker-end="url(#ah)"/>
+      <text class="edge-label" x="303" y="476">a vossa anotação</text>
 
       <a href="#passo-1" class="node"><rect x="20" y="24" width="160" height="64" rx="10"/><text class="t" x="34" y="50">1 · Recolher TMDB</text><text class="s" x="34" y="72">100 JSON crus</text></a>
       <a href="#passo-2" class="node"><rect x="215" y="24" width="160" height="64" rx="10"/><text class="t" x="229" y="50">2 · Wikidata</text><text class="s" x="229" y="72">TMDB id → QID</text></a>
@@ -290,10 +354,12 @@ html { scroll-behavior: smooth; }
       <a href="#passo-9" class="node"><rect x="605" y="170" width="160" height="64" rx="10"/><text class="t" x="619" y="196">9 · Template</text><text class="s" x="619" y="218">300, verifica →</text></a>
       <a href="#passo-8" class="node pending"><rect x="215" y="290" width="160" height="64" rx="10"/><text class="t" x="229" y="316">8 · Avaliação</text><text class="s" x="229" y="338">falta anotar</text></a>
       <a href="#passo-10" class="node"><rect x="410" y="290" width="160" height="64" rx="10"/><text class="t" x="424" y="316">10 · Mistas</text><text class="s" x="424" y="338">150, com enredo</text></a>
-      <a href="#passo-11" class="node"><rect x="605" y="290" width="355" height="64" rx="10"/><text class="t" x="619" y="316">11 · Responder e medir</text><text class="s" x="619" y="338">6 maneiras × 2 grafos → resultados</text></a>
+      <a href="#passo-11" class="node"><rect x="605" y="290" width="355" height="64" rx="10"/><text class="t" x="619" y="316">11 · Responder e medir</text><text class="s" x="619" y="338">7 maneiras × 2 grafos → resultados</text></a>
+      <a href="#passo-12" class="node"><rect x="605" y="400" width="160" height="64" rx="10"/><text class="t" x="619" y="426">12 · Ver caminhos</text><text class="s" x="619" y="448">2D e 3D</text></a>
+      <a href="#passo-13" class="node pending"><rect x="800" y="400" width="160" height="64" rx="10"/><text class="t" x="814" y="426">13 · Relatório</text><text class="s" x="814" y="448">7 págs + 13 slides</text></a>
     </svg>
   </div>
-  <p class="note">Clique num passo para saltar para a explicação. O passo 8 tem a borda tracejada porque espera pela vossa anotação manual. Os passos 10 e 11 são os da checkpoint de 3 Dez.</p>
+  <p class="note">Clique num passo para saltar para a explicação. Os passos 8 e 13 têm a borda tracejada porque esperam pela vossa anotação manual. Os passos 10 e 11 são os da checkpoint de 3 Dez; o 12 e o 13 são novos.</p>
 </section>
 
 <section class="toolbox" aria-label="Ficheiros partilhados">
@@ -305,14 +371,14 @@ html { scroll-behavior: smooth; }
       <li><span class="f">snapshot.py</span><span class="r">Sabe onde estão os filmes descarregados e escolhe o que interessa: filmes com sinopse, os 10 primeiros atores, realizadores e argumentistas. <b>Passos 2, 3, 6 e 8.</b></span></li>
       <li><span class="f">plot_schema.py</span><span class="r">Lê a ontologia e o vocabulário SKOS e devolve as 9 relações do enredo com os valores permitidos. Monta o prompt e o JSON schema e valida respostas. <b>Passos 6 e 8.</b></span></li>
       <li><span class="f">validate_shacl.py</span><span class="r">Corre as regras SHACL sobre um grafo e escreve o relatório; falha se houver violações. <b>Passos 4 e 7.</b></span></li>
-      <li><span class="f">kg_view.py</span><span class="r">Carrega o grafo base ou o enriquecido em memória e sabe andar nele: seguir relações (realizou, entrou em…), filtrar por um facto do enredo ou por keyword, e dar a cada resposta uma pontuação, o produto das confianças dos factos usados. <b>Passos 10 e 11.</b></span></li>
+      <li><span class="f">kg_view.py</span><span class="r">Carrega o grafo base ou o enriquecido em memória e sabe andar nele: seguir relações (realizou, entrou em…), filtrar por um facto do enredo ou por keyword, e dar a cada resposta uma pontuação, o produto das confianças dos factos usados. Também encontra a entidade da pergunta no texto e traduz um plano em SPARQL. <b>Passos 10, 11 e 12.</b></span></li>
     </ul>
   </div>
   <div class="panel">
     <h2>Os ficheiros que não são código</h2>
     <p class="cap">Configuração, modelo de dados e infraestrutura, fora de <code>src/</code>.</p>
     <ul class="files">
-      <li><span class="f">config/settings.yaml</span><span class="r">Todos os parâmetros: pastas, anos, tamanho do dataset, temperatura, 5 amostras, 200 factos para anotar, 100 perguntas por nº de saltos, 150 perguntas mistas, o modelo das respostas (<code>qwen2.5:7b</code>).</span></li>
+      <li><span class="f">config/settings.yaml</span><span class="r">Todos os parâmetros: pastas, anos, tamanho do dataset, temperatura, 5 amostras, 200 factos para anotar, 100 perguntas por nº de saltos, 150 perguntas mistas, o modelo das respostas (<code>qwen2.5:7b</code>) e as opções das respostas escolhidas no desenvolvimento (secção <code>qa:</code>).</span></li>
       <li><span class="f">.env</span><span class="r">Segredos e substituições locais: chave do TMDB, onde está o LLM (Ollama). Não vai para o git.</span></li>
       <li><span class="f">config/prompts/extraction_prompt.txt</span><span class="r">O texto que o LLM recebe no passo 6.</span></li>
       <li><span class="f">ontology/kl_ontology.ttl</span><span class="r">A ontologia OWL: classes (Film, Person, CastCredit, PlotFact…) e propriedades, incluindo as 9 relações do enredo.</span></li>
@@ -320,7 +386,9 @@ html { scroll-behavior: smooth; }
       <li><span class="f">ontology/shapes/*.ttl</span><span class="r">Regras SHACL do grafo base e do enriquecido.</span></li>
       <li><span class="f">mappings/</span><span class="r"><code>base.yarrrml.yml</code> (regras JSON → RDF), <code>base.rml.ttl</code> (as mesmas em RML, gerado) e <code>morph_kgc.ini</code>.</span></li>
       <li><span class="f">fuseki/</span><span class="r"><code>Dockerfile</code>, <code>docker-compose.yml</code> e <code>kl_dataset_config.ttl</code>: o servidor Fuseki e o dataset <code>kl</code>.</span></li>
-      <li><span class="f">tests/</span><span class="r">52 testes que correm a pipeline num snapshot sintético de 3 filmes, com um LLM falso.</span></li>
+      <li><span class="f">tests/</span><span class="r">66 testes que correm a pipeline num snapshot sintético de 3 filmes, com um LLM falso (<code>pytest</code>, ~20 s).</span></li>
+      <li><span class="f">docs/</span><span class="r"><code>GUIA_PIPELINE.md</code> (o guia completo), <code>anotar.html</code> (anotar as folhas no browser), <code>caminhos.html</code> e <code>grafo3d.html</code> (passo 12) e esta página.</span></li>
+      <li><span class="f">report/</span><span class="r">O relatório, as figuras, o guião da apresentação e os scripts que os geram (passo 13).</span></li>
     </ul>
   </div>
 </section>
@@ -572,7 +640,7 @@ The Dark Knight Rises</pre></div>
     <ul class="files">
       <li><span class="f">run_extraction.py</span><span class="r">O passo: escolhe os filmes, envia os pedidos em paralelo, guarda as respostas, agrega as 5 em factos com confiança e escreve o relatório (100% JSON válido; com o <code>gemma3:12b</code>, ~97 s por filme neste PC).</span></li>
       <li><span class="f">llm_client.py</span><span class="r">Fala com qualquer servidor compatível com a API da OpenAI: vLLM (pede as 5 de uma vez) ou Ollama (5 pedidos). O <code>.env</code> diz qual.</span></li>
-      <li><span class="f">throughput_pilot.py</span><span class="r">O piloto: mede a velocidade em 100 sinopses e projeta as horas para 2000, 2500 e 3000 filmes, para escolher o N final.</span></li>
+      <li><span class="f">throughput_pilot.py</span><span class="r">O piloto: mede a velocidade em 100 sinopses e projeta as horas para 2000, 2500 e 3000 filmes, para escolher o N final. Decidido a 5 Dez: ficam os 100 filmes (~54 h para 2000 nesta GPU de 4 GB), e o relatório explica porquê.</span></li>
       <li><span class="f">p0_commons/plot_schema.py</span><span class="r">Transforma o vocabulário SKOS na lista de valores do prompt e no JSON schema; resolve sinónimos ("reporter" → journalist).</span></li>
     </ul>
     <div class="example">
@@ -678,6 +746,7 @@ res:fact/27205/protagonistOccupation/criminal  a kl:PlotFact ;
     <ul class="files">
       <li><span class="f">annotation.py</span><span class="r">Faz o sorteio estratificado e escreve as folhas CSV (separadas por <code>;</code> para o Excel). Recusa apagar folhas que já existem.</span></li>
       <li><span class="f">extraction_metrics.py</span><span class="r">Lê as folhas preenchidas (aceita 1/0, sim/não), resolve desacordos com a coluna <code>final</code>, calcula as métricas e desenha o diagrama.</span></li>
+      <li><span class="f">docs/anotar.html</span><span class="r">Alternativa ao Excel: abre-se no browser sem servidor, carrega a folha, esconde a coluna do outro anotador, aceita as teclas <code>1</code>/<code>0</code> e grava o CSV no mesmo formato. Serve também para a folha da auditoria (passo 10).</span></li>
     </ul>
     <div class="example">
       <h3>Uma linha da folha de precisão</h3>
@@ -716,9 +785,9 @@ P001;102899;Ant-Man;2015;"Armed with the astonishing ability to shrink…";prota
     <div class="io">
       <div class="io-box io-in"><h3>Entra</h3><ul><li><code>base.ttl</code> (passo 4)</li><li>Fuseki (passo 5), para verificar</li><li>16 modelos de pergunta</li></ul></div>
       <div class="io-arrow" aria-hidden="true">→</div>
-      <div class="io-box io-x"><h3>Transformação</h3><ol><li>Escolhe filmes e pessoas cujo nome não se repete no grafo (para a pergunta não ser ambígua).</li><li>Preenche o modelo, corre o SPARQL e guarda a pergunta se tiver entre 1 e 25 respostas.</li><li>Alterna entre modelos até ter 100 perguntas de 1, de 2 e de 3 saltos.</li><li>Com <code>--verify-fuseki</code>, volta a correr cada consulta no Fuseki e compara.</li></ol></div>
+      <div class="io-box io-x"><h3>Transformação</h3><ol><li>Escolhe filmes e pessoas cujo nome não se repete no grafo (para a pergunta não ser ambígua).</li><li>Preenche o modelo, corre o SPARQL e guarda a pergunta se tiver entre 1 e 25 respostas.</li><li>Alterna entre modelos até ter 100 perguntas de 1, de 2 e de 3 saltos.</li><li>Com <code>--verify-fuseki</code>, volta a correr cada consulta no Fuseki e compara.</li><li>Com <code>--dev</code> gera 45 perguntas de desenvolvimento, com outra semente e sem repetir as de teste.</li></ol></div>
       <div class="io-arrow" aria-hidden="true">→</div>
-      <div class="io-box io-out"><h3>Sai</h3><ul><li class="mono">data/benchmark/template_questions.json <span class="from">300</span></li><li class="mono">reports/benchmark/template_questions_summary.json</li></ul></div>
+      <div class="io-box io-out"><h3>Sai</h3><ul><li class="mono">data/benchmark/template_questions.json <span class="from">300</span></li><li class="mono">data/benchmark/template_dev_questions.json <span class="from">45</span></li><li class="mono">reports/benchmark/template_questions_summary.json</li></ul></div>
     </div>
     <ul class="files">
       <li><span class="f">template_questions.py</span><span class="r">Os 16 modelos (6 de 1 salto, 6 de 2, 4 de 3), a geração, a verificação no Fuseki e o resumo (5.7 respostas por pergunta em média).</span></li>
@@ -749,19 +818,21 @@ SELECT DISTINCT ?answer WHERE {
 <section class="station" id="passo-10">
   <div class="badge-col"><div class="badge">10</div><div class="pipe"></div></div>
   <article class="card">
-    <div class="card-head"><h2>Gerar as perguntas mistas</h2><span class="status pending">feito · falta auditar 30</span></div>
-    <span class="folder">src/p9_questions/mixed_questions.py</span>
+    <div class="card-head"><h2>Gerar as perguntas mistas</h2><span class="status pending">feito · falta a auditoria (187 linhas)</span></div>
+    <span class="folder">src/p9_questions/mixed_questions.py + mixed_audit.py</span>
     <p class="what">O exame que interessa. Cada pergunta junta um dado técnico (um realizador, um ator, um filme) e um facto do enredo. As respostas certas não podem vir do extrator que estamos a avaliar: a parte técnica vem do grafo base e a parte do enredo vem da anotação dos 100 filmes feita pelo Claude.</p>
     <div class="run"><code>.venv/Scripts/python.exe src/p9_questions/mixed_questions.py</code><button type="button" data-copy>Copiar</button></div>
+    <div class="run"><code>.venv/Scripts/python.exe src/p9_questions/mixed_audit.py --score</code><button type="button" data-copy>Copiar</button></div>
     <div class="io">
       <div class="io-box io-in"><h3>Entra</h3><ul><li><code>base.ttl</code> (passo 4)</li><li><code>gold_claude.json</code>: o enredo dos 100 filmes anotado pelo Claude</li><li>5 modelos de pergunta</li></ul></div>
       <div class="io-arrow" aria-hidden="true">→</div>
-      <div class="io-box io-x"><h3>Transformação</h3><ol><li>Parte de uma pessoa ou de um filme com nome único e segue os metadados, por exemplo os 5 filmes realizados pelo Nolan.</li><li>Junta uma condição do enredo que a anotação dá a alguns desses filmes, mas não a todos.</li><li>Fica com a pergunta se tiver entre 1 e 25 respostas: 30 por modelo, com as 9 relações do enredo.</li><li>Marca as que as keywords do TMDB resolveriam sozinhas (23 de 150) e sorteia 30 para vocês verificarem à mão.</li></ol></div>
+      <div class="io-box io-x"><h3>Transformação</h3><ol><li>Parte de uma pessoa ou de um filme com nome único e segue os metadados, por exemplo os 5 filmes realizados pelo Nolan.</li><li>Junta uma condição do enredo que a anotação dá a alguns desses filmes, mas não a todos.</li><li>Fica com a pergunta se tiver entre 1 e 25 respostas: 30 por modelo, com as 9 relações do enredo.</li><li>Marca as que as keywords do TMDB resolveriam sozinhas (23 de 150).</li><li>Auditoria: sorteia 30 perguntas, e cada filme em que a condição do enredo é verificada dá uma linha para marcarem às cegas (187 linhas, 68 filmes). O rótulo do Claude fica escondido numa chave à parte.</li><li>Com <code>--dev</code> gera 75 perguntas de desenvolvimento, para afinar os sistemas sem tocar no teste.</li></ol></div>
       <div class="io-arrow" aria-hidden="true">→</div>
-      <div class="io-box io-out"><h3>Sai</h3><ul><li class="mono">data/benchmark/mixed_questions.json <span class="from">150</span></li><li class="mono">data/annotation/mixed_questions_audit.csv <span class="from">30</span></li></ul></div>
+      <div class="io-box io-out"><h3>Sai</h3><ul><li class="mono">data/benchmark/mixed_questions.json <span class="from">150</span></li><li class="mono">mixed_dev_questions.json <span class="from">75</span></li><li class="mono">data/annotation/mixed_audit_sheet.csv <span class="from">187</span></li><li class="mono">mixed_audit_key.json</li></ul></div>
     </div>
     <ul class="files">
-      <li><span class="f">mixed_questions.py</span><span class="r">Os 5 modelos de pergunta, a escolha das condições do enredo, as respostas certas e a folha de auditoria com as sinopses por trás de cada resposta.</span></li>
+      <li><span class="f">mixed_questions.py</span><span class="r">Os 5 modelos de pergunta, a escolha das condições do enredo e as respostas certas.</span></li>
+      <li><span class="f">mixed_audit.py</span><span class="r">Faz a folha de auditoria por candidato e, depois de anotada (<code>--score</code>), refaz as respostas certas das 30 perguntas com os vossos rótulos: κ entre vocês, quanto o Claude concorda convosco e o F1 de cada corrida com os dois gold.</span></li>
     </ul>
     <div class="example">
       <h3>Os 5 modelos, com um exemplo de cada</h3>
@@ -783,50 +854,166 @@ SELECT DISTINCT ?answer WHERE {
 
 <!-- ============ PASSO 11 ============ -->
 <section class="station" id="passo-11">
-  <div class="badge-col"><div class="badge">11</div><div class="pipe" style="opacity:0"></div></div>
+  <div class="badge-col"><div class="badge">11</div><div class="pipe"></div></div>
   <article class="card">
-    <div class="card-head"><h2>Responder às perguntas e medir</h2><span class="status">feito · 20 corridas</span></div>
+    <div class="card-head"><h2>Responder às perguntas e medir</h2><span class="status">feito · 24 corridas</span></div>
     <span class="folder">src/p10_qa/ + src/p0_commons/kg_view.py</span>
-    <p class="what">Seis maneiras de responder, todas com o mesmo modelo (<code>qwen2.5:7b</code>, temperatura 0) e a mesma entidade de partida. As que usam o grafo correm duas vezes: no grafo simples e no grafo com enredo. No fim compara-se tudo com as respostas certas.</p>
+    <p class="what">Sete maneiras de responder. Seis usam o mesmo modelo (<code>qwen2.5:7b</code>, temperatura 0); a sétima, o S3F, usa um modelo pequeno treinado por nós. As que usam o grafo correm duas vezes: no grafo simples e no grafo com enredo. No fim compara-se tudo com as respostas certas.</p>
+    <p class="note-box"><b>Regras do teste (desde 3 Dez).</b> Cada sistema só recebe o texto da pergunta: nem as respostas, nem o nº de saltos, nem o modelo de pergunta, nem a entidade de partida, que é encontrada no próprio texto. Todas as opções foram escolhidas nas perguntas de desenvolvimento (75 mistas e 45 de template), e o teste correu uma só vez, com as opções fixas.</p>
     <div class="run"><code>.venv/Scripts/python.exe src/p10_qa/run_matrix.py --until 08:00</code><button type="button" data-copy>Copiar</button></div>
     <div class="run"><code>.venv/Scripts/python.exe src/p10_qa/qa_metrics.py</code><button type="button" data-copy>Copiar</button></div>
+    <div class="run"><code>.venv/Scripts/python.exe src/p10_qa/error_analysis.py</code><button type="button" data-copy>Copiar</button></div>
     <div class="methods">
       <div class="method"><b>Modelo sozinho<span class="tag">B0</span></b><span>Responde de memória, sem consultar nada.</span><span class="meta">sem grafo · 1 pedido ao modelo</span></div>
-      <div class="method"><b>Pesquisa nas sinopses<span class="tag">B1</span></b><span>Procura as 6 fichas de filme (dados, keywords e sinopse) mais parecidas com a pergunta e dá-as a ler ao modelo.</span><span class="meta">sem grafo · 1 pedido</span></div>
+      <div class="method"><b>Pesquisa nas sinopses<span class="tag">B1</span></b><span>Procura as 6 fichas de filme (dados, keywords e sinopse) mais parecidas com a pergunta (BM25 + <code>bge-m3</code>) e dá-as a ler ao modelo.</span><span class="meta">sem grafo · 1 pedido</span></div>
       <div class="method graph"><b>Consulta escrita pelo modelo<span class="tag">B2</span></b><span>O modelo escreve uma consulta SPARQL ao grafo; se der erro ou vier vazia, tenta outra vez.</span><span class="meta">grafo · 1–2 pedidos</span></div>
-      <div class="method graph"><b>Plano de uma vez<span class="tag">S1</span></b><span>O modelo escreve numa só resposta o caminho todo (seguir, filtrar, excluir) e o grafo executa-o.</span><span class="meta">grafo · 1 pedido</span></div>
+      <div class="method graph"><b>Plano de uma vez<span class="tag">S1</span></b><span>O modelo escreve numa só resposta o caminho todo (seguir, filtrar, excluir) e o grafo executa-o; uma relação na direção errada é trocada pela inversa.</span><span class="meta">grafo · 1 pedido</span></div>
       <div class="method graph"><b>Passo a passo<span class="tag">S2</span></b><span>Um agente anda no grafo uma decisão de cada vez, com memória, e volta atrás nos becos sem saída.</span><span class="meta">grafo · 2–7 pedidos</span></div>
-      <div class="method graph"><b>Escolher entre caminhos reais<span class="tag">S3</span></b><span>Recebe a lista dos caminhos que existem mesmo a partir da entidade e só pode escolher entre eles; depois escolhe as respostas.</span><span class="meta">grafo · 2 pedidos</span></div>
+      <div class="method graph"><b>Escolher entre caminhos reais<span class="tag">S3</span></b><span>Recebe a lista fechada dos caminhos de 1 a 3 passos que existem a partir da entidade (só os que acabam no tipo de resposta pedido, com quantas entidades cada um alcança) e escolhe um. As respostas são as entidades desse caminho.</span><span class="meta">grafo · 1 pedido</span></div>
+      <div class="method graph"><b>Modelo pequeno treinado<span class="tag">S3F</span></b><span>A variante GCR da proposta: um Qwen2-0.5B afinado com LoRA escreve o caminho, e a descodificação só pode seguir caminhos da mesma lista do S3 (uma trie, 5 feixes).</span><span class="meta">grafo · 0 pedidos ao <code>qwen2.5:7b</code></span></div>
     </div>
     <div class="io">
-      <div class="io-box io-in"><h3>Entra</h3><ul><li>150 perguntas mistas (passo 10) e 300 de template (passo 9)</li><li><code>base.ttl</code> e <code>enriched.ttl</code> (passos 4 e 7), lidos em memória</li><li><code>qwen2.5:7b</code> no Ollama; <code>bge-m3</code> para a pesquisa</li></ul></div>
+      <div class="io-box io-in"><h3>Entra</h3><ul><li>150 perguntas mistas (passo 10) e 300 de template (passo 9); para afinar, as de desenvolvimento</li><li><code>base.ttl</code> e <code>enriched.ttl</code> (passos 4 e 7), lidos em memória</li><li><code>qwen2.5:7b</code> no Ollama; <code>bge-m3</code> para a pesquisa; Qwen2-0.5B + LoRA para o S3F</li></ul></div>
       <div class="io-arrow" aria-hidden="true">→</div>
-      <div class="io-box io-x"><h3>Transformação</h3><ol><li>Cada maneira responde a cada pergunta e guarda as respostas, o raciocínio, os pedidos e o tempo; se parar, continua onde ficou.</li><li>Cada resposta leva uma pontuação: o produto das confianças dos factos do enredo usados.</li><li>Compara com as respostas certas: nota F1, acerto à primeira, quantas respondeu, nomes inventados.</li><li>Bootstrap emparelhado (2000 sorteios): a diferença entre duas maneiras é real ou sorte?</li><li>Risco–cobertura: o que acontece se só responder acima de um limiar de confiança.</li></ol></div>
+      <div class="io-box io-x"><h3>Transformação</h3><ol><li>Encontra a entidade no texto: o nome mais comprido de um filme ou pessoa do grafo que aparece na pergunta.</li><li>Cada maneira responde e guarda as respostas, o raciocínio, os pedidos e o tempo; se parar, continua onde ficou.</li><li>Cada resposta leva uma pontuação: o produto das confianças dos factos do enredo usados (no S3F, vezes a probabilidade do caminho).</li><li>Compara com as respostas certas: F1, acerto à primeira, quantas respondeu, respostas sem suporte, fidelidade ao caminho.</li><li>Bootstrap emparelhado (2000 sorteios) em cada comparação; abstenção comparada com abster-se ao acaso.</li><li>Análise de erros: corre o caminho certo de cada pergunta e dá uma causa a cada erro.</li></ol></div>
       <div class="io-arrow" aria-hidden="true">→</div>
-      <div class="io-box io-out"><h3>Sai</h3><ul><li class="mono">data/qa/runs/*.jsonl <span class="from">20 corridas</span></li><li class="mono">reports/qa/qa_results.md + .json</li><li class="mono">reports/qa/risk_coverage.png</li></ul></div>
+      <div class="io-box io-out"><h3>Sai</h3><ul><li class="mono">data/qa/runs/*.jsonl <span class="from">24 corridas</span></li><li class="mono">reports/qa/qa_results.md + .json</li><li class="mono">reports/qa/risk_coverage.png</li><li class="mono">reports/qa/error_analysis.md</li><li class="mono">reports/qa/s1_sparql.md</li></ul></div>
     </div>
     <ul class="files">
-      <li><span class="f">systems.py</span><span class="r">As seis maneiras de responder.</span></li>
-      <li><span class="f">llm.py</span><span class="r">O cliente do <code>qwen2.5:7b</code> partilhado por todas, com temperatura 0 e semente fixa.</span></li>
-      <li><span class="f">run_qa.py</span><span class="r">Corre uma maneira, num grafo, num conjunto de perguntas, e retoma se for interrompido.</span></li>
-      <li><span class="f">run_matrix.py</span><span class="r">Corre as 20 combinações por ordem de prioridade (perguntas mistas primeiro) até uma hora limite. Neste PC levou ~13 h.</span></li>
-      <li><span class="f">qa_metrics.py</span><span class="r">Calcula as métricas, as comparações e a curva risco–cobertura, e escreve o relatório.</span></li>
+      <li><span class="f">systems.py</span><span class="r">As sete maneiras de responder.</span></li>
+      <li><span class="f">llm.py</span><span class="r">O cliente do <code>qwen2.5:7b</code> partilhado pelas seis, com temperatura 0 e semente fixa. Recusa pedidos maiores do que a janela (o Ollama cortava-os sem avisar).</span></li>
+      <li><span class="f">run_qa.py</span><span class="r">Corre uma maneira, num grafo, num conjunto de perguntas. Só passa ao sistema o texto da pergunta, e retoma se for interrompido.</span></li>
+      <li><span class="f">run_matrix.py</span><span class="r">Corre as combinações por ordem de prioridade até uma hora limite; <code>--dev</code> corre-as nas perguntas de desenvolvimento.</span></li>
+      <li><span class="f">path_model.py</span><span class="r">O S3F: <code>data</code> gera 3973 perguntas de treino em entidades que nem o teste nem o desenvolvimento usam, com o enredo dos factos extraídos; <code>train</code> treina o LoRA (3 épocas, 22 min nesta GPU). Precisa do extra <code>pathmodel</code> e do torch com CUDA.</span></li>
+      <li><span class="f">qa_metrics.py</span><span class="r">As métricas, as comparações, a abstenção e a curva risco–cobertura; escreve o relatório.</span></li>
+      <li><span class="f">sparql_check.py</span><span class="r">Traduz cada plano do S1 em SPARQL e confirma que dá as mesmas respostas (900 de 900), como a proposta pedia.</span></li>
+      <li><span class="f">error_analysis.py</span><span class="r">O oráculo (o caminho certo de cada pergunta, corrido no grafo com enredo) e a causa de cada erro.</span></li>
     </ul>
     <div class="example">
-      <h3>Uma pergunta, seis maneiras de responder</h3>
-      <p class="cap">"Which films directed by Christopher Nolan whose protagonist wants success?" Respostas certas: Inception e Interstellar.</p>
+      <h3>Afinação no desenvolvimento · 75 perguntas mistas, grafo com enredo</h3>
+      <div class="table-wrap"><table><thead><tr><th>Versão</th><th>O que mudou</th><th class="num">S3</th><th class="num">S1</th></tr></thead><tbody>
+        <tr><td>v0</td><td class="wrap">só o texto da pergunta, entidade encontrada no texto, caminhos de 1 a 3 passos</td><td class="num">37.8%</td><td class="num">14.1%</td></tr>
+        <tr><td>v1</td><td class="wrap">+ filtro por tipo de resposta, guia com 4 exemplos, contagens, keywords, respostas do melhor caminho; S1 com a direção corrigida</td><td class="num">57.1%</td><td class="num">37.0%</td></tr>
+        <tr><td><b>v2</b></td><td class="wrap">o filtro passa a ler também a função pedida ("Who directed" dá realizadores)</td><td class="num"><b>70.2%</b></td><td class="num">—</td></tr>
+        <tr><td>v3</td><td class="wrap">v2 sem o guia e sem as contagens</td><td class="num">66.9%</td><td class="num">—</td></tr>
+      </tbody></table></div>
+      <p class="cap">Ficou a v2. Sem o filtro por tipo de resposta, o S3 cai para 48.4%. No S2 estas opções pioraram (23.8% contra 29.9%), por isso ele corre sem elas. No teste, o S3 ficou a 67.6%, 2.6 pontos abaixo do desenvolvimento: as opções não ficaram presas às perguntas de desenvolvimento.</p>
+    </div>
+    <div class="example">
+      <h3>Uma pergunta, sete maneiras de responder</h3>
+      <p class="cap">"Which films directed by Christopher Nolan whose protagonist wants success?" Respostas certas: Inception e Interstellar. São as corridas de teste atuais.</p>
       <div class="table-wrap"><table><thead><tr><th>Maneira</th><th>Grafo</th><th>Respondeu</th><th class="num">Certas</th><th class="num">A mais</th></tr></thead><tbody>
         <tr><td>Modelo sozinho</td><td>—</td><td class="wrap">The Dark Knight, Inception</td><td class="num">1 de 2</td><td class="num">1</td></tr>
         <tr><td>Pesquisa nas sinopses</td><td>—</td><td class="wrap">Inception, The Dark Knight, The Dark Knight Rises</td><td class="num">1 de 2</td><td class="num">2</td></tr>
         <tr class="wrong"><td>Consulta escrita pelo modelo</td><td>simples</td><td class="wrap">nada</td><td class="num">0 de 2</td><td class="num">0</td></tr>
         <tr><td>Consulta escrita pelo modelo</td><td>com enredo</td><td class="wrap">The Dark Knight, Interstellar, Inception</td><td class="num">2 de 2</td><td class="num">1</td></tr>
-        <tr class="wrong"><td>Plano de uma vez</td><td>os dois</td><td class="wrap">nada</td><td class="num">0 de 2</td><td class="num">0</td></tr>
+        <tr class="wrong"><td>Plano de uma vez</td><td>simples</td><td class="wrap">os 35 atores dos filmes do Nolan: o plano segue o elenco em vez de filtrar</td><td class="num">0 de 2</td><td class="num">35</td></tr>
+        <tr><td>Plano de uma vez</td><td>com enredo</td><td class="wrap">Inception <span class="from">0.8</span>, Interstellar <span class="from">0.2</span>, The Dark Knight <span class="from">0.2</span></td><td class="num">2 de 2</td><td class="num">1</td></tr>
         <tr><td>Passo a passo</td><td>simples</td><td class="wrap">os 5 filmes do Nolan, sem filtrar</td><td class="num">2 de 2</td><td class="num">3</td></tr>
-        <tr><td>Passo a passo</td><td>com enredo</td><td class="wrap">Inception, Interstellar, The Dark Knight</td><td class="num">2 de 2</td><td class="num">1</td></tr>
-        <tr class="wrong"><td>Escolher entre caminhos reais</td><td>simples</td><td class="wrap">"Drama" (um género, não um filme)</td><td class="num">0 de 2</td><td class="num">1</td></tr>
+        <tr><td>Passo a passo</td><td>com enredo</td><td class="wrap">Inception <span class="from">0.8</span>, Interstellar <span class="from">0.2</span>, The Dark Knight <span class="from">0.2</span></td><td class="num">2 de 2</td><td class="num">1</td></tr>
+        <tr><td>Escolher entre caminhos reais</td><td>simples</td><td class="wrap">Inception, pela keyword "mission"</td><td class="num">1 de 2</td><td class="num">0</td></tr>
         <tr><td>Escolher entre caminhos reais</td><td>com enredo</td><td class="wrap">Inception <span class="from">0.8</span>, Interstellar <span class="from">0.2</span>, The Dark Knight <span class="from">0.2</span></td><td class="num">2 de 2</td><td class="num">1</td></tr>
+        <tr><td>Modelo pequeno treinado</td><td>simples</td><td class="wrap">os 5 filmes que o Nolan escreveu (o caminho "wrote")</td><td class="num">2 de 2</td><td class="num">3</td></tr>
+        <tr><td>Modelo pequeno treinado</td><td>com enredo</td><td class="wrap">Inception <span class="from">0.8</span>, Interstellar <span class="from">0.2</span>, The Dark Knight <span class="from">0.2</span></td><td class="num">2 de 2</td><td class="num">1</td></tr>
       </tbody></table></div>
-      <p class="cap">Os números pequenos são a pontuação de cada resposta. No último caso, um limiar de 0.4 cortava a resposta errada (The Dark Knight) mas também uma certa (Interstellar). É por isso que o filtro por confiança ainda não ajuda.</p>
+      <p class="cap">Os números pequenos são a pontuação de cada resposta. Com enredo, quatro maneiras chegam às mesmas três respostas: o facto errado da The Dark Knight tem confiança 1/5, mas o certo da Interstellar também. Um limiar de 0.4 cortava os dois. É o caso típico da H3: a confiança ordena as respostas, mas não separa todas.</p>
+    </div>
+  </article>
+</section>
+
+<div class="connector"><div class="pipe-col"><span></span></div>
+  <div class="packet"><span class="arrow">↓</span><span class="mono">data/qa/runs/*.jsonl</span><span>o raciocínio guardado de cada resposta: o plano do S1, as ações do S2, os caminhos escolhidos pelo S3 e pelo S3F</span></div>
+</div>
+
+<!-- ============ PASSO 12 ============ -->
+<section class="station" id="passo-12">
+  <div class="badge-col"><div class="badge">12</div><div class="pipe"></div></div>
+  <article class="card">
+    <div class="card-head"><h2>Ver o caminho de cada resposta</h2><span class="status">feito · 1200/1200 iguais</span></div>
+    <span class="folder">src/p10_qa/walk_traces.py + docs/caminhos.html + docs/grafo3d.html</span>
+    <p class="what">A proposta pedia que cada resposta viesse de um caminho real; aqui esse caminho vê-se. Um programa refaz, passo a passo e sem chamar o LLM, o caminho que cada maneira seguiu, e guarda que entidades cada passo manteve e cortou, e porquê. Duas páginas mostram o resultado.</p>
+    <div class="run"><code>.venv/Scripts/python.exe src/p10_qa/walk_traces.py</code><button type="button" data-copy>Copiar</button></div>
+    <div class="io">
+      <div class="io-box io-in"><h3>Entra</h3><ul><li>Os caminhos guardados do S1, S2, S3 e S3F (passo 11), nos dois grafos, nas 150 perguntas mistas</li><li>Os dois grafos, através do <code>kg_view.py</code></li></ul></div>
+      <div class="io-arrow" aria-hidden="true">→</div>
+      <div class="io-box io-x"><h3>Transformação</h3><ol><li>Refaz cada caminho e confirma que dá as respostas guardadas: 4 maneiras × 2 grafos × 150 perguntas = 1200, todas iguais.</li><li>Guarda, para cada filtro, o facto (com a confiança) ou a keyword que o decidiu.</li><li>Exporta também o grafo inteiro (filmes, pessoas, géneros, factos com confiança, keywords), para a página 3D refazer a lista de caminhos do S3.</li></ol></div>
+      <div class="io-arrow" aria-hidden="true">→</div>
+      <div class="io-box io-out"><h3>Sai</h3><ul><li class="mono">docs/caminhos_data.js <span class="from">2.2 MB</span></li><li>a figura <code>fig_walk.pdf</code> e o slide 9 (passo 13)</li></ul></div>
+    </div>
+    <ul class="files">
+      <li><span class="f">walk_traces.py</span><span class="r">O replay e a exportação; correr duas vezes dá o mesmo ficheiro. Se refizerem as corridas, corre-se antes do <code>make_figures.py</code>.</span></li>
+      <li><span class="f">docs/caminhos.html</span><span class="r">Escolhe-se uma pergunta, uma maneira e um grafo e vê-se o diagrama do caminho, ao lado do caminho certo, das respostas do B0 e do B1 e de um limiar para testar a abstenção. Abre sem servidor. Publicada como <a href="https://claude.ai/artifact/5Z1EJJSP2XYFTj2x4BCn7x#M131">Caminhos no grafo</a>.</span></li>
+      <li><span class="f">docs/grafo3d.html</span><span class="r">O grafo em 3D (arrastar roda, a roda do rato aproxima). "Explorar": os 100 filmes, as pessoas, os géneros e os valores do enredo, com a confiança de cada facto. "Uma pergunta": a região à volta da entidade e todos os caminhos de 1 a 3 passos que o S3 podia escolher; clicar num mostra-o no grafo. Publicada como <a href="https://claude.ai/artifact/DrRLMSa1NVwGQCDqApKgz1#M131">Grafo 3D</a>.</span></li>
+    </ul>
+    <div class="example">
+      <h3>A pergunta do slide 9 · M131</h3>
+      <p class="cap">"Who directed a film starring Stanley Tucci that is set in World War II?" Resposta certa: Joe Johnston.</p>
+      <div class="ex-grid">
+<div><span class="cap">Grafo com enredo: certo</span><pre>Stanley Tucci
+  <span class="k">→ starred_in</span>   os 3 filmes dele
+  <span class="k">→ directed_by</span>  os realizadores
+  <span class="x">→ filtro</span>       timePeriod = World War II
+                 (Captain America, <span class="x">5/5</span>)
+  = Joe Johnston  ✓</pre></div>
+<div><span class="cap">Grafo simples: errado</span><pre>Stanley Tucci
+  <span class="k">→ starred_in</span>   os 3 filmes dele
+  <span class="k">→ directed_by</span>  os realizadores
+  <span class="x">→ filtro</span>       keyword "based on novel or book"
+  = os 2 realizadores dos Hunger Games
+  <span class="bad">o Joe Johnston é cortado</span></pre></div>
+      </div>
+      <p class="cap">No grafo simples não há factos do enredo nem a keyword de World War II no Captain America. Na página 3D, esta pergunta tem 382 caminhos possíveis, 87 do tipo pedido: é a lista que o S3 viu. O número de caminhos da página coincide com o das corridas guardadas nas 300 combinações de pergunta e grafo (<code>checkWalkCounts()</code> na consola do browser).</p>
+    </div>
+  </article>
+</section>
+
+<div class="connector"><div class="pipe-col"><span></span></div>
+  <div class="packet"><span class="arrow">↓</span><span class="mono">reports/ + caminhos_data.js + data/annotation/*.csv</span><span>os resultados, os caminhos e, quando estiverem prontas, as vossas três folhas</span></div>
+</div>
+
+<!-- ============ PASSO 13 ============ -->
+<section class="station" id="passo-13">
+  <div class="badge-col"><div class="badge">13</div><div class="pipe" style="opacity:0"></div></div>
+  <article class="card">
+    <div class="card-head"><h2>Relatório e apresentação</h2><span class="status pending">escritos · faltam os vossos números</span></div>
+    <span class="folder">report/</span>
+    <p class="what">Tudo o que os passos anteriores medem acaba aqui: um artigo de 7 páginas no formato IJCAI e 13 slides para os 10 minutos da apresentação. Os valores que dependem da vossa anotação estão a vermelho no PDF; um comando preenche-os quando as folhas estiverem prontas.</p>
+    <div class="run"><code>.venv/Scripts/python.exe report/build_pdf.py</code><button type="button" data-copy>Copiar</button></div>
+    <div class="run"><code>.venv/Scripts/python.exe report/fill_annotation.py</code><button type="button" data-copy>Copiar</button></div>
+    <div class="io">
+      <div class="io-box io-in"><h3>Entra</h3><ul><li>Os relatórios dos passos 8, 10 e 11 (comparação de modelos, resultados, análise de erros)</li><li><code>caminhos_data.js</code> (passo 12)</li><li>As três folhas anotadas (passos 8 e 10), quando estiverem prontas</li></ul></div>
+      <div class="io-arrow" aria-hidden="true">→</div>
+      <div class="io-box io-x"><h3>Transformação</h3><ol><li><code>make_figures.py</code> desenha as 5 figuras: a pipeline, a fiabilidade da confiança, o ganho do enriquecimento, a abstenção e o caminho do slide 9.</li><li><code>build_pdf.py</code> compila com o Tectonic e o kit IJCAI-27 (TeX Gyre Termes no lugar da Times).</li><li>Depois da anotação, <code>fill_annotation.py</code> calcula as métricas das três folhas, refaz as figuras, escreve <code>human_values.tex</code>, refaz o PDF e imprime as frases para os slides 5 e 13.</li></ol></div>
+      <div class="io-arrow" aria-hidden="true">→</div>
+      <div class="io-box io-out"><h3>Sai</h3><ul><li class="mono">report/final_report.pdf <span class="from">7 páginas</span></li><li class="mono">report/figures/*.pdf <span class="from">5</span></li><li class="mono">report/human_values.tex <span class="from">depois da anotação</span></li><li>os slides, no artefacto</li></ul></div>
+    </div>
+    <ul class="files">
+      <li><span class="f">final_report.tex</span><span class="r">Introdução, trabalho relacionado, dados e abordagem, implementação, experiências (extração, perguntas, abstenção, análise de erros) e conclusões. O texto acaba na página 6; as referências ocupam a 7. O limite é de 7 páginas de conteúdo mais 1 de referências.</span></li>
+      <li><span class="f">references.bib</span><span class="r">As referências, da revisão de literatura e da proposta.</span></li>
+      <li><span class="f">make_figures.py</span><span class="r">As figuras, a partir dos relatórios e de <code>caminhos_data.js</code>.</span></li>
+      <li><span class="f">build_pdf.py</span><span class="r">Compila localmente. No Overleaf: <code>final_report.tex</code>, <code>references.bib</code>, <code>ijcai27.sty</code>, <code>named.bst</code>, a pasta <code>figures/</code> e, depois da anotação, <code>human_values.tex</code>.</span></li>
+      <li><span class="f">fill_annotation.py</span><span class="r">O único comando depois de anotarem. Não decide nenhum rótulo: só lê as vossas folhas. Uma folha incompleta (linhas sem as duas etiquetas, ou discordâncias sem <code>final</code>) deixa o valor a vermelho.</span></li>
+      <li><span class="f">apresentacao.md</span><span class="r">O guião dos 13 slides (~45 s cada), com as notas em português. Os slides estão no artefacto <a href="https://claude.ai/artifact/5ZkHLJEhWMDZqdb6wRcQhs">Movie KG Plot Enrichment</a>.</span></li>
+    </ul>
+    <div class="example">
+      <h3>O relatório em cinco frases</h3>
+      <ol class="cap" style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px">
+        <li>Um grafo RDF de 100 filmes do TMDB, ligado ao Wikidata e enriquecido com 9 relações do enredo extraídas por um LLM aberto; cada facto tem uma confiança por self-consistency.</li>
+        <li>Nas 150 perguntas mistas, o enredo sobe o F1 de todos os sistemas com grafo em 17 a 27 pontos (também nas 127 que as keywords não resolvem); nas 300 de controlo não muda nada.</li>
+        <li>Os sistemas com grafo não dão nenhuma resposta fora do grafo; o LLM sozinho dá 49.8% e a pesquisa de textos 3.2%.</li>
+        <li>A melhor estratégia escolhe entre os caminhos que existem: 67.6% de F1 (S3), contra 33.8% da pesquisa; o modelo de 0.5B afinado empata (68.4%) sem chamar o LLM.</li>
+        <li>A confiança é excessiva, mas abster-se por ela sobe a precisão das respostas mantidas 8 a 12 pontos acima de abster-se ao acaso (21 a 26 no S3F).</li>
+      </ol>
+      <span class="cap">Os 13 slides</span>
+      <div class="table-wrap"><table><thead><tr><th class="num">#</th><th>Slide</th><th class="num">#</th><th>Slide</th></tr></thead><tbody>
+        <tr><td class="num">1</td><td>Título</td><td class="num">8</td><td>H1: o enriquecimento</td></tr>
+        <tr><td class="num">2</td><td>O problema</td><td class="num">9</td><td>Uma pergunta, dois grafos (o Tucci)</td></tr>
+        <tr><td class="num">3</td><td>Objetivo e hipóteses</td><td class="num">10</td><td>H2 e estratégias</td></tr>
+        <tr><td class="num">4</td><td>Pipeline</td><td class="num">11</td><td>H3: abstenção</td></tr>
+        <tr><td class="num">5</td><td>A extração é boa? <span class="flag">falta anotar</span></td><td class="num">12</td><td>Onde falha</td></tr>
+        <tr><td class="num">6</td><td>Benchmark e protocolo</td><td class="num">13</td><td>Conclusões <span class="flag">falta anotar</span></td></tr>
+        <tr><td class="num">7</td><td>Sistemas</td><td></td><td></td></tr>
+      </tbody></table></div>
     </div>
   </article>
 </section>
@@ -834,7 +1021,7 @@ SELECT DISTINCT ?answer WHERE {
 </div>
 
 <section class="panel results" id="resultados" aria-labelledby="res-title">
-  <div class="todo-head"><h2 id="res-title">O que os resultados dizem</h2><span class="cap">matriz completa a 3 Dez, 2h57 · provisório</span></div>
+  <div class="todo-head"><h2 id="res-title">O que os resultados dizem</h2><span class="cap">teste corrido uma vez, 3–5 Dez · provisório até à auditoria</span></div>
   <p>A nota vai de 0 a 100% e desconta tanto as respostas a mais como as que faltam (F1). As perguntas mistas precisam do enredo. As de controlo só usam dados técnicos, por isso o enredo não devia mudar nada nelas.</p>
   <div class="chart-top">
     <div class="seg" role="group" aria-label="Conjunto de perguntas">
@@ -852,62 +1039,92 @@ SELECT DISTINCT ?answer WHERE {
       <tr><td>Pesquisa nas sinopses</td><td>—</td><td class="num">33.8%</td><td class="num">36.0%</td><td class="num">94.7%</td><td class="num">49.4%</td><td class="num">300</td></tr>
       <tr><td>Consulta escrita pelo modelo</td><td>simples</td><td class="num">1.1%</td><td class="num">0.7%</td><td class="num">1.3%</td><td class="num">55.6%</td><td class="num">90</td></tr>
       <tr><td>Consulta escrita pelo modelo</td><td>com enredo</td><td class="num">18.3%</td><td class="num">17.3%</td><td class="num">22.7%</td><td class="num">56.6%</td><td class="num">90</td></tr>
-      <tr><td>Plano de uma vez</td><td>simples</td><td class="num">9.6%</td><td class="num">9.3%</td><td class="num">15.3%</td><td class="num">36.1%</td><td class="num">300</td></tr>
-      <tr><td>Plano de uma vez</td><td>com enredo</td><td class="num">18.0%</td><td class="num">17.3%</td><td class="num">32.0%</td><td class="num">34.8%</td><td class="num">300</td></tr>
+      <tr><td>Plano de uma vez</td><td>simples</td><td class="num">11.0%</td><td class="num">10.7%</td><td class="num">21.3%</td><td class="num">48.4%</td><td class="num">300</td></tr>
+      <tr><td>Plano de uma vez</td><td>com enredo</td><td class="num">35.9%</td><td class="num">36.7%</td><td class="num">58.7%</td><td class="num">50.6%</td><td class="num">300</td></tr>
       <tr><td>Passo a passo</td><td>simples</td><td class="num">16.9%</td><td class="num">12.0%</td><td class="num">100%</td><td class="num">55.4%</td><td class="num">60</td></tr>
       <tr><td>Passo a passo</td><td>com enredo</td><td class="num">34.6%</td><td class="num">30.7%</td><td class="num">100%</td><td class="num">57.4%</td><td class="num">60</td></tr>
-      <tr><td>Escolher entre caminhos reais</td><td>simples</td><td class="num">25.2%</td><td class="num">26.0%</td><td class="num">58.7%</td><td class="num">80.6%</td><td class="num">90</td></tr>
-      <tr><td>Escolher entre caminhos reais</td><td>com enredo</td><td class="num"><b>50.1%</b></td><td class="num">49.3%</td><td class="num">78.7%</td><td class="num">73.6%</td><td class="num">90</td></tr>
+      <tr><td>Escolher entre caminhos reais</td><td>simples</td><td class="num">43.7%</td><td class="num">35.3%</td><td class="num">100%</td><td class="num">91.3%</td><td class="num">90</td></tr>
+      <tr><td>Escolher entre caminhos reais</td><td>com enredo</td><td class="num"><b>67.6%</b></td><td class="num">68.7%</td><td class="num">100%</td><td class="num">90.5%</td><td class="num">90</td></tr>
+      <tr><td>Modelo pequeno treinado</td><td>simples</td><td class="num">41.2%</td><td class="num">28.0%</td><td class="num">100%</td><td class="num">95.5%</td><td class="num">90</td></tr>
+      <tr><td>Modelo pequeno treinado</td><td>com enredo</td><td class="num"><b>68.4%</b></td><td class="num">70.0%</td><td class="num">100%</td><td class="num">95.5%</td><td class="num">90</td></tr>
     </tbody></table></div>
   </details>
   <div class="findings">
-    <article class="finding"><h3>Pôr o enredo no grafo ajuda?</h3><span class="verdict yes">Sim, claramente</span><p>As quatro maneiras que usam o grafo melhoram, e o teste estatístico diz que não é sorte. A melhor passa de 25% para 50%. Nas perguntas de controlo, três das quatro não mudam: o ganho vem mesmo dos factos do enredo.</p></article>
-    <article class="finding"><h3>O grafo bate o modelo sozinho e a pesquisa de textos?</h3><span class="verdict part">Só a melhor maneira</span><p>Escolher entre caminhos reais ganha às três de comparação (50% contra 16%, 34% e 18%). As outras empatam ou perdem para a pesquisa nas sinopses, que lê o mesmo texto de onde saíram os factos. O grafo destaca-se nas perguntas de 3 saltos: 38% contra 17% da pesquisa.</p></article>
-    <article class="finding"><h3>Qual a melhor maneira de usar o grafo?</h3><span class="verdict yes">Escolher entre caminhos reais</span><p>Depois vem o passo a passo e por fim o plano de uma vez, com diferenças que não são sorte. A melhor também é rápida: 2 pedidos e 8 s por pergunta, contra ~6 pedidos e 56 s do passo a passo. O plano de uma vez só responde a 32% das perguntas.</p></article>
-    <article class="finding"><h3>Recusar quando os factos são duvidosos evita erros?</h3><span class="verdict no">Ainda não</span><p>Só responder com confiança alta faz a melhor maneira responder a menos perguntas (79% → 59%), mas erra o mesmo (~37% das que responde). Mais de metade dos factos (551 de 964) já tem confiança máxima, por isso o filtro quase não separa os certos dos errados.</p></article>
-    <article class="finding"><h3>O modelo sozinho inventa?</h3><span class="verdict no">Metade das vezes</span><p>49.8% dos nomes que dá não existem nos dados. A pesquisa nas sinopses inventa 3.2%, e as maneiras que usam o grafo 0%, porque só podem responder com o que lá está.</p></article>
-    <article class="finding"><h3>O enredo tem algum custo?</h3><span class="verdict part">Um, pequeno</span><p>Nas perguntas de controlo, escolher entre caminhos reais perde 7 pontos no grafo com enredo (81% → 74%). A explicação provável é que há mais caminhos para escolher e o modelo engana-se mais vezes.</p></article>
+    <article class="finding"><h3>Pôr o enredo no grafo ajuda? (H1)</h3><span class="verdict yes">Sim, claramente</span><p>As cinco maneiras que usam o grafo melhoram entre 17 e 27 pontos, e nenhum intervalo de confiança inclui o zero. O ganho mantém-se nas 127 perguntas que as keywords do TMDB não resolvem. Nas perguntas de controlo nenhuma muda: o ganho vem dos factos do enredo. A perda de 7 pontos do S3 no controlo, que a versão anterior desta página mostrava, desapareceu com o filtro por tipo de resposta.</p></article>
+    <article class="finding"><h3>O grafo inventa menos? (H2)</h3><span class="verdict yes">Sim</span><p>O modelo sozinho dá 49.8% de respostas que não existem nos dados, e a pesquisa nas sinopses 3.2% (nomes que não estão nos documentos que leu). As maneiras com grafo dão 0%, porque só podem responder com o que lá está. As diferenças não são sorte.</p></article>
+    <article class="finding"><h3>O grafo acerta mais do que a pesquisa de textos? (H2)</h3><span class="verdict part">Só escolhendo entre caminhos reais</span><p>O S3 (67.6%) e o S3F (68.4%) ganham 34 pontos à pesquisa nas sinopses (33.8%). O plano de uma vez (35.9%) e o passo a passo (34.6%) empatam com ela. A diferença está nas perguntas de 3 saltos: 62% no S3 contra 17% na pesquisa.</p></article>
+    <article class="finding"><h3>Qual a melhor maneira de usar o grafo?</h3><span class="verdict yes">Escolher entre caminhos reais</span><p>S3 ≈ S3F &gt; S1 ≈ S2. O S3 faz 1 pedido e demora 10 s por pergunta; o passo a passo faz 5.9 e demora 56 s. O S3F empata com o S3 nas mistas e ganha-lhe nas de controlo (95.5% contra 90.5%), sem chamar o LLM e a 1.3 s. Mas foi treinado com os mesmos modelos de pergunta, noutras entidades: não prova que generaliza para outras formulações.</p></article>
+    <article class="finding"><h3>Recusar quando os factos são duvidosos evita erros? (H3)</h3><span class="verdict part">Sim para a precisão, não para a calibração</span><p>Deitar fora as respostas de pontuação baixa sobe a precisão das que ficam mais do que deitar fora o mesmo número ao acaso: +8 pontos no S3, +9 a +12 no S1 e +21 a +26 no S3F, que junta a probabilidade do caminho. Custa cobertura: o S3 passa a responder a 75–85% das perguntas. E a confiança não é uma probabilidade: um facto com 5/5 está certo 58% das vezes (ECE 0.33).</p></article>
+    <article class="finding"><h3>Onde é que ainda falha?</h3><span class="verdict part">Sobretudo na extração</span><p>Seguindo o caminho certo, o grafo com enredo dá 58.6% de F1 (o oráculo), porque faltam ou sobram factos. A extração é a causa de 31% das perguntas do S3; mais 14% confundem relações ou valores parecidos ("friendship" dá <code>loyalty</code>). O S1 erra o comprimento do caminho (42%) e o S2 para antes do filtro do enredo (45%).</p></article>
   </div>
-  <p class="note-box"><b>Provisório.</b> As respostas certas da parte do enredo vêm da anotação do Claude e só ficam confirmadas quando auditarem as 30 perguntas. São 100 filmes e uma só corrida de cada maneira. Os números exatos e os intervalos de confiança estão em <code>reports/qa/qa_results.md</code> e no guia.</p>
+  <details class="table-view">
+    <summary>Ver as causas de erro (150 mistas, grafo com enredo)</summary>
+    <div class="table-wrap"><table><thead><tr><th>Causa</th><th class="num">S1</th><th class="num">S2</th><th class="num">S3</th></tr></thead><tbody>
+      <tr><td>certa (F1 = 1)</td><td class="num">39 (26%)</td><td class="num">27 (18%)</td><td class="num">69 (46%)</td></tr>
+      <tr><td class="wrap">extração: o caminho certo, mas no grafo falta ou sobra o facto</td><td class="num">33 (22%)</td><td class="num">16 (11%)</td><td class="num">46 (31%)</td></tr>
+      <tr><td>sem filtro do enredo</td><td class="num">2 (1%)</td><td class="num">67 (45%)</td><td class="num">0</td></tr>
+      <tr><td>relação do enredo errada</td><td class="num">12 (8%)</td><td class="num">3 (2%)</td><td class="num">7 (5%)</td></tr>
+      <tr><td>valor do enredo errado</td><td class="num">1 (1%)</td><td class="num">1 (1%)</td><td class="num">14 (9%)</td></tr>
+      <tr><td>caminho de metadados errado</td><td class="num">63 (42%)</td><td class="num">36 (24%)</td><td class="num">10 (7%)</td></tr>
+      <tr><td class="wrap">escolha: o caminho certo estava entre os escolhidos, mas não em primeiro</td><td class="num">0</td><td class="num">0</td><td class="num">3 (2%)</td></tr>
+      <tr><td>keyword em vez do facto do enredo</td><td class="num">0</td><td class="num">0</td><td class="num">1 (1%)</td></tr>
+    </tbody></table></div>
+    <p class="cap">O S3 acerta mais do que o oráculo em 28 perguntas, quase sempre porque a lista fechada aceita um valor vizinho que existe ("early 20th century" dá <code>19th century</code>) ou porque outro caminho chega por acaso aos mesmos filmes. Por isso o oráculo é uma referência, não um teto.</p>
+  </details>
+  <p class="note-box"><b>Provisório.</b> As respostas certas da parte do enredo vêm da anotação do Claude e só ficam confirmadas quando auditarem as 187 linhas (30 perguntas). São 100 filmes e uma só corrida de cada maneira. Os números exatos e os intervalos de confiança estão em <code>reports/qa/qa_results.md</code> e no guia.</p>
 </section>
 
 <section class="panel todo" id="falta" aria-labelledby="falta-title">
-  <div class="todo-head"><h2 id="falta-title">O que falta até à entrega final</h2><span class="cap">estado a 3 Dez</span></div>
-  <p>As duas checkpoints estão cumpridas: os 11 passos correm e há resultados. Falta confirmá-los com anotação humana, decidir até onde levar as experiências e escrever. Por ordem:</p>
+  <div class="todo-head"><h2 id="falta-title">O que falta até à entrega final</h2><span class="cap">estado a 9 Dez</span></div>
+  <p>Da lista de 3 Dez, ficou feito tudo o que não era anotação: os resultados com o protocolo corrigido, a variante GCR, a análise de erros, a decisão sobre o tamanho, o relatório e os slides. O que resta, por ordem:</p>
   <div class="todo-group">
-    <h3><span>Primeiro: confirmar os números</span><time>esta semana</time></h3>
+    <h3><span>Primeiro: a anotação</span><time>sugestão: até 11 Dez</time></h3>
     <ul class="todo-list">
-      <li><span class="who you">vocês</span><div><p><b>Auditar as 30 perguntas mistas.</b> Ver se as respostas certas do enredo, que vêm da anotação do Claude, estão mesmo certas. Se houver muitos erros, corrigir a anotação e voltar a correr o passo 10 e a matriz (~13 h).</p><code>data/annotation/mixed_questions_audit.csv</code></div></li>
-      <li><span class="who you">vocês</span><div><p><b>Anotar a folha de precisão.</b> 200 factos do <code>gemma3:12b</code>, 40 por nível de confiança. Dá a precisão e a calibração humanas, e diz quanto o Claude concorda convosco.</p><code>precision_sheet.csv → src/p8_evaluation/extraction_metrics.py</code></div></li>
-      <li><span class="who you">os dois</span><div><p><b>Anotar a folha de recall.</b> 50 filmes anotados de raiz, cada um em separado: recall e κ de Cohen.</p><code>recall_sheet.csv</code></div></li>
-      <li><span class="who you">vocês</span><div><p><b>Guardar no GitHub.</b> Commit e push do trabalho (só com o vosso OK) e juntar o ramo <code>checkpoint-1</code> ao <code>main</code> com o Ivan.</p></div></li>
+      <li><span class="who you">os dois</span><div><p><b>Folha de precisão.</b> 200 factos do <code>gemma3:12b</code> (40 por nível de confiança, 80 filmes), sem ver a confiança. O Rodrigo marca em <code>annotator_1</code> e o Ivan em <code>annotator_2</code>: <code>1</code> se a sinopse diz isso (explicitamente ou por implicação direta), <code>0</code> se não. Nas discordâncias decidem juntos em <code>final</code>. ~1 h cada.</p><code>data/annotation/precision_sheet.csv</code></div></li>
+      <li><span class="who you">os dois</span><div><p><b>Folha de recall.</b> 50 sinopses × 9 relações = 450 linhas: escrever os valores que a sinopse suporta, da lista <code>allowed_values</code>, ou <code>-</code> se nenhum. Cada um sozinho, sem ver o que o LLM disse, para o κ. ~1 h cada.</p><code>data/annotation/recall_sheet.csv</code></div></li>
+      <li><span class="who you">os dois</span><div><p><b>Auditoria das perguntas mistas.</b> 187 linhas (filme, sinopse, afirmação, por exemplo "protagonist occupation: spy") de 30 perguntas e 68 filmes: <code>1</code> se a sinopse suporta, <code>0</code> se não; depois <code>final</code> nas discordâncias.</p><code>data/annotation/mixed_audit_sheet.csv</code></div></li>
+      <li><span class="who done">como</span><div><p>Abrir <code>docs/anotar.html</code> no browser (duplo clique), carregar a folha e escolher a coluna. Teclas <code>1</code>/<code>0</code>, <code>←</code>/<code>→</code> para andar, <code>N</code> para uma nota; "Guardar CSV" e pôr por cima da original. A regra é a do prompt do LLM: só conta o que a sinopse suporta, não o que se sabe do filme. As folhas estão em <code>data/</code>, que não vai para o git: passem os CSV por outro meio.</p></div></li>
     </ul>
   </div>
   <div class="todo-group">
-    <h3><span>Depois: melhorar as experiências</span><time>sugestão: até 9 Dez</time></h3>
+    <h3><span>Depois: um comando</span><time>logo a seguir</time></h3>
     <ul class="todo-list">
-      <li><span class="who you">Ivan</span><div><p><b>Melhor extrator.</b> Experimentar o <code>gemma3:12b</code> com o prompt v2 e <code>--shuffle</code> (~3 h neste PC); no <code>gemma3:4b</code> esta combinação baixou o erro de calibração de 0.43 para 0.22. Uma confiança mais fiel é o que falta para o filtro por confiança funcionar.</p></div></li>
-      <li><span class="who you">vocês</span><div><p><b>Decidir o tamanho final.</b> A proposta fala de 2–3 mil filmes. Com o <code>gemma3:12b</code> este PC precisa de ~97 s por filme (~54 h para 2000), e depois da matriz outra vez. Ou uma GPU maior, ou um N menor justificado no relatório com o piloto de velocidade.</p></div></li>
-      <li><span class="who you">vocês</span><div><p><b>Decidir a versão de "escolher entre caminhos reais".</b> A proposta usa o modelo GCR dos autores ou um Qwen2-0.5B afinado; a nossa é uma versão simplificada. Implementar o original ou explicar a diferença, e ver porque perde 7 pontos com o enredo nas perguntas de controlo.</p></div></li>
-      <li><span class="who ai">Claude</span><div><p><b>Pôr a confiança a servir para alguma coisa.</b> Testar o expoente α da pontuação e outros limiares, e repetir com o melhor extrator e com a calibração humana.</p></div></li>
-      <li><span class="who you">vocês + Claude</span><div><p><b>Análise de erros.</b> Porque é que o plano de uma vez só responde a 32%, porque é que o passo a passo responde fora do caminho, e onde o enredo ajuda e onde engana. Exemplos por maneira, por relação do enredo e por nº de saltos.</p></div></li>
+      <li><span class="who you">vocês</span><div><p><b>Pôr os números no relatório.</b> Calcula a precisão, o recall, o κ, o ECE e a auditoria, refaz o diagrama de fiabilidade com as vossas etiquetas, escreve <code>human_values.tex</code>, refaz o PDF e imprime as frases para os slides. Depois, releiam as frases à volta: o texto diz, por exemplo, que a confiança ordena os factos, e isso tem de continuar a ser verdade.</p><code>.venv/Scripts/python.exe report/fill_annotation.py</code></div></li>
+      <li><span class="who ai">Claude</span><div><p><b>Atualizar os slides 5 e 13 e o guião</b> com as frases que o comando imprime, e o relatório se algum número mudar o sentido de uma frase.</p></div></li>
     </ul>
   </div>
   <div class="todo-group">
     <h3><span>Relatório final</span><time datetime="2026-12-12">12 Dez</time></h3>
     <ul class="todo-list">
-      <li><span class="who you">os dois</span><div><p><b>Escrever o artigo.</b> Até 8 páginas a 2 colunas no formato IJCAI, entregue no Inforestudante. Estrutura sugerida: introdução, trabalho relacionado (da revisão de literatura), a pipeline (passos 1–11), resultados (os desta página), análise de erros e limitações (anotação do Claude, 100 filmes, uma corrida, versão simplificada do GCR).</p></div></li>
+      <li><span class="who you">os dois</span><div><p><b>Ler o PDF inteiro e submeter</b> no Inforestudante. Até 8 páginas a 2 colunas no formato IJCAI (hoje são 7). Confirmar nomes e números de estudante e a secção sobre o uso de IA generativa.</p><code>report/final_report.pdf</code></div></li>
     </ul>
   </div>
   <div class="todo-group">
     <h3><span>Apresentação</span><time>14, 16 ou 17 Dez</time></h3>
     <ul class="todo-list">
-      <li><span class="who you">os dois</span><div><p><b>10 minutos, obrigatória.</b> Os dois presentes, seguida de uma discussão com o professor. Esta página e o gráfico dos resultados podem servir de base aos slides.</p></div></li>
+      <li><span class="who you">os dois</span><div><p><b>Escolher o dia e ensaiar.</b> 13 slides em 10 minutos (~45 s cada), os dois presentes, seguidos de uma discussão com o professor. Guião em <code>report/apresentacao.md</code>. Para as perguntas, ter abertas as páginas dos caminhos e do grafo 3D.</p></div></li>
+    </ul>
+  </div>
+  <div class="todo-group">
+    <h3><span>Arrumar</span><time>quando der</time></h3>
+    <ul class="todo-list">
+      <li><span class="who you">Rodrigo</span><div><p><b>Partilhar os artefactos privados</b> (slides, caminhos e grafo 3D) com o Ivan.</p></div></li>
+      <li><span class="who you">os dois</span><div><p><b>Juntar os ramos ao <code>main</code></b>, se quiserem um ramo principal atualizado: <code>checkpoint-1</code> e <code>checkpoint-2</code> estão cada um no seu ramo.</p></div></li>
+    </ul>
+  </div>
+  <div class="todo-group">
+    <h3><span>Da lista de 3 Dez, já decidido</span><time>5 Dez</time></h3>
+    <ul class="todo-list">
+      <li><span class="who done">decidido</span><div><p><b>Tamanho final: ficam 100 filmes.</b> O relatório justifica-o com o piloto de velocidade e com o gold das perguntas mistas, que tem de ser verificável à mão.</p></div></li>
+      <li><span class="who done">feito</span><div><p><b>Versão de "escolher entre caminhos reais": a GCR da proposta foi implementada</b> (S3F) e empata com a nossa versão simplificada.</p></div></li>
+      <li><span class="who done">decidido</span><div><p><b>α da pontuação fica 1.</b> No S1, S2 e S3 só reescala as pontuações e não muda nenhuma ordem; só no S3F conta.</p></div></li>
+      <li><span class="who done">feito</span><div><p><b>Análise de erros</b> por maneira, por relação do enredo e por nº de saltos, em <code>reports/qa/error_analysis.md</code> e no relatório.</p></div></li>
+      <li><span class="who skip">não feito</span><div><p><b>Extrator com o prompt v2 e <code>--shuffle</code> no <code>gemma3:12b</code></b> (~3 h). Não corrido; o relatório dá o resultado no <code>gemma3:4b</code> (ECE 0.43 → 0.22) e deixa-o como trabalho futuro.</p></div></li>
     </ul>
   </div>
 </section>
 
-<footer>Dados: snapshot de 100 filmes do TMDB (11 Nov 2026); extração com <code>gemma3:12b</code> no Ollama, escolhido entre 8 corridas (16 Nov); perguntas e respostas com <code>qwen2.5:7b</code>, o modelo da proposta (2–3 Dez). Os números da extração e das respostas certas do enredo são provisórios até à vossa anotação.</footer>
+<footer>Dados: snapshot de 100 filmes do TMDB (11 Nov 2026); extração com <code>gemma3:12b</code> no Ollama, escolhido entre 8 corridas (16 Nov); perguntas e respostas com <code>qwen2.5:7b</code>, o modelo da proposta, e o S3F com um Qwen2-0.5B afinado; teste corrido uma vez (3–5 Dez). Página atualizada a 9 Dez. Os números da extração e das respostas certas do enredo são provisórios até à vossa anotação.</footer>
 
 </div>
 
@@ -937,20 +1154,22 @@ document.querySelectorAll("[data-copy]").forEach(function (button) {
         ["Modelo sozinho", [["none", 15.8, 16.0, 98.0, 150]]],
         ["Pesquisa nas sinopses", [["none", 33.8, 36.0, 94.7, 150]]],
         ["Consulta escrita pelo modelo", [["base", 1.1, 0.7, 1.3, 150], ["enr", 18.3, 17.3, 22.7, 150]]],
-        ["Plano de uma vez", [["base", 9.6, 9.3, 15.3, 150], ["enr", 18.0, 17.3, 32.0, 150]]],
+        ["Plano de uma vez", [["base", 11.0, 10.7, 21.3, 150], ["enr", 35.9, 36.7, 58.7, 150]]],
         ["Passo a passo", [["base", 16.9, 12.0, 100, 150], ["enr", 34.6, 30.7, 100, 150]]],
-        ["Escolher entre caminhos reais", [["base", 25.2, 26.0, 58.7, 150], ["enr", 50.1, 49.3, 78.7, 150]]]
+        ["Escolher entre caminhos reais", [["base", 43.7, 35.3, 100, 150], ["enr", 67.6, 68.7, 100, 150]]],
+        ["Modelo pequeno treinado", [["base", 41.2, 28.0, 100, 150], ["enr", 68.4, 70.0, 100, 150]]]
       ]
     },
     template: {
-      note: "Para poupar tempo, cada maneira correu num subconjunto fixo: 300 perguntas (modelo sozinho, pesquisa, plano de uma vez), 90 (consulta escrita, caminhos reais) ou 60 (passo a passo).",
+      note: "Para poupar tempo, cada maneira correu num subconjunto fixo: 300 perguntas (modelo sozinho, pesquisa, plano de uma vez), 90 (consulta escrita, caminhos reais, modelo pequeno) ou 60 (passo a passo).",
       rows: [
         ["Modelo sozinho", [["none", 22.1, 39.0, 91.7, 300]]],
         ["Pesquisa nas sinopses", [["none", 49.4, 62.3, 94.0, 300]]],
         ["Consulta escrita pelo modelo", [["base", 55.6, 55.6, 62.2, 90], ["enr", 56.6, 57.8, 67.8, 90]]],
-        ["Plano de uma vez", [["base", 36.1, 36.0, 48.7, 300], ["enr", 34.8, 35.0, 52.7, 300]]],
+        ["Plano de uma vez", [["base", 48.4, 47.7, 67.7, 300], ["enr", 50.6, 49.7, 78.7, 300]]],
         ["Passo a passo", [["base", 55.4, 53.3, 96.7, 60], ["enr", 57.4, 56.7, 100, 60]]],
-        ["Escolher entre caminhos reais", [["base", 80.6, 86.7, 97.8, 90], ["enr", 73.6, 83.3, 93.3, 90]]]
+        ["Escolher entre caminhos reais", [["base", 91.3, 90.0, 100, 90], ["enr", 90.5, 88.9, 100, 90]]],
+        ["Modelo pequeno treinado", [["base", 95.5, 92.2, 100, 90], ["enr", 95.5, 92.2, 100, 90]]]
       ]
     }
   };
