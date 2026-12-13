@@ -1,0 +1,141 @@
+{
+  "films_with_p840": 94,
+  "chance_per_location": {
+    "united-states": 0.5957,
+    "united-kingdom": 0.2128,
+    "france": 0.0532,
+    "italy": 0.0319,
+    "germany": 0.0319,
+    "japan": 0.0319,
+    "australia": 0.0319,
+    "new-york-city": 0.2021,
+    "los-angeles": 0.0851,
+    "london": 0.1809,
+    "paris": 0.0532,
+    "tokyo": 0.0213
+  },
+  "per_model": {
+    "llama3.2:3b": {
+      "facts": 179,
+      "wikidata_confirms": 0.4972,
+      "chance": 0.3304,
+      "judge_precision": 0.1173,
+      "facts_at_majority": 93,
+      "at_majority": {
+        "wikidata_confirms": 0.6882,
+        "chance": 0.4143,
+        "judge_precision": 0.1935
+      }
+    },
+    "qwen2.5:3b": {
+      "facts": 225,
+      "wikidata_confirms": 0.3378,
+      "chance": 0.2513,
+      "judge_precision": 0.08,
+      "facts_at_majority": 126,
+      "at_majority": {
+        "wikidata_confirms": 0.4048,
+        "chance": 0.2579,
+        "judge_precision": 0.127
+      }
+    },
+    "gemma3:4b": {
+      "facts": 66,
+      "wikidata_confirms": 0.4545,
+      "chance": 0.2995,
+      "judge_precision": 0.197,
+      "facts_at_majority": 44,
+      "at_majority": {
+        "wikidata_confirms": 0.4773,
+        "chance": 0.3068,
+        "judge_precision": 0.2727
+      }
+    },
+    "qwen2.5:7b": {
+      "facts": 115,
+      "wikidata_confirms": 0.6348,
+      "chance": 0.3597,
+      "judge_precision": 0.1652,
+      "facts_at_majority": 85,
+      "at_majority": {
+        "wikidata_confirms": 0.7176,
+        "chance": 0.3966,
+        "judge_precision": 0.1882
+      }
+    },
+    "gemma3:12b": {
+      "facts": 47,
+      "wikidata_confirms": 0.766,
+      "chance": 0.4346,
+      "judge_precision": 0.2979,
+      "facts_at_majority": 36,
+      "at_majority": {
+        "wikidata_confirms": 0.8611,
+        "chance": 0.4592,
+        "judge_precision": 0.3889
+      }
+    }
+  },
+  "per_level_pooled": {
+    "1": {
+      "facts": 172,
+      "wikidata_confirms": 0.2849,
+      "chance": 0.2227,
+      "judge_precision": 0.0291
+    },
+    "2": {
+      "facts": 76,
+      "wikidata_confirms": 0.3553,
+      "chance": 0.318,
+      "judge_precision": 0.0526
+    },
+    "3": {
+      "facts": 55,
+      "wikidata_confirms": 0.4364,
+      "chance": 0.301,
+      "judge_precision": 0.0727
+    },
+    "4": {
+      "facts": 82,
+      "wikidata_confirms": 0.4146,
+      "chance": 0.309,
+      "judge_precision": 0.0854
+    },
+    "5": {
+      "facts": 247,
+      "wikidata_confirms": 0.6883,
+      "chance": 0.376,
+      "judge_precision": 0.2632
+    }
+  },
+  "by_judge_label": {
+    "pooled": {
+      "judge wrong": {
+        "facts": 547,
+        "wikidata_confirms": 0.4059,
+        "chance": 0.3024,
+        "judge_precision": 0.0
+      },
+      "judge correct": {
+        "facts": 85,
+        "wikidata_confirms": 0.9647,
+        "chance": 0.3742,
+        "judge_precision": 1.0
+      }
+    },
+    "final": {
+      "judge wrong": {
+        "facts": 33,
+        "wikidata_confirms": 0.6667,
+        "chance": 0.4687,
+        "judge_precision": 0.0
+      },
+      "judge correct": {
+        "facts": 14,
+        "wikidata_confirms": 1.0,
+        "chance": 0.3541,
+        "judge_precision": 1.0
+      }
+    }
+  }
+}

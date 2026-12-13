@@ -1,0 +1,101 @@
+# Anotacao feita por Claude (IA), nao por humanos. Formato: filme | relacao: valor*, valor | ... (* = core)
+157336 | env: outer space* | evt: journey* | goal: success | occ: astronaut* | age: adult
+27205 | occ: criminal*, spy | age: adult | goal: return home, success | evt: heist | thm: redemption
+24428 | goal: save the world* | occ: spy | age: adult | thm: good versus evil
+155 | ant: criminal organisation*, supervillain | goal: justice*, protect someone | env: urban* | thm: good versus evil | age: adult
+19995 | per: far future*, near future | occ: soldier* | env: outer space | goal: protect someone* | thm: loyalty | age: adult
+293660 | occ: soldier*, assassin | goal: revenge* | age: adult | thm: identity
+299536 | ant: supervillain*, alien | goal: save the world*, protect someone | thm: good versus evil | env: outer space
+550 | occ: businessperson | age: adult
+278 | env: prison* | per: early 20th century | occ: businessperson* | evt: murder*, trial | goal: freedom | thm: corruption, friendship, freedom, redemption | ant: corrupt official* | age: adult
+680 | occ: assassin*, athlete, criminal | ant: criminal organisation | age: adult
+13 | goal: love* | thm: love* | age: adult
+118340 | env: outer space* | evt: kidnapping | goal: survival | age: adult
+671 | age: child* | env: school*, fantasy world | goal: uncover the truth* | evt: death of a loved one, murder | occ: student* | thm: coming of age, family, identity, good versus evil
+299534 | ant: supervillain* | goal: save the world* | thm: good versus evil, sacrifice
+603 | per: far future*, near future | ant: artificial intelligence* | occ: criminal | evt: war | goal: freedom | thm: freedom
+1726 | occ: businessperson, scientist | evt: kidnapping* | goal: escape, justice | thm: good versus evil | age: adult
+68718 | goal: rescue*, love, protect someone | loc: United States* | env: rural | per: 19th century | thm: freedom, love, family | age: adult
+120 | age: young adult | evt: journey* | goal: save the world | ant: supernatural entity | env: fantasy world | thm: friendship, good versus evil, loyalty
+475557 | per: late 20th century* | occ: criminal | env: urban* | age: adult | thm: identity
+597 | env: at sea* | per: early 20th century* | evt: journey | age: elderly, young adult
+122 | evt: war*, journey* | goal: save the world* | thm: good versus evil*, friendship, loyalty | env: fantasy world | ant: supernatural entity
+106646 | loc: New York City*, United States | occ: businessperson* | env: urban | thm: corruption* | evt: investigation, trial, con | ant: criminal organisation | age: adult
+11324 | occ: police officer*, detective, soldier | evt: investigation* | goal: uncover the truth* | loc: United States | age: adult | env: prison
+99861 | ant: supervillain*, artificial intelligence | goal: save the world*, protect someone | thm: good versus evil
+49026 | ant: terrorist*, supervillain | goal: protect someone | env: urban* | thm: sacrifice, redemption
+16869 | per: World War II* | loc: France*, Paris* | occ: soldier* | evt: war*, murder | goal: revenge | ant: government | env: urban | age: adult, teenager | thm: good versus evil
+121 | evt: journey* | ant: supernatural entity, supervillain | env: fantasy world | goal: save the world | thm: good versus evil
+76341 | env: desert* | goal: survival*, escape, freedom | per: near future, far future | thm: freedom
+271110 | ant: government, rival | evt: war, betrayal | thm: loyalty, friendship, freedom
+672 | env: school*, fantasy world* | occ: student* | age: child | goal: protect someone | thm: friendship
+315635 | age: teenager* | occ: student* | loc: New York City*, United States | env: urban* | ant: supervillain | goal: justice, protect someone | thm: identity, coming of age
+284054 | occ: politician | goal: protect someone, power | ant: rival* | thm: family, loyalty | age: adult
+807 | occ: detective*, police officer | ant: serial killer* | evt: investigation*, murder* | goal: justice, uncover the truth | age: adult | thm: good versus evil
+284052 | occ: doctor* | goal: save the world* | thm: redemption, good versus evil | age: adult
+150540 | age: child* | evt: journey* | goal: return home* | env: urban | thm: coming of age
+68721 | ant: terrorist* | goal: revenge* | evt: journey
+70160 | age: teenager, young adult | ant: government*, corrupt official | evt: competition* | goal: survival*, protect someone | thm: sacrifice*, freedom, family, social class | per: near future
+673 | env: school*, fantasy world | occ: student* | evt: time travel*, prison escape* | age: child, teenager | ant: supernatural entity
+283995 | goal: uncover the truth*, protect someone | thm: family*
+634649 | thm: identity*
+272 | occ: businessperson | goal: justice*, uncover the truth | env: urban* | thm: corruption*, identity*, good versus evil | ant: criminal organisation, corrupt official | age: adult
+1771 | per: World War II* | occ: soldier* | evt: war* | goal: save the world* | ant: supervillain, criminal organisation, government | loc: New York City, United States | age: adult | thm: good versus evil
+10138 | occ: scientist, businessperson | ant: government | thm: identity | age: adult
+22 | evt: kidnapping* | goal: rescue* | env: at sea* | ant: supernatural entity, criminal organisation | occ: criminal | age: adult
+10195 | occ: soldier | evt: war*, invasion* | ant: supernatural entity, supervillain | goal: save the world, protect someone | thm: redemption, family | env: fantasy world
+674 | evt: competition* | env: school, fantasy world | occ: student | ant: monster, supernatural entity, supervillain | goal: survival, uncover the truth
+284053 | goal: return home*, save the world, protect someone | env: outer space, prison | ant: supervillain, supernatural entity | evt: prison escape
+105 | age: teenager* | evt: time travel* | goal: return home* | per: late 20th century* | thm: family, friendship
+12445 | ant: supervillain, supernatural entity | goal: save the world | thm: good versus evil* | evt: journey | age: young adult | env: fantasy world
+297761 | occ: criminal*, soldier | goal: freedom | loc: United States | env: prison | thm: redemption
+14160 | age: elderly* | evt: journey | thm: redemption, friendship
+286217 | occ: astronaut* | env: outer space*, desert | goal: survival*, return home | evt: natural disaster | per: near future | age: adult
+135397 |
+98 | occ: soldier* | per: ancient times* | loc: Italy | ant: corrupt official | evt: competition | goal: survival | age: adult | thm: corruption
+354912 | occ: musician | goal: uncover the truth*, success | evt: journey* | env: fantasy world* | thm: family*, identity
+557 | age: teenager* | occ: student* | thm: coming of age, identity
+496243 | thm: social class*, family | goal: wealth, survival
+245891 | occ: assassin* | goal: revenge* | ant: criminal organisation* | age: adult
+675 | env: school* | occ: student* | age: teenager | goal: protect someone | ant: supervillain, supernatural entity | thm: good versus evil
+102899 | occ: criminal* | evt: heist* | goal: save the world*, protect someone | thm: redemption
+767 | env: school*, fantasy world | occ: student | thm: love*, good versus evil | ant: supervillain, supernatural entity
+297762 | per: World War I* | evt: war* | goal: save the world | thm: good versus evil*
+37165 | env: small town* | occ: businessperson | goal: uncover the truth* | thm: identity, freedom | per: present day | age: adult
+12 | loc: Australia* | env: at sea* | evt: kidnapping, journey* | goal: rescue*, return home, protect someone | age: child, adult | thm: family*
+10681 | env: outer space* | evt: journey | goal: love | per: far future* | thm: love
+140607 | ant: supervillain | thm: good versus evil | env: outer space | evt: war
+263115 | per: near future* | goal: protect someone
+12444 | goal: save the world | evt: journey, death of a loved one* | ant: supervillain, supernatural entity, criminal organisation | age: young adult, teenager | thm: good versus evil
+346364 | env: small town* | loc: United States* | age: child* | ant: monster*, supernatural entity | thm: friendship, coming of age
+862 | ant: rival* | thm: friendship*, loyalty | evt: betrayal | goal: return home
+100402 | loc: United States*, New York City | env: urban | goal: uncover the truth*, save the world | evt: investigation | ant: supervillain | occ: soldier, spy | per: present day
+210577 | evt: investigation | age: adult
+585 | env: fantasy world | goal: protect someone, return home | thm: friendship
+8587 | ant: family member*, supervillain | evt: betrayal*, death of a loved one | age: child, young adult | goal: power, return home | thm: identity, coming of age, family, redemption
+49051 | evt: journey* | ant: monster* | env: mountains, fantasy world | goal: return home
+329865 | ant: alien | occ: scientist | goal: uncover the truth* | evt: invasion | age: adult
+259316 | per: early 20th century* | loc: United States* | ant: government | env: fantasy world | age: adult
+497 | env: prison* | occ: police officer | goal: protect someone* | loc: United States | thm: faith | age: adult
+281957 | per: 19th century* | goal: revenge* | evt: betrayal | age: adult | env: rural | loc: United States
+383498 | occ: assassin, soldier | goal: protect someone*, rescue | ant: supervillain | thm: good versus evil | age: adult
+24 | occ: assassin* | goal: revenge* | evt: betrayal* | ant: criminal organisation | age: adult
+694 | age: adult | env: rural | thm: family
+419430 | goal: uncover the truth* | loc: United States | env: rural | age: adult
+808 | goal: rescue* | ant: monster* | env: fantasy world | evt: journey, kidnapping | thm: friendship, identity
+209112 | ant: rival* | evt: war | goal: save the world | env: urban
+9806 | env: suburban* | occ: businessperson | age: adult | thm: family*
+1930 | age: teenager* | occ: student* | thm: identity, coming of age
+129 | age: child* | env: fantasy world* | goal: rescue*, protect someone | thm: family*, coming of age
+2062 | loc: Paris*, France | env: urban | goal: success* | thm: ambition, identity, family, friendship
+1891 | ant: government*, supervillain | evt: betrayal, kidnapping | thm: good versus evil | env: outer space
+77338 | thm: social class*, friendship | age: adult, young adult
+101299 | ant: government* | evt: competition | thm: freedom | goal: survival
+76338 | goal: save the world* | evt: journey* | ant: alien, supervillain, supernatural entity | thm: sacrifice*, love | env: outer space
+274 | occ: student*, police officer, detective | evt: investigation* | ant: serial killer* | env: prison | loc: United States | age: young adult | goal: uncover the truth
+381288 | evt: kidnapping* | goal: survival | thm: identity* | age: teenager
+18785 | evt: wedding* | goal: rescue, uncover the truth | thm: friendship* | age: adult
+269149 | occ: police officer* | evt: investigation*, con | goal: success*, uncover the truth | env: urban | thm: ambition, identity, friendship
+313369 | occ: musician* | goal: success*, love | thm: love*, ambition | age: young adult, adult | env: urban
+205596 | per: World War II* | loc: United Kingdom* | occ: scientist*, spy | evt: war | goal: success | age: adult
+198663 | age: teenager* | goal: escape*, uncover the truth* | thm: identity, freedom | env: prison

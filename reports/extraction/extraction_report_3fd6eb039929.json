@@ -1,0 +1,51 @@
+{
+  "generated_utc": "2026-11-16T06:44:26+00:00",
+  "run_id": "3fd6eb039929",
+  "model": "gemma3:4b",
+  "base_url": "http://localhost:11434/v1",
+  "samples_per_synopsis": 5,
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "max_values_per_relation": 3,
+  "snapshot_utc": "2026-11-11T23:40:13+00:00",
+  "samples_file": "data/extraction/runs/samples_3fd6eb039929.jsonl",
+  "missing_movies": 0,
+  "prompt_file": "config/prompts/extraction_prompt_v2.txt",
+  "shuffle_values": true,
+  "label": "gemma3:4b + extraction_prompt_v2 + shuffle",
+  "movies": 100,
+  "samples": 500,
+  "json_object_rate": 1.0,
+  "truncated_samples": 0,
+  "facts": 1592,
+  "facts_per_movie": 15.92,
+  "facts_by_relation": {
+    "antagonistType": 103,
+    "narrativeLocation": 121,
+    "plotEvent": 292,
+    "protagonistAgeGroup": 139,
+    "protagonistGoal": 262,
+    "protagonistOccupation": 178,
+    "settingEnvironment": 125,
+    "theme": 253,
+    "timePeriod": 119
+  },
+  "facts_by_support": {
+    "1": 563,
+    "2": 307,
+    "3": 238,
+    "4": 178,
+    "5": 306
+  },
+  "movies_without_facts": 0,
+  "latency_seconds_per_movie": 75.46,
+  "throughput_basis": "wall clock of this run",
+  "seconds_per_movie": 38.22,
+  "projected_hours": {
+    "2000": 21.23,
+    "2500": 26.54,
+    "3000": 31.85
+  },
+  "movies_timed": 97,
+  "wall_seconds_timed": 3707.1
+}

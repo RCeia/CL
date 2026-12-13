@@ -1,0 +1,434 @@
+12 | narrativeLocation | Italy | 1
+12 | narrativeLocation | London | 1
+12 | plotEvent | natural disaster | 1
+12 | settingEnvironment | desert | 1
+12 | settingEnvironment | polar | 1
+22 | narrativeLocation | Italy | 1
+22 | protagonistOccupation | doctor | 1
+22 | timePeriod | early modern period | 1
+22 | timePeriod | medieval | 1
+24 | narrativeLocation | Italy | 1
+98 | narrativeLocation | Los Angeles | 1
+105 | narrativeLocation | Paris | 1
+105 | protagonistOccupation | assassin | 1
+120 | antagonistType | alien | 1
+120 | plotEvent | terrorist attack | 1
+120 | settingEnvironment | desert | 1
+121 | narrativeLocation | London | 3
+121 | narrativeLocation | Los Angeles | 1
+121 | settingEnvironment | school | 1
+122 | timePeriod | 19th century | 1
+129 | narrativeLocation | London | 2
+129 | narrativeLocation | New York City | 1
+129 | narrativeLocation | Tokyo | 1
+129 | narrativeLocation | United Kingdom | 2
+129 | plotEvent | time travel | 1
+129 | plotEvent | trial | 1
+155 | antagonistType | alien | 1
+155 | plotEvent | epidemic | 1
+155 | protagonistGoal | escape | 1
+155 | protagonistGoal | return home | 1
+155 | protagonistOccupation | soldier | 1
+155 | theme | ambition | 3
+272 | narrativeLocation | United Kingdom | 1
+272 | plotEvent | journey | 1
+272 | plotEvent | time travel | 1
+272 | settingEnvironment | prison | 1
+272 | theme | loyalty | 1
+274 | narrativeLocation | Japan | 1
+278 | narrativeLocation | Los Angeles | 1
+278 | narrativeLocation | Paris | 1
+278 | narrativeLocation | Tokyo | 1
+278 | plotEvent | kidnapping | 1
+278 | timePeriod | present day | 1
+497 | narrativeLocation | Japan | 1
+497 | narrativeLocation | New York City | 2
+497 | narrativeLocation | Paris | 2
+497 | plotEvent | journey | 1
+497 | protagonistGoal | freedom | 1
+497 | protagonistGoal | revenge | 2
+497 | protagonistOccupation | assassin | 1
+497 | protagonistOccupation | lawyer | 1
+497 | settingEnvironment | at sea | 2
+497 | settingEnvironment | urban | 1
+550 | plotEvent | kidnapping | 1
+550 | settingEnvironment | jungle | 1
+550 | settingEnvironment | prison | 1
+550 | theme | loyalty | 1
+557 | protagonistOccupation | athlete | 1
+557 | protagonistOccupation | detective | 1
+557 | settingEnvironment | at sea | 1
+557 | settingEnvironment | rural | 1
+557 | theme | family | 1
+585 | narrativeLocation | Australia | 1
+585 | narrativeLocation | Germany | 2
+585 | narrativeLocation | Italy | 1
+585 | narrativeLocation | London | 1
+585 | plotEvent | time travel | 1
+585 | protagonistGoal | uncover the truth | 1
+585 | protagonistOccupation | spy | 1
+585 | settingEnvironment | school | 1
+585 | settingEnvironment | small town | 2
+585 | theme | freedom | 1
+597 | narrativeLocation | Italy | 1
+597 | settingEnvironment | jungle | 1
+603 | narrativeLocation | Los Angeles | 1
+603 | plotEvent | epidemic | 1
+603 | protagonistGoal | protect someone | 1
+603 | settingEnvironment | prison | 1
+671 | settingEnvironment | polar | 1
+671 | timePeriod | late 20th century | 1
+672 | narrativeLocation | Australia | 1
+672 | narrativeLocation | Los Angeles | 1
+672 | narrativeLocation | Paris | 2
+672 | plotEvent | war | 1
+672 | settingEnvironment | jungle | 1
+672 | settingEnvironment | prison | 1
+672 | settingEnvironment | rural | 1
+673 | narrativeLocation | New York City | 2
+674 | narrativeLocation | Japan | 1
+674 | plotEvent | epidemic | 1
+674 | protagonistOccupation | assassin | 1
+674 | protagonistOccupation | spy | 2
+675 | narrativeLocation | New York City | 1
+675 | narrativeLocation | Paris | 1
+675 | narrativeLocation | United States | 2
+675 | protagonistOccupation | police officer | 2
+675 | settingEnvironment | suburban | 1
+675 | timePeriod | early modern period | 1
+675 | timePeriod | near future | 1
+680 | antagonistType | corrupt official | 4
+680 | settingEnvironment | at sea | 1
+680 | settingEnvironment | prison | 1
+694 | protagonistAgeGroup | young adult | 1
+694 | protagonistOccupation | assassin | 1
+694 | protagonistOccupation | doctor | 1
+694 | protagonistOccupation | journalist | 1
+694 | protagonistOccupation | spy | 1
+694 | settingEnvironment | at sea | 1
+694 | settingEnvironment | desert | 1
+694 | settingEnvironment | jungle | 1
+694 | theme | identity | 1
+767 | narrativeLocation | France | 1
+767 | protagonistAgeGroup | child | 1
+767 | protagonistGoal | return home | 1
+807 | narrativeLocation | Italy | 1
+807 | settingEnvironment | at sea | 1
+807 | theme | love | 1
+808 | narrativeLocation | London | 1
+808 | narrativeLocation | Los Angeles | 1
+808 | protagonistOccupation | businessperson | 1
+862 | protagonistOccupation | assassin | 1
+862 | protagonistOccupation | teacher | 2
+862 | settingEnvironment | fantasy world | 1
+862 | settingEnvironment | rural | 1
+862 | settingEnvironment | school | 1
+862 | theme | corruption | 1
+862 | theme | freedom | 1
+1726 | narrativeLocation | Italy | 1
+1726 | narrativeLocation | London | 1
+1726 | plotEvent | natural disaster | 1
+1726 | protagonistOccupation | police officer | 2
+1726 | timePeriod | late 20th century | 1
+1771 | plotEvent | kidnapping | 1
+1771 | settingEnvironment | rural | 2
+1771 | theme | identity | 1
+1891 | narrativeLocation | Italy | 1
+1891 | narrativeLocation | London | 1
+1891 | narrativeLocation | Paris | 2
+1891 | plotEvent | trial | 1
+1891 | protagonistGoal | success | 1
+1891 | protagonistOccupation | assassin | 1
+1930 | plotEvent | wedding | 1
+1930 | protagonistGoal | justice | 1
+1930 | theme | redemption | 1
+2062 | plotEvent | war | 1
+2062 | settingEnvironment | jungle | 1
+8587 | antagonistType | supernatural entity | 2
+8587 | narrativeLocation | Japan | 1
+8587 | narrativeLocation | Los Angeles | 1
+8587 | narrativeLocation | Tokyo | 1
+8587 | plotEvent | heist | 1
+8587 | plotEvent | natural disaster | 1
+8587 | settingEnvironment | school | 1
+9806 | narrativeLocation | New York City | 1
+9806 | plotEvent | journey | 1
+9806 | protagonistGoal | rescue | 1
+10195 | narrativeLocation | Japan | 1
+10195 | narrativeLocation | New York City | 2
+10681 | settingEnvironment | suburban | 1
+10681 | timePeriod | near future | 1
+11324 | antagonistType | corrupt official | 2
+11324 | narrativeLocation | Japan | 1
+11324 | narrativeLocation | London | 1
+11324 | narrativeLocation | Los Angeles | 1
+11324 | narrativeLocation | Paris | 1
+11324 | protagonistGoal | save the world | 1
+11324 | protagonistOccupation | doctor | 1
+11324 | protagonistOccupation | writer | 1
+11324 | settingEnvironment | at sea | 2
+11324 | settingEnvironment | fantasy world | 1
+11324 | theme | loyalty | 1
+12444 | antagonistType | monster | 1
+12444 | narrativeLocation | Japan | 1
+12444 | narrativeLocation | New York City | 1
+12444 | narrativeLocation | Paris | 1
+12444 | theme | family | 3
+12445 | narrativeLocation | France | 1
+12445 | narrativeLocation | Italy | 1
+12445 | protagonistAgeGroup | child | 1
+14160 | narrativeLocation | Japan | 1
+14160 | narrativeLocation | New York City | 1
+14160 | protagonistOccupation | police officer | 1
+14160 | settingEnvironment | small town | 1
+16869 | narrativeLocation | Germany | 1
+16869 | narrativeLocation | Japan | 1
+16869 | plotEvent | con | 2
+16869 | protagonistGoal | protect someone | 1
+16869 | protagonistOccupation | detective | 1
+16869 | settingEnvironment | at sea | 2
+16869 | timePeriod | present day | 1
+18785 | protagonistGoal | save the world | 1
+19995 | narrativeLocation | Tokyo | 1
+24428 | plotEvent | con | 2
+24428 | plotEvent | kidnapping | 1
+24428 | protagonistGoal | justice | 1
+24428 | protagonistGoal | revenge | 1
+24428 | settingEnvironment | prison | 2
+27205 | antagonistType | corrupt official | 3
+27205 | narrativeLocation | Japan | 1
+27205 | narrativeLocation | New York City | 1
+27205 | plotEvent | murder | 2
+27205 | settingEnvironment | mountains | 1
+27205 | settingEnvironment | rural | 1
+37165 | narrativeLocation | Japan | 1
+37165 | narrativeLocation | Paris | 1
+37165 | protagonistOccupation | lawyer | 1
+37165 | protagonistOccupation | soldier | 1
+37165 | theme | grief | 1
+37165 | theme | sacrifice | 1
+49026 | antagonistType | alien | 1
+49026 | antagonistType | nature | 1
+49026 | antagonistType | serial killer | 1
+49026 | plotEvent | prison escape | 1
+49051 | narrativeLocation | Germany | 1
+49051 | plotEvent | con | 1
+49051 | protagonistAgeGroup | child | 2
+68718 | narrativeLocation | Paris | 1
+68718 | plotEvent | con | 1
+68718 | protagonistGoal | survival | 2
+68718 | theme | grief | 1
+68721 | protagonistGoal | freedom | 1
+68721 | protagonistOccupation | criminal | 1
+68721 | protagonistOccupation | spy | 1
+68721 | settingEnvironment | at sea | 1
+68721 | settingEnvironment | rural | 1
+70160 | narrativeLocation | Los Angeles | 2
+70160 | narrativeLocation | New York City | 1
+70160 | protagonistGoal | justice | 1
+70160 | protagonistOccupation | assassin | 1
+70160 | settingEnvironment | at sea | 1
+70160 | settingEnvironment | jungle | 1
+70160 | settingEnvironment | polar | 1
+76338 | narrativeLocation | Japan | 2
+76338 | protagonistGoal | success | 1
+76338 | protagonistGoal | uncover the truth | 3
+76341 | narrativeLocation | Japan | 2
+76341 | narrativeLocation | United Kingdom | 1
+76341 | plotEvent | time travel | 1
+76341 | protagonistOccupation | businessperson | 1
+76341 | protagonistOccupation | criminal | 1
+76341 | settingEnvironment | at sea | 2
+76341 | settingEnvironment | prison | 1
+76341 | settingEnvironment | suburban | 1
+76341 | theme | loyalty | 1
+77338 | narrativeLocation | London | 1
+77338 | narrativeLocation | United Kingdom | 1
+77338 | plotEvent | kidnapping | 1
+77338 | plotEvent | murder | 1
+77338 | protagonistOccupation | politician | 1
+99861 | narrativeLocation | London | 1
+99861 | narrativeLocation | Los Angeles | 2
+99861 | plotEvent | con | 1
+99861 | plotEvent | epidemic | 1
+99861 | protagonistOccupation | assassin | 1
+100402 | antagonistType | supernatural entity | 1
+100402 | narrativeLocation | United Kingdom | 1
+100402 | settingEnvironment | prison | 1
+100402 | settingEnvironment | school | 1
+100402 | settingEnvironment | small town | 1
+101299 | plotEvent | wedding | 1
+101299 | protagonistGoal | escape | 1
+101299 | protagonistOccupation | doctor | 1
+101299 | protagonistOccupation | journalist | 1
+101299 | settingEnvironment | jungle | 1
+101299 | settingEnvironment | mountains | 1
+101299 | settingEnvironment | school | 1
+102899 | protagonistOccupation | spy | 2
+102899 | settingEnvironment | rural | 2
+106646 | protagonistGoal | save the world | 1
+118340 | narrativeLocation | Italy | 1
+118340 | narrativeLocation | Tokyo | 1
+118340 | plotEvent | war | 2
+135397 | narrativeLocation | France | 1
+135397 | narrativeLocation | Germany | 1
+135397 | narrativeLocation | London | 1
+135397 | narrativeLocation | Paris | 1
+135397 | settingEnvironment | school | 1
+140607 | narrativeLocation | Germany | 1
+140607 | narrativeLocation | Japan | 1
+140607 | narrativeLocation | United Kingdom | 1
+140607 | plotEvent | con | 1
+140607 | protagonistGoal | escape | 3
+140607 | protagonistOccupation | businessperson | 1
+140607 | theme | love | 1
+150540 | narrativeLocation | Japan | 1
+150540 | plotEvent | death of a loved one | 2
+150540 | settingEnvironment | fantasy world | 1
+150540 | settingEnvironment | polar | 1
+157336 | protagonistOccupation | detective | 1
+157336 | protagonistOccupation | police officer | 1
+157336 | protagonistOccupation | spy | 1
+157336 | settingEnvironment | at sea | 1
+157336 | settingEnvironment | fantasy world | 1
+157336 | settingEnvironment | rural | 2
+198663 | narrativeLocation | Germany | 1
+198663 | narrativeLocation | Japan | 1
+198663 | narrativeLocation | London | 2
+198663 | protagonistAgeGroup | child | 3
+198663 | protagonistGoal | return home | 1
+198663 | settingEnvironment | fantasy world | 2
+198663 | settingEnvironment | school | 1
+198663 | theme | love | 1
+205596 | narrativeLocation | Japan | 1
+205596 | protagonistGoal | protect someone | 1
+205596 | settingEnvironment | at sea | 1
+205596 | settingEnvironment | jungle | 1
+209112 | protagonistGoal | success | 1
+209112 | protagonistGoal | uncover the truth | 1
+209112 | protagonistOccupation | politician | 1
+209112 | settingEnvironment | fantasy world | 1
+209112 | settingEnvironment | prison | 1
+209112 | theme | freedom | 1
+209112 | theme | love | 1
+209112 | theme | loyalty | 1
+209112 | timePeriod | World War I | 1
+210577 | protagonistGoal | return home | 1
+210577 | settingEnvironment | fantasy world | 1
+245891 | narrativeLocation | Los Angeles | 1
+245891 | plotEvent | journey | 1
+259316 | plotEvent | terrorist attack | 1
+259316 | protagonistOccupation | spy | 1
+263115 | protagonistOccupation | businessperson | 1
+263115 | settingEnvironment | prison | 1
+263115 | theme | ambition | 1
+263115 | timePeriod | late 20th century | 1
+269149 | narrativeLocation | Japan | 1
+269149 | narrativeLocation | London | 1
+269149 | plotEvent | kidnapping | 1
+269149 | protagonistOccupation | businessperson | 1
+269149 | settingEnvironment | at sea | 1
+269149 | settingEnvironment | jungle | 1
+269149 | settingEnvironment | rural | 2
+271110 | protagonistOccupation | spy | 1
+283995 | narrativeLocation | Japan | 1
+283995 | narrativeLocation | Los Angeles | 3
+283995 | narrativeLocation | Tokyo | 1
+283995 | plotEvent | heist | 2
+283995 | protagonistOccupation | assassin | 1
+283995 | settingEnvironment | jungle | 1
+283995 | settingEnvironment | school | 1
+283995 | theme | sacrifice | 1
+284052 | antagonistType | supernatural entity | 1
+284052 | plotEvent | wedding | 1
+284052 | protagonistGoal | love | 1
+284052 | theme | love | 1
+284053 | antagonistType | nature | 1
+284053 | narrativeLocation | New York City | 1
+284053 | narrativeLocation | Paris | 1
+284053 | plotEvent | con | 1
+284053 | protagonistGoal | uncover the truth | 1
+284053 | protagonistOccupation | detective | 1
+284053 | settingEnvironment | polar | 1
+284053 | theme | corruption | 2
+284053 | theme | freedom | 2
+284053 | theme | identity | 1
+284054 | narrativeLocation | Italy | 1
+284054 | narrativeLocation | London | 1
+284054 | narrativeLocation | Paris | 1
+284054 | plotEvent | heist | 3
+284054 | plotEvent | kidnapping | 1
+284054 | protagonistGoal | love | 1
+284054 | protagonistOccupation | assassin | 1
+284054 | protagonistOccupation | scientist | 2
+284054 | settingEnvironment | prison | 2
+284054 | settingEnvironment | small town | 1
+284054 | theme | love | 1
+284054 | timePeriod | near future | 1
+286217 | narrativeLocation | London | 1
+286217 | narrativeLocation | New York City | 2
+286217 | plotEvent | heist | 2
+293660 | antagonistType | supernatural entity | 1
+293660 | narrativeLocation | Los Angeles | 1
+293660 | settingEnvironment | rural | 1
+293660 | theme | loyalty | 1
+297761 | narrativeLocation | New York City | 1
+297761 | plotEvent | con | 1
+297761 | protagonistGoal | return home | 1
+297761 | protagonistOccupation | detective | 1
+297761 | settingEnvironment | jungle | 1
+299534 | narrativeLocation | Japan | 1
+299534 | narrativeLocation | Los Angeles | 1
+299534 | narrativeLocation | Tokyo | 1
+299534 | plotEvent | murder | 1
+299534 | protagonistOccupation | businessperson | 2
+299534 | settingEnvironment | at sea | 1
+299534 | settingEnvironment | prison | 1
+299534 | settingEnvironment | school | 1
+299536 | narrativeLocation | New York City | 1
+299536 | plotEvent | betrayal | 1
+299536 | plotEvent | con | 1
+299536 | protagonistOccupation | lawyer | 1
+299536 | theme | corruption | 2
+313369 | theme | freedom | 1
+329865 | narrativeLocation | Los Angeles | 2
+329865 | narrativeLocation | New York City | 1
+329865 | narrativeLocation | United Kingdom | 1
+329865 | theme | sacrifice | 1
+346364 | narrativeLocation | Japan | 3
+346364 | protagonistGoal | return home | 1
+346364 | settingEnvironment | school | 1
+354912 | plotEvent | time travel | 1
+354912 | plotEvent | war | 1
+354912 | protagonistGoal | save the world | 1
+354912 | settingEnvironment | small town | 1
+354912 | theme | ambition | 1
+354912 | theme | corruption | 1
+381288 | narrativeLocation | New York City | 1
+381288 | narrativeLocation | Paris | 1
+381288 | plotEvent | trial | 2
+381288 | protagonistGoal | revenge | 2
+381288 | protagonistGoal | save the world | 1
+381288 | protagonistOccupation | student | 1
+383498 | protagonistGoal | love | 1
+383498 | protagonistOccupation | police officer | 1
+383498 | theme | freedom | 1
+383498 | theme | loyalty | 1
+419430 | narrativeLocation | France | 1
+419430 | narrativeLocation | Los Angeles | 1
+419430 | plotEvent | con | 1
+419430 | protagonistOccupation | detective | 2
+419430 | settingEnvironment | at sea | 1
+419430 | settingEnvironment | mountains | 1
+475557 | antagonistType | supernatural entity | 1
+475557 | plotEvent | investigation | 1
+475557 | plotEvent | kidnapping | 1
+475557 | settingEnvironment | rural | 1
+475557 | theme | family | 1
+496243 | narrativeLocation | Italy | 1
+496243 | narrativeLocation | Paris | 1
+496243 | narrativeLocation | United Kingdom | 1
+496243 | protagonistGoal | return home | 1
+634649 | plotEvent | competition | 1
+634649 | protagonistOccupation | writer | 1
+634649 | theme | family | 1

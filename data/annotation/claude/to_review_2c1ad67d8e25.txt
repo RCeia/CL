@@ -1,0 +1,1169 @@
+12 | plotEvent | death of a loved one | 2
+12 | protagonistAgeGroup | young adult | 5
+12 | protagonistOccupation | athlete | 1
+12 | protagonistOccupation | detective | 1
+12 | protagonistOccupation | scientist | 1
+12 | protagonistOccupation | student | 2
+12 | settingEnvironment | outer space | 1
+12 | theme | identity | 1
+13 | plotEvent | betrayal | 1
+13 | plotEvent | death of a loved one | 3
+13 | plotEvent | time travel | 1
+13 | protagonistGoal | return home | 2
+13 | protagonistOccupation | businessperson | 2
+13 | protagonistOccupation | soldier | 3
+13 | protagonistOccupation | student | 1
+13 | settingEnvironment | small town | 1
+13 | theme | family | 1
+13 | theme | grief | 2
+13 | theme | redemption | 1
+13 | timePeriod | late 20th century | 1
+22 | narrativeLocation | Australia | 3
+22 | plotEvent | betrayal | 1
+22 | plotEvent | natural disaster | 1
+22 | protagonistAgeGroup | teenager | 4
+22 | protagonistAgeGroup | young adult | 2
+22 | protagonistGoal | escape | 1
+22 | protagonistGoal | freedom | 1
+22 | protagonistGoal | love | 1
+22 | protagonistOccupation | businessperson | 4
+22 | protagonistOccupation | spy | 2
+22 | settingEnvironment | urban | 3
+22 | theme | ambition | 1
+22 | theme | grief | 1
+22 | theme | sacrifice | 2
+22 | timePeriod | early 20th century | 2
+22 | timePeriod | late 20th century | 1
+24 | antagonistType | rival | 3
+24 | antagonistType | serial killer | 1
+24 | antagonistType | supervillain | 4
+24 | antagonistType | terrorist | 1
+24 | narrativeLocation | Japan | 4
+24 | plotEvent | death of a loved one | 1
+24 | plotEvent | heist | 4
+24 | plotEvent | invasion | 2
+24 | plotEvent | kidnapping | 1
+24 | protagonistAgeGroup | young adult | 1
+24 | protagonistGoal | rescue | 2
+24 | protagonistGoal | survival | 2
+24 | settingEnvironment | rural | 1
+24 | theme | good versus evil | 5
+24 | theme | grief | 1
+24 | timePeriod | late 20th century | 1
+98 | antagonistType | family member | 1
+98 | antagonistType | government | 1
+98 | antagonistType | supervillain | 3
+98 | narrativeLocation | Australia | 2
+98 | narrativeLocation | France | 1
+98 | narrativeLocation | Germany | 1
+98 | narrativeLocation | London | 1
+98 | narrativeLocation | New York City | 1
+98 | narrativeLocation | United Kingdom | 1
+98 | plotEvent | betrayal | 3
+98 | plotEvent | death of a loved one | 4
+98 | plotEvent | kidnapping | 1
+98 | protagonistGoal | power | 3
+98 | protagonistOccupation | assassin | 1
+98 | protagonistOccupation | businessperson | 1
+98 | protagonistOccupation | detective | 2
+98 | protagonistOccupation | lawyer | 2
+98 | settingEnvironment | jungle | 1
+98 | settingEnvironment | mountains | 1
+98 | settingEnvironment | rural | 1
+98 | theme | grief | 2
+98 | timePeriod | late 20th century | 5
+105 | plotEvent | betrayal | 3
+105 | protagonistAgeGroup | adult | 1
+105 | protagonistGoal | love | 1
+105 | protagonistGoal | rescue | 2
+105 | protagonistOccupation | astronaut | 1
+105 | protagonistOccupation | musician | 2
+105 | settingEnvironment | outer space | 1
+105 | theme | coming of age | 1
+105 | theme | sacrifice | 1
+120 | antagonistType | corrupt official | 5
+120 | antagonistType | serial killer | 1
+120 | antagonistType | supervillain | 2
+120 | plotEvent | betrayal | 2
+120 | plotEvent | kidnapping | 1
+120 | plotEvent | time travel | 1
+120 | protagonistAgeGroup | adult | 2
+120 | protagonistGoal | escape | 1
+120 | protagonistGoal | rescue | 5
+120 | protagonistGoal | success | 1
+120 | protagonistOccupation | scientist | 1
+120 | protagonistOccupation | spy | 2
+120 | settingEnvironment | small town | 1
+120 | theme | freedom | 1
+120 | theme | redemption | 1
+120 | timePeriod | early 20th century | 2
+120 | timePeriod | late 20th century | 2
+121 | antagonistType | serial killer | 1
+121 | narrativeLocation | New York City | 1
+121 | narrativeLocation | United Kingdom | 4
+121 | narrativeLocation | United States | 2
+121 | plotEvent | betrayal | 1
+121 | plotEvent | death of a loved one | 1
+121 | protagonistAgeGroup | adult | 5
+121 | protagonistGoal | justice | 2
+121 | protagonistGoal | rescue | 4
+121 | protagonistOccupation | musician | 1
+121 | settingEnvironment | mountains | 1
+121 | settingEnvironment | urban | 3
+121 | theme | freedom | 1
+121 | timePeriod | far future | 2
+121 | timePeriod | late 20th century | 1
+122 | antagonistType | corrupt official | 4
+122 | antagonistType | criminal organisation | 1
+122 | narrativeLocation | New York City | 2
+122 | narrativeLocation | Tokyo | 1
+122 | plotEvent | betrayal | 1
+122 | plotEvent | death of a loved one | 5
+122 | plotEvent | investigation | 1
+122 | plotEvent | kidnapping | 1
+122 | protagonistAgeGroup | teenager | 1
+122 | protagonistGoal | love | 1
+122 | protagonistGoal | rescue | 5
+122 | protagonistGoal | return home | 3
+122 | protagonistGoal | revenge | 1
+122 | protagonistGoal | success | 1
+122 | protagonistOccupation | businessperson | 1
+122 | protagonistOccupation | doctor | 1
+122 | protagonistOccupation | journalist | 1
+122 | protagonistOccupation | musician | 1
+122 | protagonistOccupation | politician | 1
+122 | settingEnvironment | urban | 4
+122 | theme | freedom | 3
+122 | theme | grief | 1
+122 | theme | sacrifice | 1
+122 | timePeriod | early 20th century | 1
+122 | timePeriod | late 20th century | 2
+129 | antagonistType | supernatural entity | 2
+129 | plotEvent | betrayal | 1
+129 | plotEvent | kidnapping | 5
+129 | plotEvent | murder | 1
+129 | plotEvent | natural disaster | 2
+129 | protagonistAgeGroup | young adult | 3
+129 | protagonistGoal | return home | 3
+129 | protagonistGoal | revenge | 2
+129 | protagonistOccupation | student | 3
+129 | theme | grief | 2
+129 | timePeriod | far future | 1
+155 | antagonistType | serial killer | 3
+155 | narrativeLocation | United Kingdom | 1
+155 | protagonistGoal | rescue | 1
+155 | protagonistGoal | revenge | 2
+155 | protagonistOccupation | businessperson | 1
+155 | protagonistOccupation | lawyer | 1
+155 | settingEnvironment | suburban | 2
+155 | timePeriod | early 20th century | 1
+155 | timePeriod | late 20th century | 1
+272 | antagonistType | supervillain | 3
+272 | narrativeLocation | United States | 3
+272 | plotEvent | death of a loved one | 1
+272 | plotEvent | trial | 1
+272 | protagonistGoal | power | 1
+272 | protagonistGoal | return home | 2
+272 | protagonistGoal | success | 1
+272 | protagonistOccupation | assassin | 1
+272 | protagonistOccupation | lawyer | 2
+272 | settingEnvironment | rural | 1
+272 | theme | sacrifice | 1
+272 | timePeriod | early 20th century | 1
+272 | timePeriod | late 20th century | 1
+272 | timePeriod | near future | 1
+274 | antagonistType | corrupt official | 3
+274 | antagonistType | supervillain | 4
+274 | plotEvent | kidnapping | 2
+274 | plotEvent | terrorist attack | 1
+274 | protagonistGoal | justice | 5
+274 | protagonistGoal | rescue | 4
+274 | settingEnvironment | rural | 1
+274 | theme | grief | 3
+274 | timePeriod | late 20th century | 2
+278 | plotEvent | death of a loved one | 4
+278 | protagonistGoal | escape | 4
+278 | protagonistGoal | justice | 2
+278 | protagonistGoal | revenge | 4
+278 | protagonistOccupation | lawyer | 5
+278 | protagonistOccupation | musician | 1
+278 | theme | grief | 2
+278 | theme | sacrifice | 1
+278 | timePeriod | World War II | 1
+497 | antagonistType | government | 1
+497 | plotEvent | death of a loved one | 5
+497 | plotEvent | prison escape | 1
+497 | protagonistGoal | justice | 5
+497 | protagonistGoal | rescue | 3
+497 | protagonistGoal | return home | 1
+497 | protagonistGoal | save the world | 1
+497 | protagonistOccupation | businessperson | 2
+497 | protagonistOccupation | detective | 3
+497 | protagonistOccupation | soldier | 1
+497 | theme | grief | 1
+497 | timePeriod | 19th century | 1
+497 | timePeriod | early 20th century | 1
+497 | timePeriod | late 20th century | 2
+550 | antagonistType | corrupt official | 2
+550 | antagonistType | supervillain | 4
+550 | narrativeLocation | United States | 5
+550 | plotEvent | betrayal | 1
+550 | plotEvent | prison escape | 1
+550 | plotEvent | terrorist attack | 1
+550 | protagonistGoal | escape | 1
+550 | protagonistGoal | revenge | 5
+550 | protagonistGoal | save the world | 1
+550 | protagonistGoal | uncover the truth | 1
+550 | protagonistOccupation | journalist | 1
+550 | protagonistOccupation | soldier | 2
+550 | protagonistOccupation | writer | 1
+550 | theme | ambition | 1
+550 | theme | sacrifice | 1
+550 | timePeriod | late 20th century | 2
+557 | antagonistType | corrupt official | 1
+557 | antagonistType | serial killer | 1
+557 | narrativeLocation | New York City | 2
+557 | narrativeLocation | United States | 2
+557 | plotEvent | betrayal | 3
+557 | plotEvent | death of a loved one | 2
+557 | protagonistGoal | justice | 1
+557 | protagonistGoal | power | 2
+557 | protagonistGoal | success | 1
+557 | protagonistOccupation | teacher | 1
+557 | timePeriod | early 20th century | 1
+585 | plotEvent | betrayal | 1
+585 | plotEvent | death of a loved one | 1
+585 | plotEvent | kidnapping | 4
+585 | protagonistAgeGroup | adult | 2
+585 | protagonistAgeGroup | young adult | 2
+585 | protagonistGoal | rescue | 2
+585 | theme | family | 4
+585 | theme | love | 1
+597 | plotEvent | natural disaster | 1
+597 | plotEvent | war | 1
+597 | protagonistAgeGroup | teenager | 1
+597 | protagonistGoal | rescue | 2
+597 | protagonistGoal | return home | 1
+597 | protagonistGoal | revenge | 1
+597 | protagonistOccupation | assassin | 1
+597 | protagonistOccupation | astronaut | 2
+597 | protagonistOccupation | businessperson | 2
+597 | protagonistOccupation | criminal | 2
+597 | protagonistOccupation | musician | 3
+597 | protagonistOccupation | police officer | 1
+597 | protagonistOccupation | spy | 1
+597 | settingEnvironment | urban | 3
+597 | theme | ambition | 1
+597 | theme | faith | 1
+597 | theme | grief | 1
+603 | antagonistType | supernatural entity | 2
+603 | plotEvent | kidnapping | 1
+603 | plotEvent | time travel | 4
+603 | protagonistAgeGroup | young adult | 2
+603 | protagonistGoal | escape | 4
+603 | protagonistGoal | rescue | 4
+603 | protagonistGoal | revenge | 1
+603 | protagonistGoal | save the world | 1
+603 | protagonistOccupation | astronaut | 1
+603 | protagonistOccupation | scientist | 1
+603 | protagonistOccupation | spy | 2
+603 | settingEnvironment | outer space | 1
+603 | theme | sacrifice | 1
+671 | antagonistType | corrupt official | 1
+671 | antagonistType | serial killer | 1
+671 | antagonistType | supervillain | 1
+671 | plotEvent | betrayal | 3
+671 | plotEvent | epidemic | 1
+671 | protagonistAgeGroup | teenager | 3
+671 | protagonistAgeGroup | young adult | 2
+671 | protagonistGoal | love | 2
+671 | protagonistGoal | rescue | 3
+671 | protagonistGoal | return home | 1
+671 | settingEnvironment | urban | 1
+671 | theme | faith | 1
+671 | theme | grief | 3
+671 | timePeriod | early 20th century | 1
+672 | plotEvent | betrayal | 2
+672 | protagonistGoal | rescue | 1
+672 | protagonistOccupation | writer | 1
+672 | theme | family | 1
+672 | theme | grief | 1
+672 | theme | sacrifice | 1
+673 | antagonistType | corrupt official | 4
+673 | antagonistType | serial killer | 1
+673 | narrativeLocation | United States | 1
+673 | plotEvent | betrayal | 1
+673 | protagonistAgeGroup | young adult | 3
+673 | protagonistGoal | justice | 4
+673 | protagonistGoal | rescue | 3
+673 | protagonistGoal | return home | 3
+673 | protagonistOccupation | detective | 1
+673 | theme | family | 1
+673 | timePeriod | late 20th century | 2
+674 | antagonistType | corrupt official | 2
+674 | plotEvent | betrayal | 1
+674 | plotEvent | kidnapping | 3
+674 | plotEvent | trial | 1
+674 | protagonistAgeGroup | young adult | 1
+674 | protagonistGoal | rescue | 1
+674 | protagonistGoal | return home | 1
+674 | protagonistGoal | success | 1
+674 | theme | coming of age | 1
+674 | theme | sacrifice | 1
+674 | timePeriod | late 20th century | 1
+675 | antagonistType | corrupt official | 1
+675 | antagonistType | government | 1
+675 | plotEvent | betrayal | 4
+675 | protagonistGoal | rescue | 4
+675 | protagonistGoal | revenge | 1
+675 | protagonistOccupation | detective | 1
+675 | settingEnvironment | fantasy world | 2
+675 | theme | corruption | 2
+675 | theme | grief | 1
+675 | theme | sacrifice | 1
+675 | timePeriod | early 20th century | 1
+675 | timePeriod | late 20th century | 1
+680 | narrativeLocation | Los Angeles | 2
+680 | narrativeLocation | New York City | 1
+680 | plotEvent | death of a loved one | 1
+680 | protagonistGoal | escape | 5
+680 | protagonistGoal | justice | 2
+680 | protagonistGoal | rescue | 1
+680 | protagonistOccupation | musician | 4
+680 | protagonistOccupation | soldier | 1
+694 | plotEvent | death of a loved one | 1
+694 | plotEvent | kidnapping | 1
+694 | plotEvent | natural disaster | 1
+694 | protagonistGoal | rescue | 1
+694 | protagonistGoal | return home | 1
+694 | protagonistGoal | revenge | 2
+694 | protagonistOccupation | musician | 1
+694 | settingEnvironment | fantasy world | 1
+694 | settingEnvironment | prison | 1
+694 | theme | grief | 2
+694 | timePeriod | late 20th century | 3
+767 | antagonistType | corrupt official | 4
+767 | plotEvent | betrayal | 3
+767 | plotEvent | death of a loved one | 2
+767 | plotEvent | murder | 2
+767 | plotEvent | wedding | 1
+767 | protagonistAgeGroup | teenager | 2
+767 | protagonistAgeGroup | young adult | 1
+767 | protagonistGoal | justice | 2
+767 | protagonistGoal | love | 4
+767 | protagonistGoal | power | 1
+767 | protagonistGoal | rescue | 1
+767 | protagonistGoal | revenge | 1
+767 | protagonistGoal | success | 1
+767 | protagonistOccupation | teacher | 2
+767 | theme | grief | 1
+807 | antagonistType | supernatural entity | 1
+807 | antagonistType | supervillain | 4
+807 | narrativeLocation | Los Angeles | 3
+807 | plotEvent | heist | 1
+807 | plotEvent | kidnapping | 1
+807 | plotEvent | terrorist attack | 1
+807 | protagonistAgeGroup | young adult | 2
+807 | protagonistGoal | rescue | 2
+807 | theme | corruption | 3
+807 | theme | freedom | 1
+807 | timePeriod | late 20th century | 5
+808 | antagonistType | supervillain | 1
+808 | narrativeLocation | United Kingdom | 2
+808 | protagonistAgeGroup | adult | 1
+808 | protagonistAgeGroup | young adult | 1
+808 | protagonistGoal | love | 1
+808 | protagonistGoal | return home | 3
+808 | protagonistOccupation | assassin | 2
+808 | protagonistOccupation | musician | 1
+808 | protagonistOccupation | spy | 1
+808 | settingEnvironment | small town | 1
+808 | theme | coming of age | 1
+862 | plotEvent | competition | 1
+862 | plotEvent | con | 1
+862 | plotEvent | death of a loved one | 1
+862 | plotEvent | murder | 2
+862 | protagonistAgeGroup | adult | 3
+862 | protagonistGoal | revenge | 1
+862 | protagonistGoal | success | 1
+862 | protagonistGoal | survival | 2
+862 | protagonistOccupation | astronaut | 1
+862 | protagonistOccupation | businessperson | 3
+862 | protagonistOccupation | detective | 3
+862 | protagonistOccupation | musician | 2
+862 | protagonistOccupation | politician | 1
+862 | theme | ambition | 1
+862 | theme | sacrifice | 1
+1726 | plotEvent | betrayal | 2
+1726 | plotEvent | death of a loved one | 2
+1726 | protagonistGoal | power | 3
+1726 | protagonistOccupation | detective | 1
+1771 | narrativeLocation | United Kingdom | 1
+1771 | plotEvent | murder | 1
+1771 | protagonistGoal | justice | 5
+1771 | protagonistGoal | power | 1
+1771 | protagonistGoal | rescue | 1
+1771 | protagonistGoal | revenge | 2
+1771 | protagonistOccupation | businessperson | 1
+1771 | protagonistOccupation | spy | 3
+1771 | settingEnvironment | mountains | 1
+1771 | settingEnvironment | suburban | 1
+1771 | theme | freedom | 5
+1891 | narrativeLocation | France | 1
+1891 | narrativeLocation | Germany | 1
+1891 | narrativeLocation | Japan | 1
+1891 | plotEvent | prison escape | 1
+1891 | protagonistGoal | justice | 4
+1891 | protagonistGoal | rescue | 4
+1891 | protagonistGoal | return home | 1
+1891 | protagonistOccupation | astronaut | 1
+1891 | protagonistOccupation | journalist | 4
+1891 | protagonistOccupation | lawyer | 1
+1891 | theme | family | 1
+1891 | theme | freedom | 2
+1891 | theme | redemption | 1
+1891 | timePeriod | late 20th century | 3
+1930 | antagonistType | supervillain | 1
+1930 | narrativeLocation | New York City | 1
+1930 | narrativeLocation | United States | 3
+1930 | plotEvent | betrayal | 1
+1930 | plotEvent | death of a loved one | 1
+1930 | plotEvent | heist | 1
+1930 | plotEvent | kidnapping | 2
+1930 | plotEvent | murder | 1
+1930 | protagonistGoal | rescue | 3
+1930 | protagonistGoal | return home | 1
+1930 | protagonistGoal | success | 1
+1930 | protagonistOccupation | astronaut | 1
+1930 | protagonistOccupation | spy | 1
+1930 | timePeriod | late 20th century | 2
+2062 | plotEvent | betrayal | 4
+2062 | plotEvent | epidemic | 1
+2062 | protagonistAgeGroup | adult | 2
+2062 | protagonistGoal | rescue | 1
+2062 | protagonistOccupation | assassin | 3
+2062 | protagonistOccupation | businessperson | 2
+2062 | protagonistOccupation | doctor | 2
+2062 | protagonistOccupation | musician | 2
+2062 | settingEnvironment | fantasy world | 1
+2062 | theme | freedom | 2
+2062 | theme | good versus evil | 1
+8587 | plotEvent | trial | 4
+8587 | protagonistAgeGroup | adult | 3
+8587 | protagonistGoal | justice | 2
+8587 | protagonistGoal | rescue | 1
+8587 | protagonistOccupation | lawyer | 2
+8587 | protagonistOccupation | student | 2
+8587 | settingEnvironment | mountains | 1
+8587 | settingEnvironment | rural | 4
+8587 | timePeriod | 19th century | 1
+8587 | timePeriod | early modern period | 1
+8587 | timePeriod | late 20th century | 1
+9806 | plotEvent | investigation | 1
+9806 | plotEvent | kidnapping | 1
+9806 | plotEvent | murder | 1
+9806 | protagonistGoal | justice | 1
+9806 | protagonistGoal | success | 1
+9806 | protagonistOccupation | spy | 1
+10138 | antagonistType | corrupt official | 2
+10138 | antagonistType | supervillain | 5
+10138 | narrativeLocation | United States | 5
+10138 | plotEvent | con | 2
+10138 | plotEvent | invasion | 1
+10138 | plotEvent | terrorist attack | 2
+10138 | protagonistGoal | justice | 3
+10138 | protagonistGoal | power | 3
+10138 | protagonistGoal | protect someone | 1
+10138 | protagonistGoal | revenge | 1
+10138 | protagonistGoal | wealth | 1
+10138 | protagonistOccupation | politician | 2
+10138 | protagonistOccupation | soldier | 1
+10138 | protagonistOccupation | spy | 1
+10138 | settingEnvironment | suburban | 1
+10138 | settingEnvironment | urban | 4
+10138 | theme | ambition | 5
+10138 | timePeriod | late 20th century | 3
+10195 | antagonistType | corrupt official | 3
+10195 | antagonistType | monster | 3
+10195 | narrativeLocation | Australia | 2
+10195 | plotEvent | betrayal | 1
+10195 | plotEvent | kidnapping | 1
+10195 | plotEvent | terrorist attack | 1
+10195 | protagonistAgeGroup | young adult | 1
+10195 | protagonistGoal | rescue | 2
+10195 | protagonistGoal | return home | 4
+10195 | protagonistGoal | revenge | 1
+10195 | protagonistOccupation | writer | 5
+10195 | theme | freedom | 2
+10195 | theme | grief | 1
+10195 | timePeriod | late 20th century | 3
+10681 | plotEvent | death of a loved one | 1
+10681 | plotEvent | investigation | 1
+10681 | protagonistAgeGroup | adult | 3
+10681 | protagonistGoal | rescue | 2
+10681 | protagonistOccupation | assassin | 2
+10681 | protagonistOccupation | astronaut | 1
+10681 | theme | coming of age | 1
+11324 | protagonistGoal | justice | 5
+11324 | protagonistGoal | rescue | 2
+11324 | protagonistOccupation | lawyer | 2
+11324 | protagonistOccupation | musician | 1
+11324 | theme | faith | 1
+11324 | theme | redemption | 1
+11324 | timePeriod | late 20th century | 1
+12444 | antagonistType | corrupt official | 5
+12444 | antagonistType | government | 2
+12444 | antagonistType | serial killer | 2
+12444 | plotEvent | betrayal | 1
+12444 | plotEvent | investigation | 2
+12444 | plotEvent | trial | 2
+12444 | protagonistGoal | justice | 4
+12444 | protagonistGoal | rescue | 4
+12444 | protagonistGoal | return home | 1
+12444 | protagonistGoal | revenge | 2
+12444 | protagonistGoal | survival | 1
+12444 | protagonistOccupation | writer | 1
+12444 | settingEnvironment | small town | 1
+12444 | theme | corruption | 1
+12444 | theme | freedom | 1
+12444 | theme | grief | 3
+12444 | timePeriod | early 20th century | 1
+12444 | timePeriod | late 20th century | 1
+12445 | antagonistType | corrupt official | 1
+12445 | antagonistType | serial killer | 2
+12445 | plotEvent | betrayal | 1
+12445 | plotEvent | competition | 1
+12445 | plotEvent | death of a loved one | 4
+12445 | protagonistGoal | love | 1
+12445 | protagonistGoal | power | 1
+12445 | protagonistGoal | return home | 2
+12445 | protagonistGoal | revenge | 4
+12445 | protagonistOccupation | writer | 3
+12445 | theme | love | 1
+12445 | theme | loyalty | 1
+12445 | theme | sacrifice | 2
+12445 | timePeriod | late 20th century | 1
+14160 | narrativeLocation | Australia | 1
+14160 | plotEvent | betrayal | 1
+14160 | plotEvent | death of a loved one | 1
+14160 | protagonistAgeGroup | adult | 3
+14160 | protagonistAgeGroup | young adult | 1
+14160 | protagonistGoal | escape | 1
+14160 | protagonistGoal | return home | 5
+14160 | protagonistGoal | success | 1
+14160 | protagonistOccupation | businessperson | 3
+14160 | settingEnvironment | at sea | 3
+14160 | theme | family | 1
+14160 | theme | grief | 2
+16869 | antagonistType | corrupt official | 4
+16869 | plotEvent | terrorist attack | 4
+16869 | protagonistGoal | justice | 1
+16869 | protagonistGoal | love | 1
+16869 | protagonistGoal | rescue | 2
+16869 | protagonistGoal | success | 2
+16869 | protagonistOccupation | police officer | 1
+16869 | protagonistOccupation | spy | 3
+16869 | theme | freedom | 2
+18785 | narrativeLocation | United States | 5
+18785 | plotEvent | betrayal | 5
+18785 | plotEvent | competition | 1
+18785 | plotEvent | death of a loved one | 1
+18785 | plotEvent | natural disaster | 1
+18785 | protagonistAgeGroup | young adult | 2
+18785 | protagonistGoal | escape | 1
+18785 | protagonistGoal | love | 1
+18785 | protagonistGoal | success | 1
+18785 | protagonistOccupation | businessperson | 4
+18785 | protagonistOccupation | police officer | 1
+18785 | protagonistOccupation | student | 2
+18785 | theme | ambition | 2
+18785 | theme | coming of age | 1
+18785 | theme | corruption | 1
+18785 | theme | good versus evil | 1
+19995 | narrativeLocation | Paris | 4
+19995 | plotEvent | betrayal | 1
+19995 | plotEvent | death of a loved one | 2
+19995 | plotEvent | investigation | 1
+19995 | plotEvent | murder | 1
+19995 | protagonistGoal | rescue | 1
+19995 | protagonistOccupation | assassin | 1
+19995 | protagonistOccupation | astronaut | 2
+19995 | protagonistOccupation | doctor | 1
+19995 | settingEnvironment | urban | 1
+19995 | theme | faith | 1
+19995 | theme | love | 1
+19995 | theme | redemption | 1
+24428 | antagonistType | supervillain | 3
+24428 | narrativeLocation | United States | 5
+24428 | plotEvent | terrorist attack | 1
+24428 | protagonistGoal | success | 1
+24428 | timePeriod | late 20th century | 3
+27205 | narrativeLocation | Los Angeles | 1
+27205 | plotEvent | investigation | 1
+27205 | protagonistGoal | escape | 2
+27205 | theme | identity | 1
+37165 | antagonistType | corrupt official | 1
+37165 | antagonistType | supervillain | 1
+37165 | narrativeLocation | United States | 5
+37165 | plotEvent | betrayal | 4
+37165 | plotEvent | con | 1
+37165 | plotEvent | death of a loved one | 1
+37165 | plotEvent | epidemic | 1
+37165 | protagonistGoal | escape | 5
+37165 | protagonistGoal | rescue | 2
+37165 | protagonistGoal | return home | 1
+37165 | protagonistGoal | revenge | 4
+37165 | protagonistOccupation | assassin | 3
+37165 | protagonistOccupation | detective | 1
+37165 | protagonistOccupation | journalist | 2
+37165 | protagonistOccupation | spy | 1
+37165 | settingEnvironment | suburban | 4
+37165 | settingEnvironment | urban | 1
+37165 | theme | ambition | 2
+37165 | timePeriod | late 20th century | 1
+49026 | narrativeLocation | United States | 1
+49026 | plotEvent | heist | 1
+49026 | plotEvent | terrorist attack | 1
+49026 | protagonistAgeGroup | adult | 4
+49026 | protagonistGoal | justice | 4
+49026 | protagonistGoal | return home | 1
+49026 | protagonistOccupation | athlete | 1
+49026 | protagonistOccupation | businessperson | 2
+49026 | protagonistOccupation | lawyer | 1
+49026 | protagonistOccupation | musician | 1
+49026 | protagonistOccupation | soldier | 1
+49026 | theme | freedom | 2
+49026 | timePeriod | late 20th century | 3
+49051 | antagonistType | corrupt official | 1
+49051 | antagonistType | supernatural entity | 1
+49051 | antagonistType | supervillain | 4
+49051 | narrativeLocation | New York City | 3
+49051 | plotEvent | kidnapping | 1
+49051 | protagonistGoal | escape | 1
+49051 | protagonistGoal | rescue | 3
+49051 | protagonistOccupation | businessperson | 4
+49051 | protagonistOccupation | detective | 3
+49051 | protagonistOccupation | politician | 1
+49051 | protagonistOccupation | teacher | 1
+49051 | theme | family | 1
+49051 | theme | freedom | 1
+49051 | timePeriod | early 20th century | 3
+49051 | timePeriod | late 20th century | 1
+68718 | antagonistType | supervillain | 4
+68718 | narrativeLocation | France | 1
+68718 | narrativeLocation | Italy | 1
+68718 | narrativeLocation | New York City | 1
+68718 | plotEvent | heist | 2
+68718 | plotEvent | kidnapping | 5
+68718 | protagonistAgeGroup | young adult | 1
+68718 | protagonistGoal | revenge | 4
+68718 | protagonistGoal | save the world | 1
+68718 | protagonistOccupation | businessperson | 4
+68718 | protagonistOccupation | soldier | 4
+68718 | protagonistOccupation | spy | 1
+68718 | settingEnvironment | urban | 2
+68718 | theme | faith | 1
+68718 | theme | sacrifice | 1
+68718 | timePeriod | early 20th century | 2
+68721 | plotEvent | heist | 1
+68721 | plotEvent | terrorist attack | 4
+68721 | timePeriod | late 20th century | 3
+70160 | antagonistType | supervillain | 3
+70160 | plotEvent | death of a loved one | 1
+70160 | plotEvent | epidemic | 1
+70160 | plotEvent | journey | 1
+70160 | plotEvent | murder | 2
+70160 | protagonistAgeGroup | adult | 3
+70160 | protagonistGoal | escape | 1
+70160 | protagonistGoal | freedom | 1
+70160 | protagonistGoal | rescue | 1
+70160 | protagonistGoal | success | 1
+70160 | protagonistOccupation | businessperson | 1
+70160 | protagonistOccupation | police officer | 2
+70160 | theme | grief | 1
+70160 | theme | redemption | 2
+70160 | timePeriod | late 20th century | 3
+76338 | antagonistType | corrupt official | 5
+76338 | antagonistType | criminal organisation | 1
+76338 | narrativeLocation | Australia | 5
+76338 | narrativeLocation | United Kingdom | 1
+76338 | plotEvent | betrayal | 2
+76338 | protagonistAgeGroup | adult | 5
+76338 | protagonistGoal | justice | 1
+76338 | protagonistGoal | rescue | 1
+76338 | protagonistGoal | revenge | 3
+76338 | protagonistOccupation | astronaut | 2
+76338 | protagonistOccupation | lawyer | 1
+76338 | protagonistOccupation | soldier | 4
+76338 | protagonistOccupation | spy | 1
+76338 | theme | family | 1
+76338 | theme | grief | 1
+76338 | timePeriod | early 20th century | 2
+76341 | antagonistType | criminal organisation | 1
+76341 | antagonistType | government | 2
+76341 | antagonistType | supervillain | 2
+76341 | plotEvent | invasion | 5
+76341 | plotEvent | terrorist attack | 1
+76341 | protagonistAgeGroup | young adult | 2
+76341 | protagonistGoal | justice | 1
+76341 | protagonistGoal | rescue | 3
+76341 | protagonistGoal | return home | 2
+76341 | protagonistGoal | save the world | 1
+76341 | protagonistOccupation | police officer | 1
+76341 | protagonistOccupation | spy | 2
+77338 | narrativeLocation | France | 4
+77338 | plotEvent | heist | 2
+77338 | plotEvent | invasion | 1
+77338 | plotEvent | investigation | 1
+77338 | protagonistGoal | justice | 2
+77338 | protagonistGoal | love | 2
+77338 | protagonistGoal | protect someone | 1
+77338 | protagonistGoal | rescue | 1
+77338 | protagonistOccupation | businessperson | 1
+77338 | settingEnvironment | small town | 1
+77338 | theme | family | 3
+77338 | theme | freedom | 1
+77338 | theme | good versus evil | 1
+99861 | antagonistType | corrupt official | 1
+99861 | antagonistType | serial killer | 2
+99861 | narrativeLocation | United Kingdom | 1
+99861 | plotEvent | competition | 1
+99861 | protagonistAgeGroup | adult | 5
+99861 | protagonistAgeGroup | teenager | 1
+99861 | protagonistAgeGroup | young adult | 1
+99861 | protagonistGoal | justice | 4
+99861 | protagonistGoal | success | 1
+99861 | protagonistOccupation | lawyer | 2
+99861 | protagonistOccupation | soldier | 1
+99861 | protagonistOccupation | spy | 2
+99861 | theme | ambition | 2
+99861 | theme | freedom | 1
+99861 | timePeriod | late 20th century | 5
+100402 | antagonistType | corrupt official | 5
+100402 | narrativeLocation | France | 1
+100402 | plotEvent | betrayal | 1
+100402 | plotEvent | con | 3
+100402 | plotEvent | terrorist attack | 4
+100402 | protagonistGoal | justice | 5
+100402 | protagonistGoal | rescue | 4
+100402 | protagonistGoal | revenge | 3
+100402 | protagonistOccupation | criminal | 1
+100402 | theme | freedom | 1
+100402 | theme | loyalty | 1
+100402 | theme | redemption | 2
+100402 | timePeriod | late 20th century | 3
+101299 | antagonistType | supervillain | 2
+101299 | plotEvent | death of a loved one | 2
+101299 | plotEvent | heist | 2
+101299 | protagonistAgeGroup | young adult | 1
+101299 | protagonistGoal | justice | 2
+101299 | protagonistGoal | love | 1
+101299 | protagonistGoal | rescue | 4
+101299 | protagonistGoal | revenge | 1
+101299 | protagonistOccupation | assassin | 1
+101299 | protagonistOccupation | athlete | 2
+101299 | protagonistOccupation | politician | 3
+101299 | protagonistOccupation | student | 1
+101299 | theme | ambition | 2
+101299 | theme | faith | 1
+101299 | timePeriod | late 20th century | 2
+102899 | antagonistType | supervillain | 1
+102899 | plotEvent | terrorist attack | 1
+102899 | plotEvent | war | 3
+102899 | protagonistAgeGroup | adult | 5
+102899 | protagonistGoal | success | 3
+102899 | protagonistOccupation | lawyer | 1
+102899 | theme | ambition | 1
+102899 | theme | freedom | 2
+102899 | timePeriod | late 20th century | 2
+106646 | antagonistType | government | 1
+106646 | antagonistType | serial killer | 1
+106646 | antagonistType | supervillain | 2
+106646 | plotEvent | murder | 3
+106646 | plotEvent | terrorist attack | 3
+106646 | protagonistGoal | justice | 1
+106646 | protagonistGoal | power | 5
+106646 | protagonistGoal | revenge | 4
+106646 | protagonistOccupation | lawyer | 4
+106646 | protagonistOccupation | politician | 1
+106646 | protagonistOccupation | spy | 1
+106646 | theme | ambition | 2
+106646 | theme | sacrifice | 1
+106646 | timePeriod | early 20th century | 1
+118340 | antagonistType | alien | 1
+118340 | antagonistType | serial killer | 1
+118340 | narrativeLocation | Los Angeles | 1
+118340 | plotEvent | investigation | 1
+118340 | protagonistAgeGroup | young adult | 3
+118340 | protagonistGoal | escape | 2
+118340 | protagonistGoal | rescue | 3
+118340 | protagonistOccupation | astronaut | 4
+118340 | protagonistOccupation | musician | 2
+118340 | settingEnvironment | at sea | 5
+118340 | timePeriod | late 20th century | 1
+135397 | antagonistType | corrupt official | 1
+135397 | antagonistType | supervillain | 2
+135397 | plotEvent | terrorist attack | 1
+135397 | protagonistAgeGroup | adult | 4
+135397 | protagonistGoal | success | 1
+135397 | protagonistOccupation | businessperson | 2
+135397 | timePeriod | late 20th century | 2
+140607 | plotEvent | murder | 1
+140607 | plotEvent | terrorist attack | 4
+140607 | protagonistGoal | justice | 2
+140607 | protagonistGoal | rescue | 4
+140607 | protagonistGoal | success | 2
+140607 | protagonistOccupation | astronaut | 1
+140607 | protagonistOccupation | spy | 2
+140607 | theme | freedom | 3
+140607 | theme | redemption | 1
+140607 | timePeriod | late 20th century | 4
+150540 | plotEvent | betrayal | 3
+150540 | plotEvent | kidnapping | 1
+150540 | plotEvent | murder | 1
+150540 | protagonistAgeGroup | teenager | 1
+150540 | protagonistGoal | rescue | 1
+150540 | protagonistOccupation | student | 4
+150540 | theme | grief | 1
+150540 | theme | identity | 1
+157336 | narrativeLocation | United States | 4
+157336 | plotEvent | death of a loved one | 1
+157336 | plotEvent | invasion | 2
+157336 | plotEvent | natural disaster | 1
+157336 | protagonistAgeGroup | young adult | 1
+157336 | theme | ambition | 1
+157336 | timePeriod | far future | 3
+198663 | plotEvent | betrayal | 2
+198663 | plotEvent | kidnapping | 2
+198663 | plotEvent | murder | 1
+198663 | plotEvent | prison escape | 1
+198663 | protagonistGoal | rescue | 4
+198663 | protagonistGoal | save the world | 1
+198663 | protagonistOccupation | student | 4
+198663 | settingEnvironment | at sea | 1
+198663 | theme | coming of age | 2
+198663 | timePeriod | early 20th century | 1
+205596 | protagonistGoal | justice | 3
+205596 | settingEnvironment | rural | 1
+209112 | antagonistType | government | 2
+209112 | narrativeLocation | New York City | 1
+209112 | plotEvent | betrayal | 2
+209112 | protagonistGoal | power | 1
+209112 | protagonistGoal | revenge | 1
+209112 | protagonistOccupation | spy | 1
+209112 | theme | ambition | 1
+209112 | timePeriod | late 20th century | 1
+210577 | antagonistType | corrupt official | 3
+210577 | plotEvent | betrayal | 5
+210577 | plotEvent | kidnapping | 2
+210577 | plotEvent | murder | 2
+210577 | protagonistGoal | justice | 2
+210577 | protagonistGoal | rescue | 1
+210577 | protagonistOccupation | businessperson | 5
+210577 | settingEnvironment | suburban | 1
+210577 | theme | ambition | 2
+210577 | timePeriod | late 20th century | 1
+245891 | antagonistType | supervillain | 1
+245891 | plotEvent | death of a loved one | 1
+245891 | plotEvent | kidnapping | 1
+245891 | protagonistGoal | rescue | 5
+245891 | protagonistGoal | return home | 1
+245891 | protagonistOccupation | police officer | 1
+245891 | protagonistOccupation | spy | 1
+245891 | settingEnvironment | at sea | 1
+245891 | theme | good versus evil | 5
+245891 | timePeriod | late 20th century | 1
+259316 | plotEvent | epidemic | 1
+259316 | protagonistGoal | escape | 1
+259316 | protagonistGoal | justice | 5
+259316 | protagonistGoal | return home | 1
+259316 | protagonistOccupation | astronaut | 2
+259316 | protagonistOccupation | businessperson | 2
+259316 | protagonistOccupation | lawyer | 1
+259316 | protagonistOccupation | politician | 1
+259316 | protagonistOccupation | writer | 4
+259316 | settingEnvironment | at sea | 1
+259316 | theme | corruption | 2
+259316 | theme | redemption | 2
+263115 | antagonistType | corrupt official | 1
+263115 | antagonistType | supervillain | 3
+263115 | plotEvent | terrorist attack | 1
+263115 | protagonistAgeGroup | adult | 5
+263115 | protagonistGoal | rescue | 2
+263115 | settingEnvironment | outer space | 1
+263115 | theme | sacrifice | 1
+263115 | timePeriod | far future | 1
+269149 | antagonistType | criminal organisation | 1
+269149 | plotEvent | murder | 1
+269149 | protagonistAgeGroup | young adult | 2
+269149 | protagonistGoal | justice | 4
+269149 | protagonistGoal | rescue | 1
+269149 | theme | corruption | 1
+269149 | theme | freedom | 1
+269149 | theme | social class | 1
+271110 | antagonistType | serial killer | 1
+271110 | antagonistType | supervillain | 5
+271110 | narrativeLocation | United Kingdom | 1
+271110 | protagonistAgeGroup | adult | 5
+271110 | protagonistAgeGroup | teenager | 1
+271110 | protagonistGoal | justice | 5
+271110 | protagonistGoal | rescue | 1
+271110 | protagonistGoal | return home | 2
+271110 | protagonistGoal | revenge | 1
+271110 | protagonistOccupation | lawyer | 3
+271110 | timePeriod | late 20th century | 4
+281957 | antagonistType | criminal organisation | 4
+281957 | antagonistType | supervillain | 1
+281957 | plotEvent | death of a loved one | 2
+281957 | protagonistGoal | return home | 1
+281957 | protagonistOccupation | spy | 1
+281957 | settingEnvironment | desert | 3
+281957 | theme | good versus evil | 5
+281957 | theme | grief | 2
+283995 | antagonistType | supervillain | 1
+283995 | narrativeLocation | United Kingdom | 1
+283995 | plotEvent | murder | 2
+283995 | protagonistGoal | revenge | 1
+283995 | protagonistGoal | success | 1
+283995 | protagonistOccupation | astronaut | 2
+283995 | protagonistOccupation | musician | 1
+283995 | settingEnvironment | at sea | 2
+283995 | settingEnvironment | outer space | 2
+284052 | narrativeLocation | United States | 4
+284052 | plotEvent | death of a loved one | 1
+284052 | plotEvent | war | 1
+284052 | protagonistGoal | power | 1
+284052 | protagonistGoal | success | 4
+284052 | protagonistGoal | survival | 1
+284052 | protagonistOccupation | scientist | 2
+284052 | protagonistOccupation | spy | 2
+284052 | timePeriod | late 20th century | 1
+284053 | antagonistType | corrupt official | 4
+284053 | antagonistType | government | 1
+284053 | antagonistType | rival | 2
+284053 | narrativeLocation | Australia | 1
+284053 | narrativeLocation | Japan | 1
+284053 | narrativeLocation | Tokyo | 1
+284053 | narrativeLocation | United Kingdom | 1
+284053 | plotEvent | death of a loved one | 3
+284053 | protagonistAgeGroup | adult | 3
+284053 | protagonistAgeGroup | teenager | 1
+284053 | protagonistAgeGroup | young adult | 2
+284053 | protagonistGoal | rescue | 1
+284053 | protagonistGoal | revenge | 2
+284053 | protagonistOccupation | astronaut | 1
+284053 | protagonistOccupation | lawyer | 1
+284053 | protagonistOccupation | spy | 1
+284053 | settingEnvironment | fantasy world | 2
+284053 | theme | grief | 1
+284053 | theme | sacrifice | 1
+284053 | timePeriod | far future | 1
+284053 | timePeriod | late 20th century | 1
+284054 | antagonistType | government | 1
+284054 | narrativeLocation | United Kingdom | 1
+284054 | plotEvent | competition | 1
+284054 | protagonistGoal | justice | 4
+284054 | protagonistOccupation | businessperson | 1
+284054 | protagonistOccupation | detective | 1
+284054 | theme | freedom | 2
+284054 | theme | social class | 3
+286217 | plotEvent | betrayal | 1
+286217 | plotEvent | competition | 1
+286217 | plotEvent | death of a loved one | 2
+286217 | protagonistGoal | escape | 1
+286217 | protagonistGoal | rescue | 2
+286217 | theme | ambition | 5
+286217 | theme | grief | 1
+286217 | timePeriod | early 20th century | 1
+286217 | timePeriod | late 20th century | 1
+293660 | antagonistType | government | 1
+293660 | protagonistAgeGroup | young adult | 3
+293660 | protagonistGoal | rescue | 2
+293660 | protagonistGoal | save the world | 1
+293660 | protagonistOccupation | musician | 1
+293660 | protagonistOccupation | politician | 1
+293660 | theme | good versus evil | 5
+293660 | theme | grief | 1
+293660 | timePeriod | late 20th century | 3
+297761 | antagonistType | corrupt official | 1
+297761 | antagonistType | criminal organisation | 1
+297761 | antagonistType | serial killer | 1
+297761 | plotEvent | investigation | 1
+297761 | plotEvent | prison escape | 1
+297761 | protagonistAgeGroup | adult | 1
+297761 | protagonistAgeGroup | young adult | 1
+297761 | protagonistGoal | justice | 2
+297761 | protagonistGoal | power | 3
+297761 | protagonistGoal | success | 1
+297761 | protagonistOccupation | spy | 3
+297761 | settingEnvironment | suburban | 1
+297761 | theme | ambition | 1
+297761 | timePeriod | late 20th century | 2
+297762 | antagonistType | corrupt official | 1
+297762 | antagonistType | government | 3
+297762 | antagonistType | supernatural entity | 1
+297762 | antagonistType | supervillain | 2
+297762 | narrativeLocation | London | 1
+297762 | plotEvent | con | 1
+297762 | plotEvent | invasion | 4
+297762 | protagonistAgeGroup | adult | 3
+297762 | protagonistAgeGroup | young adult | 1
+297762 | protagonistGoal | freedom | 1
+297762 | protagonistOccupation | soldier | 5
+297762 | protagonistOccupation | spy | 3
+297762 | settingEnvironment | outer space | 1
+297762 | theme | freedom | 4
+297762 | theme | sacrifice | 1
+297762 | timePeriod | early 20th century | 1
+299534 | antagonistType | corrupt official | 1
+299534 | antagonistType | monster | 1
+299534 | plotEvent | con | 1
+299534 | plotEvent | death of a loved one | 1
+299534 | protagonistAgeGroup | adult | 5
+299534 | protagonistGoal | justice | 3
+299534 | protagonistGoal | revenge | 2
+299534 | protagonistOccupation | spy | 2
+299534 | settingEnvironment | outer space | 1
+299534 | theme | freedom | 1
+299534 | timePeriod | far future | 1
+299534 | timePeriod | late 20th century | 4
+299536 | antagonistType | corrupt official | 3
+299536 | protagonistAgeGroup | adult | 5
+299536 | protagonistGoal | justice | 4
+299536 | protagonistGoal | success | 1
+299536 | protagonistOccupation | spy | 2
+299536 | settingEnvironment | urban | 5
+299536 | theme | ambition | 2
+299536 | theme | freedom | 1
+299536 | theme | redemption | 1
+299536 | timePeriod | late 20th century | 5
+313369 | narrativeLocation | Los Angeles | 4
+313369 | narrativeLocation | United States | 1
+313369 | protagonistGoal | return home | 1
+313369 | protagonistOccupation | businessperson | 2
+313369 | settingEnvironment | rural | 1
+313369 | settingEnvironment | small town | 2
+315635 | antagonistType | corrupt official | 2
+315635 | antagonistType | criminal organisation | 2
+315635 | plotEvent | terrorist attack | 4
+315635 | protagonistGoal | rescue | 4
+315635 | protagonistGoal | success | 1
+315635 | theme | ambition | 1
+315635 | theme | friendship | 1
+315635 | theme | sacrifice | 1
+315635 | timePeriod | late 20th century | 4
+329865 | narrativeLocation | United States | 5
+329865 | plotEvent | time travel | 1
+329865 | plotEvent | war | 1
+329865 | protagonistGoal | save the world | 2
+329865 | theme | ambition | 1
+329865 | theme | faith | 1
+346364 | plotEvent | death of a loved one | 1
+346364 | plotEvent | kidnapping | 1
+346364 | protagonistAgeGroup | teenager | 3
+346364 | protagonistAgeGroup | young adult | 1
+346364 | protagonistGoal | rescue | 5
+346364 | protagonistGoal | revenge | 2
+346364 | protagonistOccupation | businessperson | 1
+346364 | protagonistOccupation | student | 4
+346364 | protagonistOccupation | teacher | 1
+346364 | settingEnvironment | jungle | 1
+346364 | theme | family | 1
+346364 | theme | grief | 3
+354912 | plotEvent | betrayal | 3
+354912 | plotEvent | competition | 1
+354912 | plotEvent | investigation | 2
+354912 | plotEvent | kidnapping | 1
+354912 | protagonistAgeGroup | adult | 1
+354912 | protagonistGoal | rescue | 3
+354912 | theme | good versus evil | 1
+381288 | antagonistType | artificial intelligence | 1
+381288 | antagonistType | supernatural entity | 3
+381288 | plotEvent | betrayal | 1
+381288 | protagonistGoal | escape | 1
+381288 | protagonistGoal | rescue | 3
+381288 | protagonistOccupation | assassin | 1
+381288 | protagonistOccupation | criminal | 2
+381288 | protagonistOccupation | doctor | 1
+381288 | protagonistOccupation | spy | 2
+381288 | theme | sacrifice | 1
+383498 | antagonistType | corrupt official | 5
+383498 | antagonistType | serial killer | 1
+383498 | plotEvent | heist | 1
+383498 | plotEvent | kidnapping | 5
+383498 | protagonistAgeGroup | young adult | 3
+383498 | protagonistGoal | escape | 1
+383498 | protagonistGoal | freedom | 1
+383498 | protagonistGoal | power | 1
+383498 | protagonistOccupation | musician | 1
+383498 | protagonistOccupation | spy | 1
+383498 | theme | grief | 1
+383498 | theme | redemption | 3
+383498 | theme | sacrifice | 3
+383498 | timePeriod | late 20th century | 2
+419430 | antagonistType | corrupt official | 4
+419430 | antagonistType | supernatural entity | 5
+419430 | plotEvent | betrayal | 5
+419430 | plotEvent | death of a loved one | 1
+419430 | plotEvent | kidnapping | 2
+419430 | plotEvent | murder | 3
+419430 | protagonistGoal | justice | 1
+419430 | protagonistGoal | rescue | 4
+419430 | protagonistGoal | revenge | 4
+419430 | protagonistOccupation | businessperson | 1
+419430 | protagonistOccupation | musician | 1
+419430 | protagonistOccupation | student | 3
+419430 | protagonistOccupation | teacher | 1
+419430 | settingEnvironment | small town | 3
+419430 | theme | grief | 3
+419430 | theme | identity | 1
+419430 | theme | social class | 1
+419430 | timePeriod | late 20th century | 1
+475557 | antagonistType | corrupt official | 1
+475557 | antagonistType | monster | 1
+475557 | plotEvent | betrayal | 2
+475557 | plotEvent | competition | 1
+475557 | plotEvent | death of a loved one | 4
+475557 | protagonistAgeGroup | young adult | 2
+475557 | protagonistGoal | escape | 1
+475557 | protagonistGoal | power | 1
+475557 | protagonistGoal | success | 1
+475557 | protagonistOccupation | businessperson | 1
+475557 | protagonistOccupation | musician | 2
+475557 | theme | ambition | 3
+475557 | theme | faith | 2
+496243 | antagonistType | corrupt official | 2
+496243 | antagonistType | supervillain | 2
+496243 | narrativeLocation | France | 1
+496243 | narrativeLocation | United States | 5
+496243 | plotEvent | betrayal | 2
+496243 | plotEvent | heist | 5
+496243 | plotEvent | investigation | 1
+496243 | protagonistGoal | escape | 2
+496243 | protagonistGoal | justice | 3
+496243 | protagonistGoal | revenge | 3
+496243 | protagonistOccupation | criminal | 5
+496243 | protagonistOccupation | musician | 1
+496243 | settingEnvironment | rural | 1
+496243 | settingEnvironment | urban | 4
+496243 | theme | corruption | 1
+634649 | narrativeLocation | New York City | 1
+634649 | narrativeLocation | United States | 4
+634649 | plotEvent | death of a loved one | 1
+634649 | plotEvent | heist | 1
+634649 | plotEvent | investigation | 1
+634649 | plotEvent | time travel | 1
+634649 | protagonistGoal | escape | 1
+634649 | protagonistGoal | freedom | 2
+634649 | protagonistGoal | justice | 4
+634649 | protagonistGoal | rescue | 2
+634649 | protagonistGoal | return home | 2
+634649 | protagonistGoal | survival | 1
+634649 | protagonistOccupation | businessperson | 2
+634649 | protagonistOccupation | spy | 4
+634649 | protagonistOccupation | teacher | 2
+634649 | settingEnvironment | small town | 1
+634649 | theme | ambition | 1
+634649 | theme | loyalty | 1
+634649 | theme | redemption | 3
+634649 | timePeriod | late 20th century | 2

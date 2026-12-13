@@ -1,0 +1,24 @@
+{
+  "generated_utc": "2026-11-15T22:14:19+00:00",
+  "snapshot_utc": "2026-11-11T23:40:13+00:00",
+  "endpoint": "https://query.wikidata.org/sparql",
+  "films": {
+    "total": 100,
+    "aligned": 100,
+    "conflicts": 0
+  },
+  "persons": {
+    "total": 1028,
+    "aligned": 984,
+    "ambiguous": 0
+  },
+  "countries": {
+    "total": 11,
+    "aligned": 11
+  },
+  "languages": {
+    "total": 21,
+    "aligned": 20
+  },
+  "films_with_narrative_location": 94
+}

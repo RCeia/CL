@@ -1,0 +1,8 @@
+% Written by report/fill_annotation.py from the team's annotation sheets;
+% run the script again instead of editing this file. A check whose sheet has no labels keeps the
+% report's default sentence, which says it was not finished.
+\renewcommand{\HumanPrecision}{Cohen's $\kappa$~\cite{cohen1960kappa} 0.75 between us; the judge agrees with our labels on 85\% of these facts and, where it does not, mostly accepts a fact that the overview suggests but does not state explicitly (7 of 9)}
+\renewcommand{\ExtractionCheck}{To see how well the LLM-as-a-judge strategy works, we each labelled, without seeing the other's labels, 60 of the extracted facts (of the 200 planned; 12 per agreement level) against their overviews: \HumanPrecision. Our own annotation of 50 complete overviews, for recall, was not finished.}
+\renewcommand{\HumanAudit}{$\kappa$ 0.95 between us; the judge agrees with us on 90\% of the pairs and, where it does not, always accepts a statement that the overview does not make explicit (18 of 18)}
+\renewcommand{\AuditCheck}{As for the extracted facts (Section~\ref{sec:extraction}), we checked by hand the plot answers of the mixed questions: we each labelled, without seeing the other's labels, the 187 candidate (film, plot statement) pairs of 30 of them: \HumanAudit.}
+\renewcommand{\AnnotationStatus}{on the samples we labelled ourselves, the judge agrees with us on 85\% of the extracted facts and 90\% of the audit pairs (Sections~\ref{sec:extraction} and~\ref{sec:errors})}

@@ -1,0 +1,57 @@
+[
+  {
+    "iso": "AU",
+    "name": "Australia",
+    "wikidata_id": "Q408"
+  },
+  {
+    "iso": "CA",
+    "name": "Canada",
+    "wikidata_id": "Q16"
+  },
+  {
+    "iso": "DE",
+    "name": "Germany",
+    "wikidata_id": "Q183"
+  },
+  {
+    "iso": "FR",
+    "name": "France",
+    "wikidata_id": "Q142"
+  },
+  {
+    "iso": "GB",
+    "name": "United Kingdom",
+    "wikidata_id": "Q145"
+  },
+  {
+    "iso": "HK",
+    "name": "Hong Kong",
+    "wikidata_id": "Q8646"
+  },
+  {
+    "iso": "JP",
+    "name": "Japan",
+    "wikidata_id": "Q17"
+  },
+  {
+    "iso": "KR",
+    "name": "South Korea",
+    "wikidata_id": "Q884"
+  },
+  {
+    "iso": "NZ",
+    "name": "New Zealand",
+    "wikidata_id": "Q664"
+  },
+  {
+    "iso": "TW",
+    "name": "Taiwan",
+    "wikidata_id": "Q865"
+  },
+  {
+    "iso": "US",
+    "name": "United States of America",
+    "wikidata_id": "Q30"
+  }
+]

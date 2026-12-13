@@ -75,7 +75,7 @@ Os passos 1 a 5, 9 e 10 correm em minutos. Os passos 6 e 11 são os demorados (h
 ## 0. Preparar o ambiente (uma vez)
 
 ```bash
-cd "C:/Users/rodri/OneDrive/Desktop/CLProject/CL"
+git clone https://github.com/RCeia/CL.git && cd CL
 ```
 
 **Python.** O ambiente virtual `.venv` já existe. Num computador novo:
@@ -114,9 +114,9 @@ OpenAI):
 | Arrancar | a aplicação Ollama arranca sozinha com o Windows | `vllm serve …` (ver README, secção 2) |
 | Velocidade | ~97 s por filme com o 12B, ~18 s com o 3B (5 amostras) | muito mais rápido (pede as 5 amostras de uma vez) |
 
-Na comparação de modelos (ver "Estado atual", no fim) o `gemma3:12b` foi claramente o melhor, mais do que o 7B da
-proposta; é o que está no `.env` e no grafo enriquecido. A proposta fala do Qwen2.5-7B, por isso a troca deve ser
-referida na checkpoint. Mudar de modelo cria automaticamente um "run" novo, sem misturar resultados.
+Na comparação de modelos (ver "Extração: escolha do modelo", no fim) o `gemma3:12b` foi claramente o melhor, mais do que o 7B da
+proposta; é o que está no `.env` e no grafo enriquecido. A proposta fala do Qwen2.5-7B; o relatório explica a
+escolha. Mudar de modelo cria automaticamente um "run" novo, sem misturar resultados.
 
 **Testes** (sem internet nem GPU, ~10 s):
 
@@ -461,7 +461,7 @@ perguntas ficam com as mesmas respostas, e o F1 de cada corrida com o gold do Cl
 **Regras iguais para todos:** o mesmo LLM (`qa.model`, por omissão `qwen2.5:7b`, o da proposta, temperatura 0), as
 mesmas perguntas e as mesmas métricas.
 
-**Protocolo sem fugas de informação do teste** (desde 3 Dez):
+**Protocolo sem fugas de informação do teste:**
 
 - **Cada sistema só recebe o texto da pergunta** (`run_qa.public()`: `id` e `question`). Não recebe as respostas, o nº
   de saltos, o template, a restrição do enredo, o SPARQL nem a entidade de partida.
@@ -504,7 +504,7 @@ templates" na proposta), mas só em entidades que nenhuma pergunta de desenvolvi
 valores do enredo vêm dos factos extraídos, nunca da anotação do Claude. O alvo é o caminho que dá as respostas. 5%
 ficam de fora para ver a perda (`training.json`). O modelo descarrega-se do Hugging Face na primeira vez (~1 GB).
 
-No treino de 5 Dez a perda nos 5% de fora ficou abaixo de 0.001 logo na 1.ª época. Não quer dizer muito: o modelo de
+No treino, a perda nos 5% de fora ficou abaixo de 0.001 logo na 1.ª época. Não quer dizer muito: o modelo de
 template fixa o caminho, e as perguntas de fora são dos mesmos modelos. O S3F está, portanto, dentro da distribuição dos
 templates do benchmark (como o GCR nos splits de treino dos seus datasets); só as entidades âncora são novas. O teste a
 sério são os conjuntos de desenvolvimento: uma corrida (`reports/qa/dev/s3f_v1/`) deu 70.2% de F1 em mixed_dev no
@@ -567,7 +567,7 @@ Cada comparação de F1 tem um bootstrap emparelhado: diferença, intervalo de c
 só se mantêm as respostas cuja pontuação atinge um limiar, e compara-se a precisão das respostas mantidas com a de
 deitar fora o mesmo número de respostas ao acaso (que é a do limiar 0); também a curva risco–cobertura por pergunta.
 
-### Afinação no desenvolvimento (3 Dez)
+### Afinação no desenvolvimento
 
 Tudo nos conjuntos de desenvolvimento. Corridas em `data/qa/dev/<versão>`; relatórios e análise de erros em
 `reports/qa/dev/<versão>`. F1 nas perguntas mistas (75), grafo enriquecido, salvo indicação:
@@ -585,7 +585,7 @@ mas tirar os dois juntos custa 3.3 pontos (v3), por isso ficam. A v2 também é 
 (93.9% nos dois grafos) e no grafo base (38.9% nas mistas).
 
 O S2 com a direção corrigida e as keywords ficou pior (23.8% contra 29.9%), por isso corre sem elas
-(`plain_systems`). O código do S2 assim é igual ao das corridas de teste de 2 Dez, que continuam válidas.
+(`plain_systems`). O código do S2 assim é igual ao das primeiras corridas de teste, que continuam válidas.
 
 **O caminho certo não é um teto rigoroso.** Em 13 perguntas o S3 acerta mais do que o caminho certo, porque falta o
 facto no grafo e escolhe um valor vizinho que existe: "young adult" por "teenager", "investigation" por "uncover the
@@ -597,12 +597,12 @@ filter … via directed`, que se aproxima do pedido). Escolha final: 0%.
 
 ---
 
-## Estado atual e checkpoint de 16 Nov
+## Extração: escolha do modelo
 
 Snapshot de 100 filmes. Extração final com `gemma3:12b` no Ollama (run `ce4ad2feffd5`), escolhido na comparação
-de modelos da noite de 15 para 16 Nov.
+de modelos.
 
-| Entregável da checkpoint | Estado | Números |
+| Parte | Estado | Números |
 |---|---|---|
 | Grafo base | feito | 22 855 triplos, 0 violações SHACL, no Fuseki |
 | Grafo enriquecido | feito, com `gemma3:12b` | 964 factos para 99 filmes, 8676 triplos, 0 violações SHACL, no Fuseki |
@@ -645,41 +645,37 @@ Gráfico: `reports/calibration/model_comparison_calibration.png`. Tabela gerada:
 - **Velocidade:** o `gemma3:12b` demora ~97 s por filme neste PC (GPU de 4 GB), ou seja ~54 h para 2000 filmes.
   Para o N final é preciso uma GPU maior (portátil do Ivan ou outra) ou um N menor.
 
-**A anotação do Claude é provisória.** Serve para comparar modelos de forma igual, mas os números da proposta têm de
-vir da vossa anotação. Quando anotarem a folha de precisão, o `extraction_metrics.py` diz também quanto o Claude
-concorda convosco (`claude_vs_humans`).
-
-**O que falta para a checkpoint:** anotar `precision_sheet.csv` (agora do `gemma3:12b`) e correr
-`src/p8_evaluation/extraction_metrics.py`. As folhas não vão para o git (`data/` é ignorado); partilhem o CSV por
-outro meio para os dois anotarem.
+**A anotação do Claude é a referência (LLM como juiz).** Serve para comparar modelos de forma igual. Verificámo-la
+numa amostra anotada por nós (ver "Anotação humana" abaixo): o `extraction_metrics.py` diz quanto o Claude concorda
+connosco (`claude_vs_humans`).
 
 **Próxima experiência sugerida:** `gemma3:12b` com `--prompt config/prompts/extraction_prompt_v2.txt --shuffle`
 (~3 h neste PC). É a combinação que deve dar a melhor precisão e calibração ao mesmo tempo.
 
-## Checkpoint de 3 Dez
+## Respostas às perguntas: estado e resultados
 
-| Entregável da checkpoint | Estado | Números |
+| Parte | Estado | Números |
 |---|---|---|
-| 150 perguntas mistas | feitas; respostas do enredo pela anotação do Claude, **falta a auditoria humana** de 30 | 5 modelos × 30, 9 relações, 23 resolúveis só com keywords |
+| 150 perguntas mistas | feitas; respostas do enredo pela anotação do Claude, auditada por nós em 30 | 5 modelos × 30, 9 relações, 23 resolúveis só com keywords |
 | B0, B1, B2 | feitos | B1: 100 documentos, BM25 + `bge-m3`; B2 com nova tentativa |
 | S1, S2 nos dois grafos (H1, H2) | feitos | mistas completas (150); template: S1 em 300, S2 em 60 |
 | S3 e ranking por confiança (H3) | feitos | mistas completas; template em 90; curva risco–cobertura |
 | Métricas | feitas | Hits@1, F1, alucinação, faithfulness, chamadas, latência, bootstrap emparelhado |
-| Afinação e teste | feitos | opções escolhidas só no desenvolvimento; S1 e S3 corridos uma vez no teste a 3–4 Dez |
+| Afinação e teste | feitos | opções escolhidas só no desenvolvimento; S1 e S3 corridos uma vez no teste |
 
-### Resultados no teste (corrida única com as opções fixas, 3–4 Dez)
+### Resultados no teste (corrida única com as opções fixas)
 
 As opções escolhidas no desenvolvimento (secção 11, "Afinação no desenvolvimento") ficaram fixas em
 `config/settings.yaml`. Depois disso, o S1 e o S3 correram **uma só vez** nos conjuntos de teste, nos dois grafos:
 - as 150 perguntas mistas;
 - as perguntas de template (o S1 nas 300, o S3 em 90).
 
-O B0, o B1, o B2 e o S2 são as corridas de 2 Dez, porque o código deles não mudou. As corridas antigas do S1 e do S3,
-com o relatório de 2 Dez, estão em `data/qa/archive/2026-12-03_superseded_S1_S3/`.
+O B0, o B1, o B2 e o S2 são as primeiras corridas, porque o código deles não mudou. As corridas antigas do S1 e do S3,
+com o relatório dessa versão, estão em `data/qa/archive/superseded_S1_S3/`.
 
 Nenhuma pergunta deu erro e nenhum pedido foi recusado por ser longo: o maior tem 28 mil caracteres, para uma janela
-de 20 480 tokens. Os relatórios são `reports/qa/qa_results.md` e `reports/qa/error_analysis.md`. **Continuam a ser
-números provisórios:** a parte do enredo das respostas certas vem da anotação do Claude, que ainda não foi auditada.
+de 20 480 tokens. Os relatórios são `reports/qa/qa_results.md` e `reports/qa/error_analysis.md`. A parte do
+enredo das respostas certas vem da anotação do Claude; na auditoria de 30 perguntas concorda connosco em 90% dos pares.
 
 | Sistema | Grafo | Hits@1 | F1 | Respondidas | Alucinação | Faithfulness | Chamadas/perg. | s/perg. |
 |---|---|---|---|---|---|---|---|---|
@@ -698,7 +694,7 @@ números provisórios:** a parte do enredo das respostas certas vem da anotaçã
 
 **Antes e depois da afinação** (F1 nas mistas):
 
-| Sistema | Grafo | 2 Dez | Opções fixas |
+| Sistema | Grafo | Primeira corrida | Opções fixas |
 |---|---|---|---|
 | S3 | enriquecido | 50.1% | 67.6% |
 | S3 | base | 25.2% | 43.7% |
@@ -765,7 +761,7 @@ o S2 ganham ao B0 e ao B2 mas empatam com o B1. A diferença está nas perguntas
 - O S3 ganha aos outros dois: +0.32 ao S1 e +0.33 ao S2.
 - O S1, agora com a direção corrigida, empata com o S2 (−0.01).
 - O S3 é também o mais barato dos que usam o LLM: 1 chamada e 10 s por pergunta, contra 5.9 chamadas e 56 s no S2.
-- O S3F (teste corrido uma vez, a 5 Dez) empata com o S3 nas mistas (68.4% contra 67.6%; +0.008 [−0.037, +0.052]) e
+- O S3F (teste corrido uma vez) empata com o S3 nas mistas (68.4% contra 67.6%; +0.008 [−0.037, +0.052]) e
   ganha-lhe nas de template (95.5% contra 90.5%; +0.049 [+0.013, +0.095]), sem chamar o LLM partilhado e a 1.3 s por
   pergunta. Foi treinado com os mesmos modelos de pergunta (noutras âncoras): mostra que um modelo pequeno aprende a
   passar da formulação ao caminho, não que generaliza para formulações novas. Erros do S3F: extração 36%, valor do
@@ -793,7 +789,7 @@ depende dos factos. O custo é a cobertura: o S3 passa a responder a 75–85% da
 pergunta fica respondida enquanto lhe restar uma resposta.
 
 A confiança **não está calibrada**: na anotação de referência, um facto 5/5 está certo 58% das vezes (ECE 0.33). Serve
-para ordenar, não como probabilidade. A calibração com a anotação humana (`extraction_metrics.py`) ainda falta.
+para ordenar, não como probabilidade. A nossa amostra de 60 factos serviu para verificar o juiz, não para calibrar.
 
 **α da pontuação.** A pontuação é relevância × (∏ confianças)^α. No S1, S2 e S3 a relevância é constante (o caminho
 escolhido), por isso α só reescala as pontuações: não muda nenhuma ordem, nem as curvas (os limiares passam a ser
@@ -923,7 +919,7 @@ metadados (46.5%).
 
 **Cuidados ao apresentar:**
 
-- as respostas certas do enredo são do Claude e ainda não foram auditadas (folha `mixed_audit_sheet.csv`);
+- as respostas certas do enredo são do Claude, auditadas por nós numa amostra de 30 perguntas (folha `mixed_audit_sheet.csv`);
 - 99 filmes, uma semente;
 - o S3 dá ao `qwen2.5:7b` a lista fechada dos caminhos (um enum no JSON schema), não descodificação restrita; a
   descodificação restrita com um modelo afinado, como no GCR, é o S3F (`path_model.py`);
@@ -936,42 +932,37 @@ metadados (46.5%).
 - o S3F foi treinado com os mesmos modelos de pergunta do benchmark (noutras âncoras), por isso está dentro da
   distribuição: o empate com o S3 não diz nada sobre formulações novas.
 
-**O que falta (só vocês podem fazer: anotação humana)**
+**Anotação humana**
 
-Abram `docs/anotar.html` no browser (duplo clique) e escolham a folha e a vossa coluna; a ferramenta esconde a coluna
-do outro, guarda o progresso no browser e exporta o CSV com o mesmo formato (ver "Ferramenta de anotação" abaixo).
+Anotámos com `docs/anotar.html` (cada um na sua coluna, sem ver a do outro) e decidimos juntos as discordâncias na
+coluna `final`. As etiquetas serviram para verificar a anotação de referência do Claude (LLM como juiz):
 
-| Folha | Linhas | Quem | Depois correr |
-|---|---|---|---|
-| `data/annotation/precision_sheet.csv` | 200 factos | os dois (`annotator_1`, `annotator_2`), depois `final` nas discordâncias | `src/p8_evaluation/extraction_metrics.py` |
-| `data/annotation/recall_sheet.csv` | 50 filmes × 9 relações | os dois, sozinhos (para o κ) | `src/p8_evaluation/extraction_metrics.py` |
-| `data/annotation/mixed_audit_sheet.csv` | 187 pares (filme, afirmação) de 30 perguntas | os dois, depois `final` | `src/p9_questions/mixed_audit.py --score` |
+| Folha | O que anotámos | Resultado |
+|---|---|---|
+| `data/annotation/precision_sheet.csv` | 60 dos 200 factos (12 por nível de concordância; lista em `precision_subset.json`) | κ 0,75 entre nós; o juiz concorda connosco em 85% |
+| `data/annotation/mixed_audit_sheet.csv` | os 187 pares (filme, afirmação) de 30 perguntas | κ 0,95 entre nós; o juiz concorda connosco em 90% |
+| `data/annotation/recall_sheet.csv` | não anotada | — |
 
-Com isto saem a precisão e o recall da extração, o κ, o diagrama de fiabilidade e o ECE humanos, e a auditoria das
-respostas mistas (κ, concordância com o Claude, F1 de cada sistema com o vosso gold). Quando as três folhas
-estiverem preenchidas, basta um comando:
+Quando o juiz discorda de nós, aceita quase sempre um facto que a sinopse sugere mas não diz de forma explícita.
+As respostas foram copiadas das .md de anotação com `report/import_md_annotation.py`. Para refazer os números do
+relatório:
 
 ```
 .venv/Scripts/python.exe report/fill_annotation.py
 ```
 
-Este comando corre os dois scripts de cima e o `report/make_figures.py`, com o diagrama de fiabilidade já com as vossas
-etiquetas. Escreve também `report/human_values.tex`, de onde o relatório lê os valores que hoje estão a vermelho, e
-refaz o PDF. No fim imprime as frases para os slides 5 e 13 e para o guião. Um valor de uma folha ainda incompleta
-(linhas sem as duas etiquetas, ou discordâncias sem `final`) continua a vermelho. Depois de ver os números, releiam
-as frases à volta: o texto diz, por exemplo, que a confiança ordena os factos, e isso tem de continuar a ser
-verdade com a vossa anotação.
+Este comando corre o `extraction_metrics.py`, o `mixed_audit.py --score` e o `report/make_figures.py`, escreve
+`report/human_values.tex`, de onde o relatório lê as frases da anotação, e refaz o PDF.
 
 **PDF:** `python report/build_pdf.py` compila o relatório localmente com o Tectonic e o kit IJCAI-27
 (`report/ijcai27.sty`, `report/named.bst`, de https://www.ijcai.org/authors_kit) e escreve `report/final_report.pdf`.
 O Tectonic usa XeTeX, onde o `times.sty` não encontra a Times, por isso a cópia que compila usa a TeX Gyre Termes, um
-clone da Times. A 5 Dez dá 7 páginas: o texto acaba na página 6 e as referências ocupam o resto. O limite é de 7
-páginas de conteúdo mais 1 de referências. No Overleaf (pdfLaTeX) carreguem `final_report.tex`, `references.bib`,
-`ijcai27.sty`, `named.bst`, a pasta `figures/` e, depois da anotação, `human_values.tex`.
+clone da Times. Dá 8 páginas: 7 de texto e 1 de referências, como o enunciado sugere. No Overleaf (pdfLaTeX) carreguem `final_report.tex`, `references.bib`,
+`ijcai27.sty`, `named.bst`, a pasta `figures/` e `human_values.tex`.
 
 **Decidido e explicado no relatório:** ficam 100 filmes (o piloto dá 97 s por filme com o `gemma3:12b` nesta GPU de
 4 GB, ~54 h para 2000, e cada pergunta mista precisa de gold verificável à mão); α = 1 (ver H3); S3F treinado,
-verificado uma vez no desenvolvimento e corrido uma vez no teste (5 Dez).
+verificado uma vez no desenvolvimento e corrido uma vez no teste.
 
 ### Ver o caminho de cada resposta
 
@@ -987,9 +978,8 @@ facto (com a confiança) ou a keyword que decidiu cada filtro. Confirma que o re
 
 `docs/caminhos.html` lê esse ficheiro: abram-no no browser (não precisa de servidor), escolham uma pergunta e um
 sistema, e vêem o diagrama do caminho, com o grafo base ou o enriquecido. Ao lado estão o caminho certo (gold), as
-respostas do B0 e do B1 e um limiar para testar a abstenção. A mesma página está publicada no artefacto "Caminhos no
-grafo" (https://claude.ai/artifact/5Z1EJJSP2XYFTj2x4BCn7x, privado até o partilharem). O
-`report/make_figures.py` desenha a partir dos mesmos dados a figura `fig_walk.pdf` do relatório e o slide 9: o S3 na
+respostas do B0 e do B1 e um limiar para testar a abstenção. O
+`report/make_figures.py` desenha a partir dos mesmos dados a figura `fig_walk.pdf` do relatório: o S3 na
 pergunta do Stanley Tucci, nos dois grafos. Se refizerem as corridas, corram `walk_traces.py` antes do
 `make_figures.py`.
 
@@ -1007,13 +997,10 @@ para a biblioteca 3d-force-graph). Arrasta-se para rodar e a roda aproxima. Tem 
   âmbar o que levava a uma resposta certa que um filtro cortou, ténue o resto.
 
 O número de caminhos coincide com o das corridas guardadas nas 300 combinações de pergunta e grafo (para confirmar,
-corram `checkWalkCounts()` na consola do browser). Cada pergunta da página 2D tem uma ligação "em 3D". A página
-também está publicada no artefacto "Grafo 3D" (https://claude.ai/artifact/DrRLMSa1NVwGQCDqApKgz1, privado até o
-partilharem).
+corram `checkWalkCounts()` na consola do browser). Cada pergunta da página 2D tem uma ligação "em 3D".
 
-**Entregas:** relatório final em `report/final_report.tex` (12 Dez, até 8 páginas a 2 colunas; PDF com
-`report/build_pdf.py` ou no Overleaf, 7 páginas a 5 Dez) e apresentação (14, 16 ou 17 Dez): guião em `report/apresentacao.md` e slides no artefacto
-"Movie KG Plot Enrichment" (https://claude.ai/artifact/5ZkHLJEhWMDZqdb6wRcQhs; exporta para PowerPoint/PDF).
+**Entregas:** relatório final em `report/final_report.tex` (até 8 páginas a 2 colunas; PDF com
+`report/build_pdf.py` ou no Overleaf, 8 páginas) com a ligação para este repositório (github.com/RCeia/CL); a apresentação final é uma conversa com o professor, sem slides.
 
 ---
 

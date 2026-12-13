@@ -1,0 +1,1880 @@
+{
+  "snapshot_utc": "2026-11-11T23:40:13+00:00",
+  "by_film": {
+    "157336": [
+      {
+        "qid": "Q1261",
+        "label": "Colorado",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q100135400",
+        "label": "Endurance",
+        "countries": []
+      },
+      {
+        "qid": "Q100136829",
+        "label": "Gargantua",
+        "countries": []
+      },
+      {
+        "qid": "Q100137673",
+        "label": "Miller's Planet",
+        "countries": []
+      },
+      {
+        "qid": "Q100137688",
+        "label": "Mann's Planet",
+        "countries": []
+      },
+      {
+        "qid": "Q100137727",
+        "label": "Edmund's Planet",
+        "countries": []
+      },
+      {
+        "qid": "Q100137797",
+        "label": "Cooper Station",
+        "countries": []
+      }
+    ],
+    "27205": [
+      {
+        "qid": "Q65",
+        "label": "Los Angeles",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q90",
+        "label": "Paris",
+        "countries": [
+          "Q142"
+        ]
+      },
+      {
+        "qid": "Q408",
+        "label": "Australia",
+        "countries": [
+          "Q408"
+        ]
+      }
+    ],
+    "24428": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1348",
+        "label": "Kolkata",
+        "countries": [
+          "Q668"
+        ]
+      }
+    ],
+    "155": [
+      {
+        "qid": "Q8646",
+        "label": "Hong Kong",
+        "countries": [
+          "Q148"
+        ]
+      },
+      {
+        "qid": "Q732858",
+        "label": "Gotham City",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "19995": [
+      {
+        "qid": "Q2066977",
+        "label": "Pandora",
+        "countries": []
+      }
+    ],
+    "293660": [
+      {
+        "qid": "Q65",
+        "label": "Los Angeles",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "299536": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q23436",
+        "label": "Edinburgh",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q1465128",
+        "label": "Niðavellir",
+        "countries": []
+      },
+      {
+        "qid": "Q6423207",
+        "label": "Knowhere",
+        "countries": []
+      },
+      {
+        "qid": "Q17025655",
+        "label": "Titan",
+        "countries": []
+      },
+      {
+        "qid": "Q26760958",
+        "label": "Wakanda",
+        "countries": []
+      }
+    ],
+    "550": [
+      {
+        "qid": "Q65",
+        "label": "Los Angeles",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "278": [
+      {
+        "qid": "Q724",
+        "label": "Maine",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q7491591",
+        "label": "Shawshank State Prison",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "680": [
+      {
+        "qid": "Q65",
+        "label": "Los Angeles",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "13": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q61",
+        "label": "Washington, D.C.",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q62",
+        "label": "San Francisco",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q173",
+        "label": "Alabama",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q816",
+        "label": "Arizona",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q881",
+        "label": "Vietnam",
+        "countries": [
+          "Q881"
+        ]
+      }
+    ],
+    "118340": [
+      {
+        "qid": "Q30",
+        "label": "United States",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q6423207",
+        "label": "Knowhere",
+        "countries": []
+      },
+      {
+        "qid": "Q8042897",
+        "label": "Xandar",
+        "countries": []
+      }
+    ],
+    "671": [
+      {
+        "qid": "Q21",
+        "label": "England",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ],
+    "299534": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q62",
+        "label": "San Francisco",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1384",
+        "label": "New York",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1408",
+        "label": "New Jersey",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1490",
+        "label": "Tokyo",
+        "countries": [
+          "Q17"
+        ]
+      },
+      {
+        "qid": "Q2611772",
+        "label": "Asgard",
+        "countries": []
+      },
+      {
+        "qid": "Q26760958",
+        "label": "Wakanda",
+        "countries": []
+      },
+      {
+        "qid": "Q110970890",
+        "label": "Quantum Realm",
+        "countries": []
+      }
+    ],
+    "1726": [
+      {
+        "qid": "Q65",
+        "label": "Los Angeles",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q889",
+        "label": "Afghanistan",
+        "countries": [
+          "Q889"
+        ]
+      },
+      {
+        "qid": "Q188147",
+        "label": "Kunar Province",
+        "countries": [
+          "Q889"
+        ]
+      }
+    ],
+    "68718": [
+      {
+        "qid": "Q1439",
+        "label": "Texas",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1509",
+        "label": "Tennessee",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "120": [
+      {
+        "qid": "Q79734",
+        "label": "Middle-earth",
+        "countries": []
+      }
+    ],
+    "475557": [
+      {
+        "qid": "Q732858",
+        "label": "Gotham City",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "597": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q25173",
+        "label": "Titanic",
+        "countries": []
+      },
+      {
+        "qid": "Q79848",
+        "label": "Southampton",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q350134",
+        "label": "North Atlantic Ocean",
+        "countries": []
+      },
+      {
+        "qid": "Q504096",
+        "label": "RMS Carpathia",
+        "countries": []
+      }
+    ],
+    "122": [
+      {
+        "qid": "Q79734",
+        "label": "Middle-earth",
+        "countries": []
+      }
+    ],
+    "106646": [
+      {
+        "qid": "Q38",
+        "label": "Italy",
+        "countries": [
+          "Q38"
+        ]
+      },
+      {
+        "qid": "Q39",
+        "label": "Switzerland",
+        "countries": []
+      },
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q18438",
+        "label": "Long Island",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q37100",
+        "label": "Auckland",
+        "countries": [
+          "Q664"
+        ]
+      }
+    ],
+    "99861": [
+      {
+        "qid": "Q20",
+        "label": "Norway",
+        "countries": [
+          "Q20"
+        ]
+      },
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q8684",
+        "label": "Seoul",
+        "countries": [
+          "Q884"
+        ]
+      },
+      {
+        "qid": "Q34647",
+        "label": "Johannesburg",
+        "countries": [
+          "Q258"
+        ]
+      },
+      {
+        "qid": "Q106143110",
+        "label": "Sokovia",
+        "countries": []
+      }
+    ],
+    "49026": [
+      {
+        "qid": "Q48",
+        "label": "Asia",
+        "countries": []
+      }
+    ],
+    "16869": [
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q90",
+        "label": "Paris",
+        "countries": [
+          "Q142"
+        ]
+      },
+      {
+        "qid": "Q142",
+        "label": "France",
+        "countries": [
+          "Q142"
+        ]
+      }
+    ],
+    "121": [
+      {
+        "qid": "Q79734",
+        "label": "Middle-earth",
+        "countries": []
+      }
+    ],
+    "76341": [
+      {
+        "qid": "Q408",
+        "label": "Australia",
+        "countries": [
+          "Q408"
+        ]
+      }
+    ],
+    "271110": [
+      {
+        "qid": "Q64",
+        "label": "Berlin",
+        "countries": [
+          "Q183"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q1741",
+        "label": "Vienna",
+        "countries": [
+          "Q40"
+        ]
+      },
+      {
+        "qid": "Q5428",
+        "label": "Siberia",
+        "countries": [
+          "Q159"
+        ]
+      },
+      {
+        "qid": "Q8673",
+        "label": "Lagos",
+        "countries": [
+          "Q1033"
+        ]
+      },
+      {
+        "qid": "Q18424",
+        "label": "Queens",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q19660",
+        "label": "Bucharest",
+        "countries": [
+          "Q218"
+        ]
+      },
+      {
+        "qid": "Q37320",
+        "label": "Cleveland",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q668382",
+        "label": "Leipzig/Halle Airport",
+        "countries": [
+          "Q183"
+        ]
+      },
+      {
+        "qid": "Q26760958",
+        "label": "Wakanda",
+        "countries": []
+      }
+    ],
+    "672": [
+      {
+        "qid": "Q21",
+        "label": "England",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ],
+    "315635": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q61",
+        "label": "Washington, D.C.",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "284054": [
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q1741",
+        "label": "Vienna",
+        "countries": [
+          "Q40"
+        ]
+      },
+      {
+        "qid": "Q16520",
+        "label": "Busan",
+        "countries": [
+          "Q884"
+        ]
+      },
+      {
+        "qid": "Q17042",
+        "label": "Oakland",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q26760958",
+        "label": "Wakanda",
+        "countries": []
+      }
+    ],
+    "284052": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q3037",
+        "label": "Kathmandu",
+        "countries": [
+          "Q837"
+        ]
+      },
+      {
+        "qid": "Q8646",
+        "label": "Hong Kong",
+        "countries": [
+          "Q148"
+        ]
+      },
+      {
+        "qid": "Q2724557",
+        "label": "Bleecker Street",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "150540": [
+      {
+        "qid": "Q62",
+        "label": "San Francisco",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "68721": [
+      {
+        "qid": "Q39",
+        "label": "Switzerland",
+        "countries": []
+      },
+      {
+        "qid": "Q65",
+        "label": "Los Angeles",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1509",
+        "label": "Tennessee",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q8652",
+        "label": "Miami",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q2915506",
+        "label": "Miami metropolitan area",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "70160": [
+      {
+        "qid": "Q10615930",
+        "label": "Panem",
+        "countries": []
+      }
+    ],
+    "673": [
+      {
+        "qid": "Q21",
+        "label": "England",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ],
+    "283995": [
+      {
+        "qid": "Q1581",
+        "label": "Missouri",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "634649": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q9202",
+        "label": "Statue of Liberty",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q11703564",
+        "label": "Sanctum Sanctorum",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q122653001",
+        "label": "Happy Hogan's Condominium",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "272": [
+      {
+        "qid": "Q917",
+        "label": "Bhutan",
+        "countries": [
+          "Q917"
+        ]
+      },
+      {
+        "qid": "Q732858",
+        "label": "Gotham City",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "1771": [
+      {
+        "qid": "Q20",
+        "label": "Norway",
+        "countries": [
+          "Q20"
+        ]
+      },
+      {
+        "qid": "Q38",
+        "label": "Italy",
+        "countries": [
+          "Q38"
+        ]
+      },
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ],
+    "10138": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q61",
+        "label": "Washington, D.C.",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q99",
+        "label": "California",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q235",
+        "label": "Monaco",
+        "countries": [
+          "Q235"
+        ]
+      },
+      {
+        "qid": "Q649",
+        "label": "Moscow",
+        "countries": [
+          "Q159"
+        ]
+      },
+      {
+        "qid": "Q1522",
+        "label": "New Mexico",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q45240",
+        "label": "Monte Carlo",
+        "countries": [
+          "Q235"
+        ]
+      },
+      {
+        "qid": "Q217563",
+        "label": "Edwards Air Force Base",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q387047",
+        "label": "Malibu",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1058775",
+        "label": "Flushing",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1279896",
+        "label": "Hôtel de Paris Monte-Carlo",
+        "countries": [
+          "Q235"
+        ]
+      }
+    ],
+    "22": [
+      {
+        "qid": "Q766",
+        "label": "Jamaica",
+        "countries": []
+      },
+      {
+        "qid": "Q833735",
+        "label": "Isla de Muerta",
+        "countries": []
+      }
+    ],
+    "10195": [
+      {
+        "qid": "Q20",
+        "label": "Norway",
+        "countries": [
+          "Q20"
+        ]
+      },
+      {
+        "qid": "Q1522",
+        "label": "New Mexico",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q204102",
+        "label": "Jotunheim",
+        "countries": []
+      },
+      {
+        "qid": "Q2611772",
+        "label": "Asgard",
+        "countries": []
+      },
+      {
+        "qid": "Q24131920",
+        "label": "Puente Antiguo",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "674": [
+      {
+        "qid": "Q21",
+        "label": "England",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q22",
+        "label": "Scotland",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ],
+    "284053": [
+      {
+        "qid": "Q20",
+        "label": "Norway",
+        "countries": [
+          "Q20"
+        ]
+      },
+      {
+        "qid": "Q40194",
+        "label": "Mazatlán",
+        "countries": [
+          "Q96"
+        ]
+      },
+      {
+        "qid": "Q2611772",
+        "label": "Asgard",
+        "countries": []
+      }
+    ],
+    "105": [
+      {
+        "qid": "Q954361",
+        "label": "Hill Valley",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "12445": [
+      {
+        "qid": "Q21",
+        "label": "England",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ],
+    "297761": [
+      {
+        "qid": "Q61",
+        "label": "Washington, D.C.",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q732858",
+        "label": "Gotham City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1753484",
+        "label": "Midway City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q3637761",
+        "label": "Belle Reve",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "14160": [
+      {
+        "qid": "Q18",
+        "label": "South America",
+        "countries": []
+      },
+      {
+        "qid": "Q30",
+        "label": "United States",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q717",
+        "label": "Venezuela",
+        "countries": []
+      }
+    ],
+    "286217": [
+      {
+        "qid": "Q189325",
+        "label": "Jet Propulsion Laboratory",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q334465",
+        "label": "Cape Canaveral Space Force Station",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q2382563",
+        "label": "Acidalia Planitia",
+        "countries": []
+      },
+      {
+        "qid": "Q76834093",
+        "label": "Hermes",
+        "countries": []
+      },
+      {
+        "qid": "Q124422570",
+        "label": "Earth",
+        "countries": []
+      },
+      {
+        "qid": "Q124422572",
+        "label": "Mars",
+        "countries": []
+      }
+    ],
+    "135397": [
+      {
+        "qid": "Q1537",
+        "label": "Wisconsin",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q898585",
+        "label": "Isla Nublar",
+        "countries": [
+          "Q800"
+        ]
+      }
+    ],
+    "98": [
+      {
+        "qid": "Q220",
+        "label": "Rome",
+        "countries": [
+          "Q38"
+        ]
+      },
+      {
+        "qid": "Q262",
+        "label": "Algeria",
+        "countries": [
+          "Q262"
+        ]
+      },
+      {
+        "qid": "Q62646",
+        "label": "Germania",
+        "countries": [
+          "Q183"
+        ]
+      }
+    ],
+    "354912": [
+      {
+        "qid": "Q96",
+        "label": "Mexico",
+        "countries": [
+          "Q96"
+        ]
+      },
+      {
+        "qid": "Q2725918",
+        "label": "Santa Cecilia Acatitlan",
+        "countries": [
+          "Q96"
+        ]
+      },
+      {
+        "qid": "Q62503478",
+        "label": "Land of the Dead",
+        "countries": []
+      }
+    ],
+    "557": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "496243": [
+      {
+        "qid": "Q884",
+        "label": "South Korea",
+        "countries": [
+          "Q884"
+        ]
+      }
+    ],
+    "245891": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q110909523",
+        "label": "The Continental",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "675": [
+      {
+        "qid": "Q21",
+        "label": "England",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q174097",
+        "label": "Hogwarts",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ],
+    "102899": [
+      {
+        "qid": "Q62",
+        "label": "San Francisco",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q778565",
+        "label": "Treasure Island",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q110970890",
+        "label": "Quantum Realm",
+        "countries": []
+      }
+    ],
+    "767": [
+      {
+        "qid": "Q21",
+        "label": "England",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q22",
+        "label": "Scotland",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ],
+    "297762": [
+      {
+        "qid": "Q31",
+        "label": "Belgium",
+        "countries": [
+          "Q31"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q90",
+        "label": "Paris",
+        "countries": [
+          "Q142"
+        ]
+      },
+      {
+        "qid": "Q183",
+        "label": "Germany",
+        "countries": [
+          "Q183"
+        ]
+      },
+      {
+        "qid": "Q2809472",
+        "label": "Themyscira",
+        "countries": [
+          "Q2809472"
+        ]
+      }
+    ],
+    "37165": [
+      {
+        "qid": "Q30",
+        "label": "United States",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "12": [
+      {
+        "qid": "Q98",
+        "label": "Pacific Ocean",
+        "countries": []
+      },
+      {
+        "qid": "Q408",
+        "label": "Australia",
+        "countries": [
+          "Q408"
+        ]
+      },
+      {
+        "qid": "Q3130",
+        "label": "Sydney",
+        "countries": [
+          "Q408"
+        ]
+      },
+      {
+        "qid": "Q7343",
+        "label": "Great Barrier Reef",
+        "countries": [
+          "Q408"
+        ]
+      }
+    ],
+    "10681": [
+      {
+        "qid": "Q2",
+        "label": "Earth",
+        "countries": []
+      },
+      {
+        "qid": "Q4169",
+        "label": "outer space",
+        "countries": []
+      },
+      {
+        "qid": "Q131593188",
+        "label": "Axiom",
+        "countries": []
+      }
+    ],
+    "140607": [
+      {
+        "qid": "Q21601024",
+        "label": "Jakku",
+        "countries": []
+      },
+      {
+        "qid": "Q21884102",
+        "label": "Takodana",
+        "countries": []
+      },
+      {
+        "qid": "Q21996291",
+        "label": "Starkiller Base (Ilum)",
+        "countries": []
+      },
+      {
+        "qid": "Q22976917",
+        "label": "Ahch-To",
+        "countries": []
+      },
+      {
+        "qid": "Q54350080",
+        "label": "D'Qar",
+        "countries": []
+      }
+    ],
+    "263115": [
+      {
+        "qid": "Q96",
+        "label": "Mexico",
+        "countries": [
+          "Q96"
+        ]
+      },
+      {
+        "qid": "Q1207",
+        "label": "North Dakota",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q16562",
+        "label": "El Paso",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q34863",
+        "label": "Oklahoma City",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "12444": [
+      {
+        "qid": "Q21",
+        "label": "England",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ],
+    "346364": [
+      {
+        "qid": "Q724",
+        "label": "Maine",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "100402": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q61",
+        "label": "Washington, D.C.",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1384",
+        "label": "New York",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1400",
+        "label": "Pennsylvania",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1408",
+        "label": "New Jersey",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "210577": [
+      {
+        "qid": "Q11299",
+        "label": "Manhattan",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "585": [
+      {
+        "qid": "Q24135287",
+        "label": "Monstropolis",
+        "countries": []
+      }
+    ],
+    "8587": [
+      {
+        "qid": "Q15",
+        "label": "Africa",
+        "countries": []
+      }
+    ],
+    "329865": [
+      {
+        "qid": "Q1212",
+        "label": "Montana",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q8686",
+        "label": "Shanghai",
+        "countries": [
+          "Q148"
+        ]
+      }
+    ],
+    "259316": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "497": [
+      {
+        "qid": "Q1588",
+        "label": "Louisiana",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "281957": [
+      {
+        "qid": "Q49",
+        "label": "North America",
+        "countries": []
+      }
+    ],
+    "383498": [
+      {
+        "qid": "Q16",
+        "label": "Canada",
+        "countries": [
+          "Q16"
+        ]
+      },
+      {
+        "qid": "Q1384",
+        "label": "New York",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "24": [
+      {
+        "qid": "Q96",
+        "label": "Mexico",
+        "countries": [
+          "Q96"
+        ]
+      },
+      {
+        "qid": "Q1439",
+        "label": "Texas",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1490",
+        "label": "Tokyo",
+        "countries": [
+          "Q17"
+        ]
+      }
+    ],
+    "694": [
+      {
+        "qid": "Q1261",
+        "label": "Colorado",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "419430": [
+      {
+        "qid": "Q60",
+        "label": "New York City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q2018923",
+        "label": "upstate New York",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "808": [
+      {
+        "qid": "Q55266895",
+        "label": "DuLoc",
+        "countries": []
+      }
+    ],
+    "209112": [
+      {
+        "qid": "Q732858",
+        "label": "Gotham City",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1474926",
+        "label": "Metropolis",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "9806": [
+      {
+        "qid": "Q51879700",
+        "label": "Metroville",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q51879705",
+        "label": "Nomanisan",
+        "countries": []
+      }
+    ],
+    "1930": [
+      {
+        "qid": "Q2440155",
+        "label": "Drochia",
+        "countries": [
+          "Q217"
+        ]
+      }
+    ],
+    "129": [
+      {
+        "qid": "Q17",
+        "label": "Japan",
+        "countries": [
+          "Q17"
+        ]
+      }
+    ],
+    "2062": [
+      {
+        "qid": "Q90",
+        "label": "Paris",
+        "countries": [
+          "Q142"
+        ]
+      }
+    ],
+    "1891": [
+      {
+        "qid": "Q739771",
+        "label": "Hoth",
+        "countries": []
+      },
+      {
+        "qid": "Q837941",
+        "label": "Bespin",
+        "countries": []
+      },
+      {
+        "qid": "Q848609",
+        "label": "Dagobah",
+        "countries": []
+      }
+    ],
+    "77338": [
+      {
+        "qid": "Q90",
+        "label": "Paris",
+        "countries": [
+          "Q142"
+        ]
+      }
+    ],
+    "101299": [
+      {
+        "qid": "Q10615930",
+        "label": "Panem",
+        "countries": []
+      }
+    ],
+    "76338": [
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q2611772",
+        "label": "Asgard",
+        "countries": []
+      }
+    ],
+    "274": [
+      {
+        "qid": "Q61",
+        "label": "Washington, D.C.",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1204",
+        "label": "Illinois",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1370",
+        "label": "Virginia",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q1397",
+        "label": "Ohio",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q5092",
+        "label": "Baltimore",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q16563",
+        "label": "Memphis",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q204315",
+        "label": "Quantico",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "381288": [
+      {
+        "qid": "Q1345",
+        "label": "Philadelphia",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q3082266",
+        "label": "Philadelphia Zoo",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "18785": [
+      {
+        "qid": "Q65",
+        "label": "Los Angeles",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "269149": [
+      {
+        "qid": "Q24140376",
+        "label": "Bunnyburrow",
+        "countries": []
+      },
+      {
+        "qid": "Q24387968",
+        "label": "Zootopia",
+        "countries": []
+      }
+    ],
+    "313369": [
+      {
+        "qid": "Q65",
+        "label": "Los Angeles",
+        "countries": [
+          "Q30"
+        ]
+      },
+      {
+        "qid": "Q858801",
+        "label": "Boulder City",
+        "countries": [
+          "Q30"
+        ]
+      }
+    ],
+    "205596": [
+      {
+        "qid": "Q84",
+        "label": "London",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q18125",
+        "label": "Manchester",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q155921",
+        "label": "Bletchley Park",
+        "countries": [
+          "Q145"
+        ]
+      },
+      {
+        "qid": "Q2278254",
+        "label": "Sherborne School",
+        "countries": [
+          "Q145"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+paths:
+  raw_tmdb: data/raw/tmdb
+  raw_wikidata: data/raw/wikidata
+  interim: data/interim
+  rdf: data/rdf
+  extraction: data/extraction
+  extraction_runs: data/extraction/runs
+  annotation: data/annotation
+  benchmark: data/benchmark
+  reports_pilot: reports/pilot
+  reports_shacl: reports/shacl
+  reports_extraction: reports/extraction
+  reports_evaluation: reports/calibration
+  reports_benchmark: reports/benchmark
+  qa_runs: data/qa/runs
+  reports_qa: reports/qa
+  ontology: ontology/kl_ontology.ttl
+  plot_vocabulary: ontology/plot_vocabulary.ttl
+  base_shapes: ontology/shapes/base_shapes.ttl
+  enriched_shapes: ontology/shapes/enriched_shapes.ttl
+  yarrrml_mapping: mappings/base.yarrrml.yml
+  rml_mapping: mappings/base.rml.ttl
+  morph_kgc_config: mappings/morph_kgc.ini
+  extraction_prompt: config/prompts/extraction_prompt.txt
+
+tmdb:
+  base_url: https://api.themoviedb.org/3
+  language: en-US
+  requests_per_second: 20
+  workers: 8
+  max_retries: 5
+  timeout_seconds: 30
+  append_to_response: [credits, keywords, external_ids]
+
+collection:
+  candidate_pool_size: 3000
+  sort_by: vote_count.desc
+  release_year_min: 1980
+  release_year_max: 2025
+  original_language: null
+  min_vote_count: null
+  include_adult: false
+  include_video: false
+  require_overview: true
+
+dataset:
+  final_size: null
+  max_cast_members: 10
+  director_jobs: [Director]
+  writer_departments: [Writing]
+
+wikidata:
+  sparql_endpoint: https://query.wikidata.org/sparql
+  contact: https://github.com/RCeia/CL
+  batch_size: 200
+  min_interval_seconds: 1.0
+  max_retries: 5
+  timeout_seconds: 120
+
+iris:
+  resource: http://example.org/kl/resource/
+  ontology: http://example.org/kl/ontology#
+  concept: http://example.org/kl/concept/
+  wikidata_entity: http://www.wikidata.org/entity/
+
+graphs:
+  base: http://example.org/graph/base
+  enriched: http://example.org/graph/enriched
+  ontology: http://example.org/graph/ontology
+
+fuseki:
+  url: http://localhost:3030
+  dataset: kl
+  query_endpoint: sparql
+  update_endpoint: update
+  gsp_endpoint: data
+  timeout_seconds: 600
+
+llm:
+  base_url: http://localhost:8000/v1
+  model: Qwen/Qwen2.5-7B-Instruct-AWQ
+  temperature: 0.7
+  top_p: 0.95
+  max_tokens: 512
+  samples_per_synopsis: 5
+  supports_n: true
+  seed: 2026
+  timeout_seconds: 300
+
+extraction:
+  max_values_per_relation: 3
+  concurrency: 4
+
+enrichment:
+  # Facts below this confidence stay out of the enriched graph; 0.0 keeps every fact some sample produced,
+  # so the threshold can be swept later (H3).
+  min_confidence: 0.0
+
+evaluation:
+  precision_sample_size: 200
+  recall_sample_size: 50
+  seed: 2026
+
+benchmark:
+  questions_per_hop: 100
+  max_answers: 25
+  seed: 2026
+  mixed_questions: 150
+  mixed_audit_sample: 30
+  # gold plot facts for the mixed questions; must not come from the extractor being evaluated
+  mixed_plot_gold: data/annotation/claude/gold_claude.json
+
+qa:
+  # one LLM shared by every question-answering system (B0-B2, S1-S3)
+  model: qwen2.5:7b
+  temperature: 0.0
+  max_tokens: 400
+  timeout_seconds: 300
+  embedding_model: bge-m3
+  retrieval_k: 6
+  s2_max_steps: 6
+  s3_paths: 3
+  max_listed_entities: 40
+  bootstrap_samples: 2000
+
+pilot:
+  sample_size: 100
+  concurrency: 8
+  projected_sizes: [2000, 2500, 3000]

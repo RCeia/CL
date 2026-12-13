@@ -1,0 +1,81 @@
+12 | antagonistType | criminal organisation | 4
+22 | plotEvent | war | 3
+24 | theme | loyalty | 5
+129 | plotEvent | investigation | 2
+155 | protagonistGoal | success | 1
+272 | theme | family | 4
+278 | protagonistGoal | return home | 1
+497 | plotEvent | betrayal | 3
+550 | antagonistType | criminal organisation | 2
+550 | antagonistType | rival | 2
+550 | theme | freedom | 2
+557 | settingEnvironment | small town | 5
+585 | protagonistOccupation | assassin | 5
+597 | theme | family | 2
+673 | antagonistType | criminal organisation | 5
+694 | plotEvent | betrayal | 5
+767 | theme | family | 1
+767 | theme | friendship | 1
+808 | plotEvent | investigation | 3
+862 | settingEnvironment | small town | 2
+1726 | plotEvent | prison escape | 5
+1726 | protagonistOccupation | writer | 1
+1771 | protagonistAgeGroup | young adult | 5
+1771 | theme | loyalty | 4
+1891 | protagonistOccupation | student | 1
+8587 | narrativeLocation | United States | 2
+10138 | theme | freedom | 5
+10195 | antagonistType | rival | 3
+10195 | narrativeLocation | United Kingdom | 1
+10195 | theme | loyalty | 1
+12444 | settingEnvironment | rural | 1
+16869 | antagonistType | criminal organisation | 4
+19995 | narrativeLocation | United States | 5
+24428 | antagonistType | alien | 4
+24428 | antagonistType | terrorist | 1
+27205 | plotEvent | con | 4
+37165 | antagonistType | government | 3
+49026 | plotEvent | investigation | 4
+68718 | plotEvent | investigation | 4
+76338 | antagonistType | monster | 5
+76338 | antagonistType | rival | 1
+99861 | theme | loyalty | 1
+100402 | antagonistType | monster | 2
+100402 | antagonistType | rival | 1
+101299 | settingEnvironment | small town | 2
+101299 | theme | family | 3
+101299 | theme | loyalty | 1
+118340 | antagonistType | criminal organisation | 3
+135397 | antagonistType | monster | 5
+140607 | antagonistType | criminal organisation | 5
+205596 | antagonistType | government | 3
+245891 | protagonistOccupation | criminal | 4
+259316 | timePeriod | 19th century | 4
+263115 | narrativeLocation | United Kingdom | 3
+281957 | protagonistOccupation | writer | 5
+283995 | plotEvent | betrayal | 1
+284053 | antagonistType | monster | 4
+284054 | antagonistType | corrupt official | 1
+284054 | plotEvent | betrayal | 1
+286217 | theme | coming of age | 1
+286217 | theme | loyalty | 1
+293660 | plotEvent | betrayal | 4
+293660 | protagonistOccupation | spy | 2
+297761 | theme | loyalty | 1
+297762 | protagonistOccupation | assassin | 1
+299534 | antagonistType | criminal organisation | 2
+299534 | plotEvent | betrayal | 1
+299536 | antagonistType | criminal organisation | 5
+313369 | plotEvent | competition | 2
+315635 | antagonistType | rival | 1
+315635 | protagonistAgeGroup | young adult | 5
+329865 | plotEvent | investigation | 3
+381288 | antagonistType | monster | 5
+383498 | antagonistType | criminal organisation | 5
+383498 | antagonistType | rival | 1
+383498 | plotEvent | competition | 1
+383498 | plotEvent | investigation | 2
+383498 | protagonistOccupation | criminal | 5
+419430 | protagonistOccupation | writer | 1
+419430 | theme | family | 1
+496243 | plotEvent | con | 5

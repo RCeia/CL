@@ -1,0 +1,232 @@
+12 | plotEvent | investigation | 5
+12 | settingEnvironment | urban | 3
+12 | theme | friendship | 5
+13 | protagonistAgeGroup | young adult | 5
+22 | antagonistType | rival | 1
+22 | plotEvent | investigation | 5
+24 | plotEvent | terrorist attack | 3
+98 | protagonistOccupation | athlete | 2
+98 | timePeriod | early 20th century | 4
+105 | plotEvent | journey | 1
+105 | protagonistGoal | escape | 4
+105 | theme | identity | 3
+120 | settingEnvironment | mountains | 4
+121 | protagonistGoal | escape | 5
+121 | settingEnvironment | outer space | 5
+122 | protagonistGoal | escape | 5
+122 | protagonistOccupation | student | 5
+122 | settingEnvironment | outer space | 5
+129 | protagonistGoal | freedom | 5
+129 | theme | identity | 5
+155 | narrativeLocation | London | 1
+155 | narrativeLocation | New York City | 4
+155 | plotEvent | investigation | 4
+272 | narrativeLocation | New York City | 5
+272 | plotEvent | betrayal | 2
+274 | antagonistType | criminal organisation | 5
+278 | narrativeLocation | United Kingdom | 3
+278 | plotEvent | investigation | 3
+278 | theme | faith | 3
+278 | theme | family | 1
+278 | theme | loyalty | 4
+497 | narrativeLocation | United Kingdom | 4
+497 | protagonistGoal | escape | 3
+497 | protagonistOccupation | politician | 3
+550 | plotEvent | competition | 5
+550 | plotEvent | heist | 3
+550 | plotEvent | murder | 2
+550 | protagonistGoal | success | 3
+550 | protagonistOccupation | criminal | 5
+550 | theme | identity | 5
+557 | protagonistGoal | freedom | 5
+585 | narrativeLocation | New York City | 1
+585 | narrativeLocation | Tokyo | 4
+585 | plotEvent | investigation | 4
+585 | plotEvent | murder | 1
+585 | protagonistAgeGroup | child | 5
+597 | protagonistGoal | escape | 5
+603 | theme | identity | 3
+672 | plotEvent | investigation | 5
+672 | settingEnvironment | urban | 1
+672 | theme | identity | 1
+673 | plotEvent | investigation | 5
+673 | protagonistGoal | escape | 1
+673 | theme | loyalty | 4
+673 | theme | redemption | 2
+674 | protagonistGoal | escape | 5
+674 | protagonistGoal | revenge | 5
+674 | theme | identity | 5
+675 | narrativeLocation | London | 4
+675 | plotEvent | investigation | 5
+675 | theme | identity | 1
+680 | plotEvent | betrayal | 2
+680 | theme | corruption | 1
+680 | timePeriod | late 20th century | 2
+694 | plotEvent | investigation | 5
+694 | protagonistGoal | escape | 5
+767 | plotEvent | investigation | 5
+807 | antagonistType | criminal organisation | 1
+862 | protagonistGoal | escape | 5
+862 | theme | identity | 4
+1726 | plotEvent | investigation | 4
+1726 | protagonistGoal | freedom | 1
+1891 | plotEvent | death of a loved one | 5
+1891 | protagonistGoal | escape | 5
+1891 | theme | loyalty | 4
+1891 | timePeriod | far future | 1
+1930 | protagonistGoal | escape | 2
+1930 | protagonistGoal | freedom | 5
+8587 | antagonistType | rival | 1
+8587 | plotEvent | con | 2
+8587 | protagonistGoal | success | 5
+8587 | protagonistOccupation | politician | 2
+9806 | protagonistAgeGroup | young adult | 3
+9806 | protagonistGoal | freedom | 5
+9806 | theme | loyalty | 1
+9806 | theme | redemption | 3
+10138 | protagonistAgeGroup | young adult | 3
+10138 | protagonistGoal | escape | 2
+10138 | protagonistGoal | freedom | 3
+10195 | narrativeLocation | Paris | 1
+10195 | narrativeLocation | Tokyo | 1
+10195 | settingEnvironment | outer space | 1
+10681 | protagonistAgeGroup | young adult | 1
+10681 | protagonistGoal | escape | 5
+10681 | theme | ambition | 1
+10681 | theme | identity | 2
+11324 | theme | identity | 3
+12444 | protagonistGoal | escape | 5
+12445 | plotEvent | investigation | 5
+12445 | protagonistAgeGroup | teenager | 1
+14160 | protagonistAgeGroup | child | 4
+14160 | protagonistGoal | freedom | 5
+14160 | theme | ambition | 3
+16869 | protagonistOccupation | student | 4
+18785 | plotEvent | investigation | 5
+18785 | theme | family | 2
+19995 | protagonistGoal | escape | 3
+19995 | protagonistGoal | freedom | 2
+19995 | settingEnvironment | mountains | 1
+19995 | theme | ambition | 2
+19995 | theme | freedom | 3
+19995 | timePeriod | present day | 5
+24428 | plotEvent | investigation | 1
+24428 | protagonistGoal | freedom | 1
+37165 | plotEvent | investigation | 5
+49026 | narrativeLocation | London | 3
+49026 | narrativeLocation | New York City | 2
+49026 | plotEvent | betrayal | 5
+49026 | protagonistOccupation | spy | 1
+49026 | theme | loyalty | 1
+68721 | plotEvent | betrayal | 5
+68721 | plotEvent | investigation | 5
+68721 | protagonistAgeGroup | young adult | 1
+68721 | protagonistGoal | success | 5
+68721 | theme | corruption | 1
+70160 | plotEvent | betrayal | 3
+70160 | protagonistGoal | return home | 3
+76338 | plotEvent | murder | 5
+77338 | protagonistGoal | freedom | 5
+77338 | protagonistOccupation | student | 5
+99861 | plotEvent | betrayal | 5
+99861 | plotEvent | murder | 3
+99861 | protagonistGoal | survival | 4
+99861 | theme | identity | 4
+100402 | antagonistType | criminal organisation | 1
+100402 | protagonistGoal | freedom | 3
+101299 | narrativeLocation | Australia | 4
+101299 | plotEvent | betrayal | 4
+101299 | plotEvent | investigation | 3
+101299 | plotEvent | terrorist attack | 1
+101299 | protagonistGoal | return home | 1
+101299 | theme | social class | 5
+102899 | protagonistAgeGroup | young adult | 5
+102899 | protagonistGoal | escape | 5
+106646 | plotEvent | betrayal | 5
+106646 | protagonistGoal | escape | 5
+118340 | protagonistOccupation | soldier | 1
+135397 | narrativeLocation | Australia | 5
+140607 | protagonistGoal | revenge | 5
+150540 | plotEvent | investigation | 3
+150540 | protagonistGoal | escape | 5
+157336 | protagonistGoal | escape | 5
+157336 | protagonistGoal | freedom | 5
+157336 | protagonistGoal | rescue | 1
+157336 | protagonistGoal | return home | 4
+157336 | protagonistOccupation | scientist | 5
+157336 | theme | family | 1
+157336 | theme | freedom | 1
+157336 | timePeriod | near future | 5
+198663 | plotEvent | con | 5
+198663 | settingEnvironment | urban | 4
+205596 | plotEvent | investigation | 5
+205596 | protagonistGoal | escape | 1
+205596 | timePeriod | early 20th century | 3
+209112 | narrativeLocation | London | 5
+209112 | plotEvent | investigation | 1
+210577 | protagonistOccupation | journalist | 4
+245891 | plotEvent | betrayal | 5
+245891 | protagonistGoal | survival | 3
+245891 | theme | loyalty | 4
+259316 | protagonistAgeGroup | young adult | 1
+259316 | protagonistOccupation | scientist | 1
+259316 | protagonistOccupation | student | 4
+259316 | theme | friendship | 2
+259316 | theme | identity | 3
+263115 | antagonistType | criminal organisation | 5
+263115 | plotEvent | investigation | 5
+263115 | protagonistGoal | escape | 1
+269149 | narrativeLocation | Tokyo | 1
+271110 | plotEvent | competition | 5
+271110 | protagonistGoal | freedom | 5
+271110 | timePeriod | early 20th century | 1
+281957 | plotEvent | investigation | 3
+281957 | plotEvent | journey | 2
+283995 | protagonistAgeGroup | young adult | 1
+283995 | protagonistGoal | freedom | 4
+283995 | protagonistOccupation | soldier | 4
+284052 | plotEvent | investigation | 1
+284052 | protagonistGoal | freedom | 2
+284052 | theme | faith | 1
+284053 | protagonistGoal | escape | 5
+284054 | narrativeLocation | Japan | 5
+284054 | plotEvent | investigation | 5
+284054 | protagonistAgeGroup | young adult | 5
+284054 | protagonistGoal | freedom | 1
+284054 | protagonistGoal | rescue | 2
+284054 | protagonistGoal | success | 5
+284054 | theme | identity | 3
+286217 | narrativeLocation | Japan | 1
+286217 | plotEvent | investigation | 5
+286217 | protagonistAgeGroup | young adult | 5
+286217 | theme | friendship | 5
+297762 | plotEvent | investigation | 1
+297762 | protagonistOccupation | politician | 1
+297762 | theme | loyalty | 3
+299534 | plotEvent | investigation | 4
+299534 | protagonistAgeGroup | young adult | 1
+299534 | protagonistGoal | return home | 1
+313369 | protagonistGoal | freedom | 3
+313369 | protagonistOccupation | journalist | 5
+313369 | theme | friendship | 5
+315635 | plotEvent | competition | 4
+315635 | plotEvent | investigation | 1
+315635 | protagonistGoal | survival | 3
+329865 | protagonistOccupation | detective | 2
+329865 | protagonistOccupation | journalist | 1
+329865 | theme | identity | 5
+346364 | plotEvent | betrayal | 4
+346364 | plotEvent | investigation | 4
+346364 | protagonistGoal | escape | 2
+354912 | narrativeLocation | Japan | 4
+354912 | protagonistGoal | return home | 1
+354912 | protagonistGoal | revenge | 5
+354912 | protagonistOccupation | student | 1
+381288 | antagonistType | criminal organisation | 1
+381288 | plotEvent | investigation | 3
+419430 | protagonistAgeGroup | young adult | 5
+419430 | theme | corruption | 5
+475557 | narrativeLocation | New York City | 5
+475557 | plotEvent | con | 5
+475557 | theme | grief | 1
+634649 | protagonistAgeGroup | young adult | 5

@@ -1,0 +1,27 @@
+{
+  "model": "gemma3:12b",
+  "run_id": "ce4ad2feffd5",
+  "min_confidence": 0.0,
+  "triples": 8676,
+  "facts": 964,
+  "facts_dropped_below_min_confidence": 0,
+  "films_with_facts": 99,
+  "facts_by_relation": {
+    "antagonistType": 102,
+    "narrativeLocation": 48,
+    "plotEvent": 174,
+    "protagonistAgeGroup": 95,
+    "protagonistGoal": 136,
+    "protagonistOccupation": 73,
+    "settingEnvironment": 84,
+    "theme": 174,
+    "timePeriod": 78
+  },
+  "facts_by_confidence": {
+    "0.2": 145,
+    "0.4": 105,
+    "0.6": 72,
+    "0.8": 91,
+    "1.0": 551
+  }
+}

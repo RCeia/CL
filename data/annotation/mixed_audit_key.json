@@ -1,0 +1,1720 @@
+{
+  "questions": [
+    "M001",
+    "M003",
+    "M021",
+    "M026",
+    "M027",
+    "M029",
+    "M031",
+    "M033",
+    "M045",
+    "M046",
+    "M049",
+    "M054",
+    "M058",
+    "M062",
+    "M074",
+    "M081",
+    "M082",
+    "M096",
+    "M102",
+    "M104",
+    "M108",
+    "M113",
+    "M116",
+    "M119",
+    "M126",
+    "M129",
+    "M132",
+    "M141",
+    "M142",
+    "M143"
+  ],
+  "items": {
+    "A001": {
+      "film": "http://example.org/kl/resource/film/329865",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A002": {
+      "film": "http://example.org/kl/resource/film/329865",
+      "relation": "theme",
+      "value": "sacrifice",
+      "claude": false,
+      "questions": [
+        "M102"
+      ]
+    },
+    "A003": {
+      "film": "http://example.org/kl/resource/film/19995",
+      "relation": "plotEvent",
+      "value": "competition",
+      "claude": false,
+      "questions": [
+        "M116"
+      ]
+    },
+    "A004": {
+      "film": "http://example.org/kl/resource/film/19995",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A005": {
+      "film": "http://example.org/kl/resource/film/99861",
+      "relation": "antagonistType",
+      "value": "criminal organisation",
+      "claude": false,
+      "questions": [
+        "M126"
+      ]
+    },
+    "A006": {
+      "film": "http://example.org/kl/resource/film/99861",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A007": {
+      "film": "http://example.org/kl/resource/film/299534",
+      "relation": "antagonistType",
+      "value": "criminal organisation",
+      "claude": false,
+      "questions": [
+        "M126"
+      ]
+    },
+    "A008": {
+      "film": "http://example.org/kl/resource/film/299534",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A009": {
+      "film": "http://example.org/kl/resource/film/299534",
+      "relation": "plotEvent",
+      "value": "betrayal",
+      "claude": false,
+      "questions": [
+        "M026"
+      ]
+    },
+    "A010": {
+      "film": "http://example.org/kl/resource/film/299534",
+      "relation": "theme",
+      "value": "sacrifice",
+      "claude": true,
+      "questions": [
+        "M102"
+      ]
+    },
+    "A011": {
+      "film": "http://example.org/kl/resource/film/299536",
+      "relation": "antagonistType",
+      "value": "criminal organisation",
+      "claude": false,
+      "questions": [
+        "M126"
+      ]
+    },
+    "A012": {
+      "film": "http://example.org/kl/resource/film/299536",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A013": {
+      "film": "http://example.org/kl/resource/film/299536",
+      "relation": "narrativeLocation",
+      "value": "United States",
+      "claude": false,
+      "questions": [
+        "M054"
+      ]
+    },
+    "A014": {
+      "film": "http://example.org/kl/resource/film/299536",
+      "relation": "plotEvent",
+      "value": "betrayal",
+      "claude": false,
+      "questions": [
+        "M026"
+      ]
+    },
+    "A015": {
+      "film": "http://example.org/kl/resource/film/299536",
+      "relation": "theme",
+      "value": "sacrifice",
+      "claude": false,
+      "questions": [
+        "M102"
+      ]
+    },
+    "A016": {
+      "film": "http://example.org/kl/resource/film/272",
+      "relation": "protagonistAgeGroup",
+      "value": "child",
+      "claude": false,
+      "questions": [
+        "M081"
+      ]
+    },
+    "A017": {
+      "film": "http://example.org/kl/resource/film/272",
+      "relation": "protagonistGoal",
+      "value": "success",
+      "claude": false,
+      "questions": [
+        "M001"
+      ]
+    },
+    "A018": {
+      "film": "http://example.org/kl/resource/film/272",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": false,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A019": {
+      "film": "http://example.org/kl/resource/film/272",
+      "relation": "theme",
+      "value": "identity",
+      "claude": true,
+      "questions": [
+        "M129"
+      ]
+    },
+    "A020": {
+      "film": "http://example.org/kl/resource/film/271110",
+      "relation": "antagonistType",
+      "value": "criminal organisation",
+      "claude": false,
+      "questions": [
+        "M126"
+      ]
+    },
+    "A021": {
+      "film": "http://example.org/kl/resource/film/271110",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A022": {
+      "film": "http://example.org/kl/resource/film/271110",
+      "relation": "plotEvent",
+      "value": "betrayal",
+      "claude": true,
+      "questions": [
+        "M026"
+      ]
+    },
+    "A023": {
+      "film": "http://example.org/kl/resource/film/1771",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A024": {
+      "film": "http://example.org/kl/resource/film/1771",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A025": {
+      "film": "http://example.org/kl/resource/film/1771",
+      "relation": "protagonistOccupation",
+      "value": "soldier",
+      "claude": true,
+      "questions": [
+        "M108"
+      ]
+    },
+    "A026": {
+      "film": "http://example.org/kl/resource/film/1771",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": false,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A027": {
+      "film": "http://example.org/kl/resource/film/1771",
+      "relation": "timePeriod",
+      "value": "near future",
+      "claude": false,
+      "questions": [
+        "M046"
+      ]
+    },
+    "A028": {
+      "film": "http://example.org/kl/resource/film/100402",
+      "relation": "antagonistType",
+      "value": "criminal organisation",
+      "claude": true,
+      "questions": [
+        "M126"
+      ]
+    },
+    "A029": {
+      "film": "http://example.org/kl/resource/film/100402",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A030": {
+      "film": "http://example.org/kl/resource/film/100402",
+      "relation": "plotEvent",
+      "value": "betrayal",
+      "claude": false,
+      "questions": [
+        "M026"
+      ]
+    },
+    "A031": {
+      "film": "http://example.org/kl/resource/film/354912",
+      "relation": "theme",
+      "value": "sacrifice",
+      "claude": false,
+      "questions": [
+        "M102"
+      ]
+    },
+    "A032": {
+      "film": "http://example.org/kl/resource/film/68718",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A033": {
+      "film": "http://example.org/kl/resource/film/68718",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A034": {
+      "film": "http://example.org/kl/resource/film/68718",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A035": {
+      "film": "http://example.org/kl/resource/film/68718",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": false,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A036": {
+      "film": "http://example.org/kl/resource/film/284052",
+      "relation": "theme",
+      "value": "sacrifice",
+      "claude": false,
+      "questions": [
+        "M102"
+      ]
+    },
+    "A037": {
+      "film": "http://example.org/kl/resource/film/259316",
+      "relation": "protagonistAgeGroup",
+      "value": "adult",
+      "claude": true,
+      "questions": [
+        "M021"
+      ]
+    },
+    "A038": {
+      "film": "http://example.org/kl/resource/film/259316",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": false,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A039": {
+      "film": "http://example.org/kl/resource/film/259316",
+      "relation": "timePeriod",
+      "value": "early 20th century",
+      "claude": true,
+      "questions": [
+        "M029"
+      ]
+    },
+    "A040": {
+      "film": "http://example.org/kl/resource/film/550",
+      "relation": "narrativeLocation",
+      "value": "France",
+      "claude": false,
+      "questions": [
+        "M141"
+      ]
+    },
+    "A041": {
+      "film": "http://example.org/kl/resource/film/550",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": false,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A042": {
+      "film": "http://example.org/kl/resource/film/550",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": false,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A043": {
+      "film": "http://example.org/kl/resource/film/12",
+      "relation": "settingEnvironment",
+      "value": "outer space",
+      "claude": false,
+      "questions": [
+        "M027"
+      ]
+    },
+    "A044": {
+      "film": "http://example.org/kl/resource/film/98",
+      "relation": "narrativeLocation",
+      "value": "Italy",
+      "claude": true,
+      "questions": [
+        "M045"
+      ]
+    },
+    "A045": {
+      "film": "http://example.org/kl/resource/film/98",
+      "relation": "plotEvent",
+      "value": "competition",
+      "claude": true,
+      "questions": [
+        "M116",
+        "M142"
+      ]
+    },
+    "A046": {
+      "film": "http://example.org/kl/resource/film/98",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A047": {
+      "film": "http://example.org/kl/resource/film/118340",
+      "relation": "plotEvent",
+      "value": "competition",
+      "claude": false,
+      "questions": [
+        "M116"
+      ]
+    },
+    "A048": {
+      "film": "http://example.org/kl/resource/film/118340",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A049": {
+      "film": "http://example.org/kl/resource/film/283995",
+      "relation": "plotEvent",
+      "value": "competition",
+      "claude": false,
+      "questions": [
+        "M116"
+      ]
+    },
+    "A050": {
+      "film": "http://example.org/kl/resource/film/283995",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A051": {
+      "film": "http://example.org/kl/resource/film/672",
+      "relation": "antagonistType",
+      "value": "supernatural entity",
+      "claude": false,
+      "questions": [
+        "M033"
+      ]
+    },
+    "A052": {
+      "film": "http://example.org/kl/resource/film/672",
+      "relation": "plotEvent",
+      "value": "competition",
+      "claude": false,
+      "questions": [
+        "M142"
+      ]
+    },
+    "A053": {
+      "film": "http://example.org/kl/resource/film/672",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A054": {
+      "film": "http://example.org/kl/resource/film/672",
+      "relation": "protagonistOccupation",
+      "value": "soldier",
+      "claude": false,
+      "questions": [
+        "M108"
+      ]
+    },
+    "A055": {
+      "film": "http://example.org/kl/resource/film/672",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": true,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A056": {
+      "film": "http://example.org/kl/resource/film/12444",
+      "relation": "antagonistType",
+      "value": "supernatural entity",
+      "claude": true,
+      "questions": [
+        "M033"
+      ]
+    },
+    "A057": {
+      "film": "http://example.org/kl/resource/film/12444",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A058": {
+      "film": "http://example.org/kl/resource/film/12444",
+      "relation": "protagonistAgeGroup",
+      "value": "adult",
+      "claude": false,
+      "questions": [
+        "M021"
+      ]
+    },
+    "A059": {
+      "film": "http://example.org/kl/resource/film/12444",
+      "relation": "protagonistOccupation",
+      "value": "soldier",
+      "claude": false,
+      "questions": [
+        "M108"
+      ]
+    },
+    "A060": {
+      "film": "http://example.org/kl/resource/film/12444",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": false,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A061": {
+      "film": "http://example.org/kl/resource/film/12444",
+      "relation": "timePeriod",
+      "value": "early 20th century",
+      "claude": false,
+      "questions": [
+        "M029"
+      ]
+    },
+    "A062": {
+      "film": "http://example.org/kl/resource/film/12445",
+      "relation": "antagonistType",
+      "value": "supernatural entity",
+      "claude": true,
+      "questions": [
+        "M033"
+      ]
+    },
+    "A063": {
+      "film": "http://example.org/kl/resource/film/12445",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A064": {
+      "film": "http://example.org/kl/resource/film/12445",
+      "relation": "protagonistAgeGroup",
+      "value": "adult",
+      "claude": false,
+      "questions": [
+        "M021"
+      ]
+    },
+    "A065": {
+      "film": "http://example.org/kl/resource/film/12445",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": false,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A066": {
+      "film": "http://example.org/kl/resource/film/12445",
+      "relation": "timePeriod",
+      "value": "early 20th century",
+      "claude": false,
+      "questions": [
+        "M029"
+      ]
+    },
+    "A067": {
+      "film": "http://example.org/kl/resource/film/674",
+      "relation": "antagonistType",
+      "value": "supernatural entity",
+      "claude": true,
+      "questions": [
+        "M033"
+      ]
+    },
+    "A068": {
+      "film": "http://example.org/kl/resource/film/674",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": true,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A069": {
+      "film": "http://example.org/kl/resource/film/674",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": true,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A070": {
+      "film": "http://example.org/kl/resource/film/767",
+      "relation": "antagonistType",
+      "value": "supernatural entity",
+      "claude": true,
+      "questions": [
+        "M033"
+      ]
+    },
+    "A071": {
+      "film": "http://example.org/kl/resource/film/767",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A072": {
+      "film": "http://example.org/kl/resource/film/767",
+      "relation": "protagonistAgeGroup",
+      "value": "adult",
+      "claude": false,
+      "questions": [
+        "M021"
+      ]
+    },
+    "A073": {
+      "film": "http://example.org/kl/resource/film/767",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": true,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A074": {
+      "film": "http://example.org/kl/resource/film/767",
+      "relation": "timePeriod",
+      "value": "early 20th century",
+      "claude": false,
+      "questions": [
+        "M029"
+      ]
+    },
+    "A075": {
+      "film": "http://example.org/kl/resource/film/675",
+      "relation": "antagonistType",
+      "value": "supernatural entity",
+      "claude": true,
+      "questions": [
+        "M033"
+      ]
+    },
+    "A076": {
+      "film": "http://example.org/kl/resource/film/675",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A077": {
+      "film": "http://example.org/kl/resource/film/675",
+      "relation": "protagonistAgeGroup",
+      "value": "adult",
+      "claude": false,
+      "questions": [
+        "M021"
+      ]
+    },
+    "A078": {
+      "film": "http://example.org/kl/resource/film/675",
+      "relation": "protagonistAgeGroup",
+      "value": "child",
+      "claude": false,
+      "questions": [
+        "M081"
+      ]
+    },
+    "A079": {
+      "film": "http://example.org/kl/resource/film/675",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": true,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A080": {
+      "film": "http://example.org/kl/resource/film/675",
+      "relation": "theme",
+      "value": "identity",
+      "claude": false,
+      "questions": [
+        "M129"
+      ]
+    },
+    "A081": {
+      "film": "http://example.org/kl/resource/film/675",
+      "relation": "timePeriod",
+      "value": "early 20th century",
+      "claude": false,
+      "questions": [
+        "M029"
+      ]
+    },
+    "A082": {
+      "film": "http://example.org/kl/resource/film/671",
+      "relation": "antagonistType",
+      "value": "supernatural entity",
+      "claude": false,
+      "questions": [
+        "M033"
+      ]
+    },
+    "A083": {
+      "film": "http://example.org/kl/resource/film/671",
+      "relation": "plotEvent",
+      "value": "competition",
+      "claude": false,
+      "questions": [
+        "M142"
+      ]
+    },
+    "A084": {
+      "film": "http://example.org/kl/resource/film/671",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A085": {
+      "film": "http://example.org/kl/resource/film/671",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": true,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A086": {
+      "film": "http://example.org/kl/resource/film/673",
+      "relation": "antagonistType",
+      "value": "supernatural entity",
+      "claude": true,
+      "questions": [
+        "M033"
+      ]
+    },
+    "A087": {
+      "film": "http://example.org/kl/resource/film/673",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A088": {
+      "film": "http://example.org/kl/resource/film/673",
+      "relation": "protagonistAgeGroup",
+      "value": "child",
+      "claude": true,
+      "questions": [
+        "M081"
+      ]
+    },
+    "A089": {
+      "film": "http://example.org/kl/resource/film/673",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": true,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A090": {
+      "film": "http://example.org/kl/resource/film/673",
+      "relation": "theme",
+      "value": "identity",
+      "claude": false,
+      "questions": [
+        "M129"
+      ]
+    },
+    "A091": {
+      "film": "http://example.org/kl/resource/film/27205",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A092": {
+      "film": "http://example.org/kl/resource/film/27205",
+      "relation": "protagonistAgeGroup",
+      "value": "child",
+      "claude": false,
+      "questions": [
+        "M081"
+      ]
+    },
+    "A093": {
+      "film": "http://example.org/kl/resource/film/27205",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": true,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A094": {
+      "film": "http://example.org/kl/resource/film/27205",
+      "relation": "protagonistGoal",
+      "value": "success",
+      "claude": true,
+      "questions": [
+        "M001"
+      ]
+    },
+    "A095": {
+      "film": "http://example.org/kl/resource/film/27205",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": false,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A096": {
+      "film": "http://example.org/kl/resource/film/16869",
+      "relation": "narrativeLocation",
+      "value": "France",
+      "claude": true,
+      "questions": [
+        "M141"
+      ]
+    },
+    "A097": {
+      "film": "http://example.org/kl/resource/film/16869",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": false,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A098": {
+      "film": "http://example.org/kl/resource/film/157336",
+      "relation": "protagonistAgeGroup",
+      "value": "child",
+      "claude": false,
+      "questions": [
+        "M081"
+      ]
+    },
+    "A099": {
+      "film": "http://example.org/kl/resource/film/157336",
+      "relation": "protagonistGoal",
+      "value": "success",
+      "claude": true,
+      "questions": [
+        "M001"
+      ]
+    },
+    "A100": {
+      "film": "http://example.org/kl/resource/film/157336",
+      "relation": "protagonistOccupation",
+      "value": "soldier",
+      "claude": false,
+      "questions": [
+        "M108"
+      ]
+    },
+    "A101": {
+      "film": "http://example.org/kl/resource/film/157336",
+      "relation": "settingEnvironment",
+      "value": "outer space",
+      "claude": true,
+      "questions": [
+        "M049"
+      ]
+    },
+    "A102": {
+      "film": "http://example.org/kl/resource/film/1726",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A103": {
+      "film": "http://example.org/kl/resource/film/1726",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M132"
+      ]
+    },
+    "A104": {
+      "film": "http://example.org/kl/resource/film/1726",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": true,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A105": {
+      "film": "http://example.org/kl/resource/film/10138",
+      "relation": "antagonistType",
+      "value": "criminal organisation",
+      "claude": false,
+      "questions": [
+        "M126"
+      ]
+    },
+    "A106": {
+      "film": "http://example.org/kl/resource/film/10138",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A107": {
+      "film": "http://example.org/kl/resource/film/10138",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M132"
+      ]
+    },
+    "A108": {
+      "film": "http://example.org/kl/resource/film/10138",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": true,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A109": {
+      "film": "http://example.org/kl/resource/film/68721",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": true,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A110": {
+      "film": "http://example.org/kl/resource/film/68721",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M132"
+      ]
+    },
+    "A111": {
+      "film": "http://example.org/kl/resource/film/68721",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": false,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A112": {
+      "film": "http://example.org/kl/resource/film/135397",
+      "relation": "plotEvent",
+      "value": "competition",
+      "claude": false,
+      "questions": [
+        "M116"
+      ]
+    },
+    "A113": {
+      "film": "http://example.org/kl/resource/film/76341",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A114": {
+      "film": "http://example.org/kl/resource/film/76341",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": false,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A115": {
+      "film": "http://example.org/kl/resource/film/22",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": false,
+      "questions": [
+        "M143"
+      ]
+    },
+    "A116": {
+      "film": "http://example.org/kl/resource/film/22",
+      "relation": "settingEnvironment",
+      "value": "at sea",
+      "claude": true,
+      "questions": [
+        "M058"
+      ]
+    },
+    "A117": {
+      "film": "http://example.org/kl/resource/film/680",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A118": {
+      "film": "http://example.org/kl/resource/film/2062",
+      "relation": "settingEnvironment",
+      "value": "mountains",
+      "claude": false,
+      "questions": [
+        "M031"
+      ]
+    },
+    "A119": {
+      "film": "http://example.org/kl/resource/film/807",
+      "relation": "narrativeLocation",
+      "value": "France",
+      "claude": false,
+      "questions": [
+        "M141"
+      ]
+    },
+    "A120": {
+      "film": "http://example.org/kl/resource/film/807",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M132"
+      ]
+    },
+    "A121": {
+      "film": "http://example.org/kl/resource/film/807",
+      "relation": "protagonistAgeGroup",
+      "value": "child",
+      "claude": false,
+      "questions": [
+        "M081"
+      ]
+    },
+    "A122": {
+      "film": "http://example.org/kl/resource/film/807",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": false,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A123": {
+      "film": "http://example.org/kl/resource/film/808",
+      "relation": "settingEnvironment",
+      "value": "outer space",
+      "claude": false,
+      "questions": [
+        "M049"
+      ]
+    },
+    "A124": {
+      "film": "http://example.org/kl/resource/film/11324",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A125": {
+      "film": "http://example.org/kl/resource/film/11324",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A126": {
+      "film": "http://example.org/kl/resource/film/11324",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A127": {
+      "film": "http://example.org/kl/resource/film/11324",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": true,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A128": {
+      "film": "http://example.org/kl/resource/film/315635",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A129": {
+      "film": "http://example.org/kl/resource/film/315635",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": true,
+      "questions": [
+        "M132"
+      ]
+    },
+    "A130": {
+      "film": "http://example.org/kl/resource/film/315635",
+      "relation": "narrativeLocation",
+      "value": "United States",
+      "claude": true,
+      "questions": [
+        "M054"
+      ]
+    },
+    "A131": {
+      "film": "http://example.org/kl/resource/film/315635",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": false,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A132": {
+      "film": "http://example.org/kl/resource/film/634649",
+      "relation": "narrativeLocation",
+      "value": "United States",
+      "claude": false,
+      "questions": [
+        "M054"
+      ]
+    },
+    "A133": {
+      "film": "http://example.org/kl/resource/film/634649",
+      "relation": "theme",
+      "value": "sacrifice",
+      "claude": false,
+      "questions": [
+        "M102"
+      ]
+    },
+    "A134": {
+      "film": "http://example.org/kl/resource/film/140607",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A135": {
+      "film": "http://example.org/kl/resource/film/140607",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": false,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A136": {
+      "film": "http://example.org/kl/resource/film/1930",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": true,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A137": {
+      "film": "http://example.org/kl/resource/film/24428",
+      "relation": "antagonistType",
+      "value": "criminal organisation",
+      "claude": false,
+      "questions": [
+        "M126"
+      ]
+    },
+    "A138": {
+      "film": "http://example.org/kl/resource/film/24428",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A139": {
+      "film": "http://example.org/kl/resource/film/155",
+      "relation": "protagonistAgeGroup",
+      "value": "child",
+      "claude": false,
+      "questions": [
+        "M081"
+      ]
+    },
+    "A140": {
+      "film": "http://example.org/kl/resource/film/155",
+      "relation": "protagonistGoal",
+      "value": "success",
+      "claude": false,
+      "questions": [
+        "M001"
+      ]
+    },
+    "A141": {
+      "film": "http://example.org/kl/resource/film/155",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": false,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A142": {
+      "film": "http://example.org/kl/resource/film/155",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": false,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A143": {
+      "film": "http://example.org/kl/resource/film/155",
+      "relation": "theme",
+      "value": "identity",
+      "claude": false,
+      "questions": [
+        "M129"
+      ]
+    },
+    "A144": {
+      "film": "http://example.org/kl/resource/film/49026",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A145": {
+      "film": "http://example.org/kl/resource/film/49026",
+      "relation": "protagonistAgeGroup",
+      "value": "child",
+      "claude": false,
+      "questions": [
+        "M081"
+      ]
+    },
+    "A146": {
+      "film": "http://example.org/kl/resource/film/49026",
+      "relation": "protagonistGoal",
+      "value": "success",
+      "claude": false,
+      "questions": [
+        "M001"
+      ]
+    },
+    "A147": {
+      "film": "http://example.org/kl/resource/film/49026",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": false,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A148": {
+      "film": "http://example.org/kl/resource/film/49026",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": false,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A149": {
+      "film": "http://example.org/kl/resource/film/49026",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": false,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A150": {
+      "film": "http://example.org/kl/resource/film/49026",
+      "relation": "theme",
+      "value": "identity",
+      "claude": false,
+      "questions": [
+        "M129"
+      ]
+    },
+    "A151": {
+      "film": "http://example.org/kl/resource/film/18785",
+      "relation": "plotEvent",
+      "value": "competition",
+      "claude": false,
+      "questions": [
+        "M116"
+      ]
+    },
+    "A152": {
+      "film": "http://example.org/kl/resource/film/49051",
+      "relation": "protagonistAgeGroup",
+      "value": "young adult",
+      "claude": false,
+      "questions": [
+        "M003"
+      ]
+    },
+    "A153": {
+      "film": "http://example.org/kl/resource/film/70160",
+      "relation": "plotEvent",
+      "value": "kidnapping",
+      "claude": false,
+      "questions": [
+        "M062"
+      ]
+    },
+    "A154": {
+      "film": "http://example.org/kl/resource/film/70160",
+      "relation": "protagonistOccupation",
+      "value": "soldier",
+      "claude": false,
+      "questions": [
+        "M108"
+      ]
+    },
+    "A155": {
+      "film": "http://example.org/kl/resource/film/70160",
+      "relation": "settingEnvironment",
+      "value": "school",
+      "claude": false,
+      "questions": [
+        "M119"
+      ]
+    },
+    "A156": {
+      "film": "http://example.org/kl/resource/film/101299",
+      "relation": "protagonistOccupation",
+      "value": "soldier",
+      "claude": false,
+      "questions": [
+        "M108"
+      ]
+    },
+    "A157": {
+      "film": "http://example.org/kl/resource/film/205596",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": true,
+      "questions": [
+        "M143"
+      ]
+    },
+    "A158": {
+      "film": "http://example.org/kl/resource/film/205596",
+      "relation": "theme",
+      "value": "sacrifice",
+      "claude": false,
+      "questions": [
+        "M102"
+      ]
+    },
+    "A159": {
+      "film": "http://example.org/kl/resource/film/9806",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A160": {
+      "film": "http://example.org/kl/resource/film/120",
+      "relation": "protagonistAgeGroup",
+      "value": "young adult",
+      "claude": true,
+      "questions": [
+        "M003"
+      ]
+    },
+    "A161": {
+      "film": "http://example.org/kl/resource/film/120",
+      "relation": "settingEnvironment",
+      "value": "mountains",
+      "claude": true,
+      "questions": [
+        "M031"
+      ]
+    },
+    "A162": {
+      "film": "http://example.org/kl/resource/film/122",
+      "relation": "protagonistAgeGroup",
+      "value": "young adult",
+      "claude": false,
+      "questions": [
+        "M003"
+      ]
+    },
+    "A163": {
+      "film": "http://example.org/kl/resource/film/121",
+      "relation": "protagonistAgeGroup",
+      "value": "young adult",
+      "claude": false,
+      "questions": [
+        "M003"
+      ]
+    },
+    "A164": {
+      "film": "http://example.org/kl/resource/film/121",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A165": {
+      "film": "http://example.org/kl/resource/film/121",
+      "relation": "settingEnvironment",
+      "value": "at sea",
+      "claude": false,
+      "questions": [
+        "M058"
+      ]
+    },
+    "A166": {
+      "film": "http://example.org/kl/resource/film/286217",
+      "relation": "theme",
+      "value": "sacrifice",
+      "claude": false,
+      "questions": [
+        "M102"
+      ]
+    },
+    "A167": {
+      "film": "http://example.org/kl/resource/film/603",
+      "relation": "timePeriod",
+      "value": "near future",
+      "claude": true,
+      "questions": [
+        "M046"
+      ]
+    },
+    "A168": {
+      "film": "http://example.org/kl/resource/film/198663",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A169": {
+      "film": "http://example.org/kl/resource/film/198663",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": true,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A170": {
+      "film": "http://example.org/kl/resource/film/281957",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A171": {
+      "film": "http://example.org/kl/resource/film/281957",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A172": {
+      "film": "http://example.org/kl/resource/film/281957",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": false,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A173": {
+      "film": "http://example.org/kl/resource/film/278",
+      "relation": "protagonistAgeGroup",
+      "value": "child",
+      "claude": false,
+      "questions": [
+        "M081"
+      ]
+    },
+    "A174": {
+      "film": "http://example.org/kl/resource/film/278",
+      "relation": "protagonistOccupation",
+      "value": "scientist",
+      "claude": false,
+      "questions": [
+        "M074"
+      ]
+    },
+    "A175": {
+      "film": "http://example.org/kl/resource/film/106646",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": true,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A176": {
+      "film": "http://example.org/kl/resource/film/106646",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A177": {
+      "film": "http://example.org/kl/resource/film/106646",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": false,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A178": {
+      "film": "http://example.org/kl/resource/film/10195",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A179": {
+      "film": "http://example.org/kl/resource/film/284053",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A180": {
+      "film": "http://example.org/kl/resource/film/284053",
+      "relation": "theme",
+      "value": "sacrifice",
+      "claude": false,
+      "questions": [
+        "M102"
+      ]
+    },
+    "A181": {
+      "film": "http://example.org/kl/resource/film/76338",
+      "relation": "antagonistType",
+      "value": "terrorist",
+      "claude": false,
+      "questions": [
+        "M082"
+      ]
+    },
+    "A182": {
+      "film": "http://example.org/kl/resource/film/597",
+      "relation": "narrativeLocation",
+      "value": "New York City",
+      "claude": false,
+      "questions": [
+        "M096"
+      ]
+    },
+    "A183": {
+      "film": "http://example.org/kl/resource/film/597",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A184": {
+      "film": "http://example.org/kl/resource/film/597",
+      "relation": "protagonistGoal",
+      "value": "uncover the truth",
+      "claude": false,
+      "questions": [
+        "M113"
+      ]
+    },
+    "A185": {
+      "film": "http://example.org/kl/resource/film/10681",
+      "relation": "protagonistGoal",
+      "value": "return home",
+      "claude": false,
+      "questions": [
+        "M104"
+      ]
+    },
+    "A186": {
+      "film": "http://example.org/kl/resource/film/10681",
+      "relation": "settingEnvironment",
+      "value": "outer space",
+      "claude": true,
+      "questions": [
+        "M027"
+      ]
+    },
+    "A187": {
+      "film": "http://example.org/kl/resource/film/297762",
+      "relation": "narrativeLocation",
+      "value": "Italy",
+      "claude": false,
+      "questions": [
+        "M045"
+      ]
+    }
+  }
+}

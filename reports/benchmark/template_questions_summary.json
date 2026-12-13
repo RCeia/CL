@@ -1,0 +1,29 @@
+{
+  "questions": 300,
+  "by_hops": {
+    "1": 100,
+    "2": 100,
+    "3": 100
+  },
+  "by_template": {
+    "actor_costar_films": 25,
+    "actor_costars": 17,
+    "actor_directors": 17,
+    "actor_films": 16,
+    "director_actor_films": 25,
+    "director_actors": 17,
+    "director_films": 16,
+    "director_genres": 17,
+    "film_actor_films": 16,
+    "film_actors": 17,
+    "film_cast_directors": 25,
+    "film_director": 17,
+    "film_director_other_actors": 25,
+    "film_genres": 17,
+    "film_same_director": 16,
+    "film_writers": 17
+  },
+  "answers_per_question_mean": 5.66,
+  "single_answer_questions": 80,
+  "fuseki_mismatches": 0
+}

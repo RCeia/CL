@@ -1,0 +1,6170 @@
+[
+  {
+    "tmdb_id": 1,
+    "name": "George Lucas",
+    "gender": "male",
+    "wikidata_id": "Q38222"
+  },
+  {
+    "tmdb_id": 2,
+    "name": "Mark Hamill",
+    "gender": "male",
+    "wikidata_id": "Q210447"
+  },
+  {
+    "tmdb_id": 3,
+    "name": "Harrison Ford",
+    "gender": "male",
+    "wikidata_id": "Q81328"
+  },
+  {
+    "tmdb_id": 4,
+    "name": "Carrie Fisher",
+    "gender": "female",
+    "wikidata_id": "Q108941"
+  },
+  {
+    "tmdb_id": 6,
+    "name": "Anthony Daniels",
+    "gender": "male",
+    "wikidata_id": "Q441685"
+  },
+  {
+    "tmdb_id": 7,
+    "name": "Andrew Stanton",
+    "gender": "male",
+    "wikidata_id": "Q328723"
+  },
+  {
+    "tmdb_id": 8,
+    "name": "Lee Unkrich",
+    "gender": "male",
+    "wikidata_id": "Q380920"
+  },
+  {
+    "tmdb_id": 10,
+    "name": "Bob Peterson",
+    "gender": "male",
+    "wikidata_id": "Q740682"
+  },
+  {
+    "tmdb_id": 11,
+    "name": "David Reynolds",
+    "gender": "male",
+    "wikidata_id": "Q3018680"
+  },
+  {
+    "tmdb_id": 12,
+    "name": "Alexander Gould",
+    "gender": "male",
+    "wikidata_id": "Q462065"
+  },
+  {
+    "tmdb_id": 13,
+    "name": "Albert Brooks",
+    "gender": "male",
+    "wikidata_id": "Q356303"
+  },
+  {
+    "tmdb_id": 14,
+    "name": "Ellen DeGeneres",
+    "gender": "female",
+    "wikidata_id": "Q483325"
+  },
+  {
+    "tmdb_id": 18,
+    "name": "Brad Garrett",
+    "gender": "male",
+    "wikidata_id": "Q331720"
+  },
+  {
+    "tmdb_id": 19,
+    "name": "Allison Janney",
+    "gender": "female",
+    "wikidata_id": "Q229487"
+  },
+  {
+    "tmdb_id": 22,
+    "name": "Barry Humphries",
+    "gender": "male",
+    "wikidata_id": "Q734221"
+  },
+  {
+    "tmdb_id": 24,
+    "name": "Robert Zemeckis",
+    "gender": "male",
+    "wikidata_id": "Q187364"
+  },
+  {
+    "tmdb_id": 26,
+    "name": "Winston Groom",
+    "gender": "male",
+    "wikidata_id": "Q464700"
+  },
+  {
+    "tmdb_id": 27,
+    "name": "Eric Roth",
+    "gender": "male",
+    "wikidata_id": "Q942932"
+  },
+  {
+    "tmdb_id": 31,
+    "name": "Tom Hanks",
+    "gender": "male",
+    "wikidata_id": "Q2263"
+  },
+  {
+    "tmdb_id": 32,
+    "name": "Robin Wright",
+    "gender": "female",
+    "wikidata_id": "Q272972"
+  },
+  {
+    "tmdb_id": 33,
+    "name": "Gary Sinise",
+    "gender": "male",
+    "wikidata_id": "Q180272"
+  },
+  {
+    "tmdb_id": 34,
+    "name": "Mykelti Williamson",
+    "gender": "male",
+    "wikidata_id": "Q741555"
+  },
+  {
+    "tmdb_id": 35,
+    "name": "Sally Field",
+    "gender": "female",
+    "wikidata_id": "Q187033"
+  },
+  {
+    "tmdb_id": 48,
+    "name": "Sean Bean",
+    "gender": "male",
+    "wikidata_id": "Q191104"
+  },
+  {
+    "tmdb_id": 52,
+    "name": "David Morse",
+    "gender": "male",
+    "wikidata_id": "Q296370"
+  },
+  {
+    "tmdb_id": 62,
+    "name": "Bruce Willis",
+    "gender": "male",
+    "wikidata_id": "Q2680"
+  },
+  {
+    "tmdb_id": 64,
+    "name": "Gary Oldman",
+    "gender": "male",
+    "wikidata_id": "Q83492"
+  },
+  {
+    "tmdb_id": 65,
+    "name": "Ian Holm",
+    "gender": "male",
+    "wikidata_id": "Q223091"
+  },
+  {
+    "tmdb_id": 85,
+    "name": "Johnny Depp",
+    "gender": "male",
+    "wikidata_id": "Q37175"
+  },
+  {
+    "tmdb_id": 99,
+    "name": "Amanda Plummer",
+    "gender": "female",
+    "wikidata_id": "Q238483"
+  },
+  {
+    "tmdb_id": 103,
+    "name": "Mark Ruffalo",
+    "gender": "male",
+    "wikidata_id": "Q41422"
+  },
+  {
+    "tmdb_id": 108,
+    "name": "Peter Jackson",
+    "gender": "male",
+    "wikidata_id": "Q4465"
+  },
+  {
+    "tmdb_id": 109,
+    "name": "Elijah Wood",
+    "gender": "male",
+    "wikidata_id": "Q483771"
+  },
+  {
+    "tmdb_id": 110,
+    "name": "Viggo Mortensen",
+    "gender": "male",
+    "wikidata_id": "Q171363"
+  },
+  {
+    "tmdb_id": 112,
+    "name": "Cate Blanchett",
+    "gender": "female",
+    "wikidata_id": "Q80966"
+  },
+  {
+    "tmdb_id": 113,
+    "name": "Christopher Lee",
+    "gender": "male",
+    "wikidata_id": "Q180338"
+  },
+  {
+    "tmdb_id": 114,
+    "name": "Orlando Bloom",
+    "gender": "male",
+    "wikidata_id": "Q44467"
+  },
+  {
+    "tmdb_id": 116,
+    "name": "Keira Knightley",
+    "gender": "female",
+    "wikidata_id": "Q42581"
+  },
+  {
+    "tmdb_id": 118,
+    "name": "Geoffrey Rush",
+    "gender": "male",
+    "wikidata_id": "Q166272"
+  },
+  {
+    "tmdb_id": 126,
+    "name": "Fran Walsh",
+    "gender": "female",
+    "wikidata_id": "Q116861"
+  },
+  {
+    "tmdb_id": 128,
+    "name": "Philippa Boyens",
+    "gender": "female",
+    "wikidata_id": "Q116854"
+  },
+  {
+    "tmdb_id": 129,
+    "name": "J. R. R. Tolkien",
+    "gender": "male",
+    "wikidata_id": "Q892"
+  },
+  {
+    "tmdb_id": 130,
+    "name": "Kenny Baker",
+    "gender": "male",
+    "wikidata_id": "Q454081"
+  },
+  {
+    "tmdb_id": 134,
+    "name": "Jamie Foxx",
+    "gender": "male",
+    "wikidata_id": "Q171905"
+  },
+  {
+    "tmdb_id": 138,
+    "name": "Quentin Tarantino",
+    "gender": "male",
+    "wikidata_id": "Q3772"
+  },
+  {
+    "tmdb_id": 139,
+    "name": "Uma Thurman",
+    "gender": "female",
+    "wikidata_id": "Q125017"
+  },
+  {
+    "tmdb_id": 140,
+    "name": "Lucy Liu",
+    "gender": "female",
+    "wikidata_id": "Q188375"
+  },
+  {
+    "tmdb_id": 141,
+    "name": "David Carradine",
+    "gender": "male",
+    "wikidata_id": "Q187038"
+  },
+  {
+    "tmdb_id": 147,
+    "name": "Michael Madsen",
+    "gender": "male",
+    "wikidata_id": "Q220584"
+  },
+  {
+    "tmdb_id": 192,
+    "name": "Morgan Freeman",
+    "gender": "male",
+    "wikidata_id": "Q48337"
+  },
+  {
+    "tmdb_id": 194,
+    "name": "Richard Harris",
+    "gender": "male",
+    "wikidata_id": "Q106775"
+  },
+  {
+    "tmdb_id": 204,
+    "name": "Kate Winslet",
+    "gender": "female",
+    "wikidata_id": "Q202765"
+  },
+  {
+    "tmdb_id": 205,
+    "name": "Kirsten Dunst",
+    "gender": "female",
+    "wikidata_id": "Q76478"
+  },
+  {
+    "tmdb_id": 206,
+    "name": "Jim Carrey",
+    "gender": "male",
+    "wikidata_id": "Q40504"
+  },
+  {
+    "tmdb_id": 207,
+    "name": "Tom Wilkinson",
+    "gender": "male",
+    "wikidata_id": "Q211322"
+  },
+  {
+    "tmdb_id": 223,
+    "name": "Alejandro G. Iñárritu",
+    "gender": "male",
+    "wikidata_id": "Q55215"
+  },
+  {
+    "tmdb_id": 228,
+    "name": "Ed Harris",
+    "gender": "male",
+    "wikidata_id": "Q104791"
+  },
+  {
+    "tmdb_id": 240,
+    "name": "Stanley Kubrick",
+    "gender": "male",
+    "wikidata_id": "Q2001"
+  },
+  {
+    "tmdb_id": 258,
+    "name": "Gael García Bernal",
+    "gender": "male",
+    "wikidata_id": "Q179576"
+  },
+  {
+    "tmdb_id": 287,
+    "name": "Brad Pitt",
+    "gender": "male",
+    "wikidata_id": "Q35332"
+  },
+  {
+    "tmdb_id": 290,
+    "name": "Christopher Plummer",
+    "gender": "male",
+    "wikidata_id": "Q190523"
+  },
+  {
+    "tmdb_id": 324,
+    "name": "Scott Silver",
+    "gender": "male",
+    "wikidata_id": "Q1671377"
+  },
+  {
+    "tmdb_id": 349,
+    "name": "Scott Glenn",
+    "gender": "male",
+    "wikidata_id": "Q114179"
+  },
+  {
+    "tmdb_id": 350,
+    "name": "Laura Linney",
+    "gender": "female",
+    "wikidata_id": "Q223281"
+  },
+  {
+    "tmdb_id": 366,
+    "name": "James Mangold",
+    "gender": "male",
+    "wikidata_id": "Q433893"
+  },
+  {
+    "tmdb_id": 378,
+    "name": "Jonathan Pryce",
+    "gender": "male",
+    "wikidata_id": "Q312702"
+  },
+  {
+    "tmdb_id": 380,
+    "name": "Robert De Niro",
+    "gender": "male",
+    "wikidata_id": "Q36949"
+  },
+  {
+    "tmdb_id": 388,
+    "name": "Jim Broadbent",
+    "gender": "male",
+    "wikidata_id": "Q185079"
+  },
+  {
+    "tmdb_id": 417,
+    "name": "Ginnifer Goodwin",
+    "gender": "female",
+    "wikidata_id": "Q109522"
+  },
+  {
+    "tmdb_id": 454,
+    "name": "Michael Peña",
+    "gender": "male",
+    "wikidata_id": "Q359488"
+  },
+  {
+    "tmdb_id": 502,
+    "name": "Miranda Otto",
+    "gender": "female",
+    "wikidata_id": "Q294975"
+  },
+  {
+    "tmdb_id": 504,
+    "name": "Tim Robbins",
+    "gender": "male",
+    "wikidata_id": "Q95048"
+  },
+  {
+    "tmdb_id": 508,
+    "name": "David Koepp",
+    "gender": "male",
+    "wikidata_id": "Q270178"
+  },
+  {
+    "tmdb_id": 514,
+    "name": "Jack Nicholson",
+    "gender": "male",
+    "wikidata_id": "Q39792"
+  },
+  {
+    "tmdb_id": 521,
+    "name": "Michael J. Fox",
+    "gender": "male",
+    "wikidata_id": "Q395274"
+  },
+  {
+    "tmdb_id": 524,
+    "name": "Natalie Portman",
+    "gender": "female",
+    "wikidata_id": "Q37876"
+  },
+  {
+    "tmdb_id": 525,
+    "name": "Christopher Nolan",
+    "gender": "male",
+    "wikidata_id": "Q25191"
+  },
+  {
+    "tmdb_id": 526,
+    "name": "Lukas Haas",
+    "gender": "male",
+    "wikidata_id": "Q532169"
+  },
+  {
+    "tmdb_id": 527,
+    "name": "Jonathan Nolan",
+    "gender": "male",
+    "wikidata_id": "Q372788"
+  },
+  {
+    "tmdb_id": 529,
+    "name": "Guy Pearce",
+    "gender": "male",
+    "wikidata_id": "Q223745"
+  },
+  {
+    "tmdb_id": 530,
+    "name": "Carrie-Anne Moss",
+    "gender": "female",
+    "wikidata_id": "Q206890"
+  },
+  {
+    "tmdb_id": 532,
+    "name": "Joe Pantoliano",
+    "gender": "male",
+    "wikidata_id": "Q296883"
+  },
+  {
+    "tmdb_id": 534,
+    "name": "Mark Boone Junior",
+    "gender": "male",
+    "wikidata_id": "Q718382"
+  },
+  {
+    "tmdb_id": 578,
+    "name": "Ridley Scott",
+    "gender": "male",
+    "wikidata_id": "Q56005"
+  },
+  {
+    "tmdb_id": 585,
+    "name": "Rutger Hauer",
+    "gender": "male",
+    "wikidata_id": "Q213574"
+  },
+  {
+    "tmdb_id": 589,
+    "name": "Daryl Hannah",
+    "gender": "female",
+    "wikidata_id": "Q207596"
+  },
+  {
+    "tmdb_id": 592,
+    "name": "Joe Turkel",
+    "gender": "male",
+    "wikidata_id": "Q1691628"
+  },
+  {
+    "tmdb_id": 608,
+    "name": "Hayao Miyazaki",
+    "gender": "male",
+    "wikidata_id": "Q55400"
+  },
+  {
+    "tmdb_id": 655,
+    "name": "John Rhys-Davies",
+    "gender": "male",
+    "wikidata_id": "Q16455"
+  },
+  {
+    "tmdb_id": 658,
+    "name": "Alfred Molina",
+    "gender": "male",
+    "wikidata_id": "Q296028"
+  },
+  {
+    "tmdb_id": 670,
+    "name": "Ben Burtt",
+    "gender": "male",
+    "wikidata_id": "Q816456"
+  },
+  {
+    "tmdb_id": 694,
+    "name": "Philip Stone",
+    "gender": "male",
+    "wikidata_id": "Q1804810"
+  },
+  {
+    "tmdb_id": 776,
+    "name": "Eddie Murphy",
+    "gender": "male",
+    "wikidata_id": "Q43874"
+  },
+  {
+    "tmdb_id": 819,
+    "name": "Edward Norton",
+    "gender": "male",
+    "wikidata_id": "Q125904"
+  },
+  {
+    "tmdb_id": 880,
+    "name": "Ben Affleck",
+    "gender": "male",
+    "wikidata_id": "Q483118"
+  },
+  {
+    "tmdb_id": 882,
+    "name": "Liv Tyler",
+    "gender": "female",
+    "wikidata_id": "Q168763"
+  },
+  {
+    "tmdb_id": 884,
+    "name": "Steve Buscemi",
+    "gender": "male",
+    "wikidata_id": "Q104061"
+  },
+  {
+    "tmdb_id": 929,
+    "name": "David Franzoni",
+    "gender": "male",
+    "wikidata_id": "Q1174454"
+  },
+  {
+    "tmdb_id": 932,
+    "name": "John Logan",
+    "gender": "male",
+    "wikidata_id": "Q384004"
+  },
+  {
+    "tmdb_id": 933,
+    "name": "William Nicholson",
+    "gender": "male",
+    "wikidata_id": "Q706935"
+  },
+  {
+    "tmdb_id": 934,
+    "name": "Russell Crowe",
+    "gender": "male",
+    "wikidata_id": "Q129817"
+  },
+  {
+    "tmdb_id": 935,
+    "name": "Connie Nielsen",
+    "gender": "female",
+    "wikidata_id": "Q231951"
+  },
+  {
+    "tmdb_id": 936,
+    "name": "Oliver Reed",
+    "gender": "male",
+    "wikidata_id": "Q313588"
+  },
+  {
+    "tmdb_id": 937,
+    "name": "Derek Jacobi",
+    "gender": "male",
+    "wikidata_id": "Q256164"
+  },
+  {
+    "tmdb_id": 938,
+    "name": "Djimon Hounsou",
+    "gender": "male",
+    "wikidata_id": "Q298682"
+  },
+  {
+    "tmdb_id": 939,
+    "name": "David Schofield",
+    "gender": "male",
+    "wikidata_id": "Q1176556"
+  },
+  {
+    "tmdb_id": 940,
+    "name": "John Shrapnel",
+    "gender": "male",
+    "wikidata_id": "Q1375689"
+  },
+  {
+    "tmdb_id": 941,
+    "name": "Tomas Arana",
+    "gender": "male",
+    "wikidata_id": "Q737369"
+  },
+  {
+    "tmdb_id": 1019,
+    "name": "Mads Mikkelsen",
+    "gender": "male",
+    "wikidata_id": "Q294647"
+  },
+  {
+    "tmdb_id": 1032,
+    "name": "Martin Scorsese",
+    "gender": "male",
+    "wikidata_id": "Q41148"
+  },
+  {
+    "tmdb_id": 1037,
+    "name": "Harvey Keitel",
+    "gender": "male",
+    "wikidata_id": "Q191132"
+  },
+  {
+    "tmdb_id": 1038,
+    "name": "Jodie Foster",
+    "gender": "female",
+    "wikidata_id": "Q41351"
+  },
+  {
+    "tmdb_id": 1058,
+    "name": "Bob Gale",
+    "gender": "male",
+    "wikidata_id": "Q725773"
+  },
+  {
+    "tmdb_id": 1062,
+    "name": "Christopher Lloyd",
+    "gender": "male",
+    "wikidata_id": "Q109324"
+  },
+  {
+    "tmdb_id": 1063,
+    "name": "Lea Thompson",
+    "gender": "female",
+    "wikidata_id": "Q230605"
+  },
+  {
+    "tmdb_id": 1064,
+    "name": "Crispin Glover",
+    "gender": "male",
+    "wikidata_id": "Q310060"
+  },
+  {
+    "tmdb_id": 1065,
+    "name": "Thomas F. Wilson",
+    "gender": "male",
+    "wikidata_id": "Q360663"
+  },
+  {
+    "tmdb_id": 1066,
+    "name": "Claudia Wells",
+    "gender": "female",
+    "wikidata_id": "Q51125"
+  },
+  {
+    "tmdb_id": 1067,
+    "name": "Marc McClure",
+    "gender": "male",
+    "wikidata_id": "Q1152815"
+  },
+  {
+    "tmdb_id": 1068,
+    "name": "Wendie Jo Sperber",
+    "gender": "female",
+    "wikidata_id": "Q449324"
+  },
+  {
+    "tmdb_id": 1069,
+    "name": "George DiCenzo",
+    "gender": "male",
+    "wikidata_id": "Q377961"
+  },
+  {
+    "tmdb_id": 1070,
+    "name": "Frances Lee McCain",
+    "gender": "female",
+    "wikidata_id": "Q174999"
+  },
+  {
+    "tmdb_id": 1108,
+    "name": "Shane Black",
+    "gender": "male",
+    "wikidata_id": "Q726126"
+  },
+  {
+    "tmdb_id": 1125,
+    "name": "Ewen Bremner",
+    "gender": "male",
+    "wikidata_id": "Q520651"
+  },
+  {
+    "tmdb_id": 1229,
+    "name": "Jeff Bridges",
+    "gender": "male",
+    "wikidata_id": "Q174843"
+  },
+  {
+    "tmdb_id": 1230,
+    "name": "John Goodman",
+    "gender": "male",
+    "wikidata_id": "Q215072"
+  },
+  {
+    "tmdb_id": 1233,
+    "name": "Philip Seymour Hoffman",
+    "gender": "male",
+    "wikidata_id": "Q180560"
+  },
+  {
+    "tmdb_id": 1245,
+    "name": "Scarlett Johansson",
+    "gender": "female",
+    "wikidata_id": "Q34436"
+  },
+  {
+    "tmdb_id": 1246,
+    "name": "Emily Mortimer",
+    "gender": "female",
+    "wikidata_id": "Q230308"
+  },
+  {
+    "tmdb_id": 1247,
+    "name": "Matthew Goode",
+    "gender": "male",
+    "wikidata_id": "Q317337"
+  },
+  {
+    "tmdb_id": 1276,
+    "name": "Patricia Clarkson",
+    "gender": "female",
+    "wikidata_id": "Q229268"
+  },
+  {
+    "tmdb_id": 1283,
+    "name": "Helena Bonham Carter",
+    "gender": "female",
+    "wikidata_id": "Q170428"
+  },
+  {
+    "tmdb_id": 1294,
+    "name": "Missi Pyle",
+    "gender": "female",
+    "wikidata_id": "Q233786"
+  },
+  {
+    "tmdb_id": 1327,
+    "name": "Ian McKellen",
+    "gender": "male",
+    "wikidata_id": "Q170510"
+  },
+  {
+    "tmdb_id": 1328,
+    "name": "Sean Astin",
+    "gender": "male",
+    "wikidata_id": "Q189351"
+  },
+  {
+    "tmdb_id": 1329,
+    "name": "Billy Boyd",
+    "gender": "male",
+    "wikidata_id": "Q276425"
+  },
+  {
+    "tmdb_id": 1330,
+    "name": "Dominic Monaghan",
+    "gender": "male",
+    "wikidata_id": "Q152165"
+  },
+  {
+    "tmdb_id": 1331,
+    "name": "Hugo Weaving",
+    "gender": "male",
+    "wikidata_id": "Q42204"
+  },
+  {
+    "tmdb_id": 1333,
+    "name": "Andy Serkis",
+    "gender": "male",
+    "wikidata_id": "Q206922"
+  },
+  {
+    "tmdb_id": 1369,
+    "name": "Bernard Hill",
+    "gender": "male",
+    "wikidata_id": "Q310515"
+  },
+  {
+    "tmdb_id": 1371,
+    "name": "David Wenham",
+    "gender": "male",
+    "wikidata_id": "Q296328"
+  },
+  {
+    "tmdb_id": 1372,
+    "name": "Karl Urban",
+    "gender": "male",
+    "wikidata_id": "Q132430"
+  },
+  {
+    "tmdb_id": 1381,
+    "name": "John Noble",
+    "gender": "male",
+    "wikidata_id": "Q312399"
+  },
+  {
+    "tmdb_id": 1414,
+    "name": "Goro Miyazaki",
+    "gender": "male",
+    "wikidata_id": "Q459078"
+  },
+  {
+    "tmdb_id": 1579,
+    "name": "Maggie Gyllenhaal",
+    "gender": "female",
+    "wikidata_id": "Q202381"
+  },
+  {
+    "tmdb_id": 1640,
+    "name": "Stellan Skarsgård",
+    "gender": "male",
+    "wikidata_id": "Q208667"
+  },
+  {
+    "tmdb_id": 1704,
+    "name": "Gore Verbinski",
+    "gender": "male",
+    "wikidata_id": "Q295463"
+  },
+  {
+    "tmdb_id": 1705,
+    "name": "Ted Elliott",
+    "gender": "male",
+    "wikidata_id": "Q943506"
+  },
+  {
+    "tmdb_id": 1706,
+    "name": "Terry Rossio",
+    "gender": "male",
+    "wikidata_id": "Q942914"
+  },
+  {
+    "tmdb_id": 1707,
+    "name": "Stuart Beattie",
+    "gender": "male",
+    "wikidata_id": "Q2719725"
+  },
+  {
+    "tmdb_id": 1708,
+    "name": "Jay Wolpert",
+    "gender": "male",
+    "wikidata_id": "Q6167361"
+  },
+  {
+    "tmdb_id": 1709,
+    "name": "Jack Davenport",
+    "gender": "male",
+    "wikidata_id": "Q310930"
+  },
+  {
+    "tmdb_id": 1710,
+    "name": "Lee Arenberg",
+    "gender": "male",
+    "wikidata_id": "Q548163"
+  },
+  {
+    "tmdb_id": 1711,
+    "name": "Mackenzie Crook",
+    "gender": "male",
+    "wikidata_id": "Q447614"
+  },
+  {
+    "tmdb_id": 1712,
+    "name": "Damian O'Hare",
+    "gender": "male",
+    "wikidata_id": "Q1158461"
+  },
+  {
+    "tmdb_id": 1713,
+    "name": "Giles New",
+    "gender": "male",
+    "wikidata_id": "Q3105992"
+  },
+  {
+    "tmdb_id": 1736,
+    "name": "James Remar",
+    "gender": "male",
+    "wikidata_id": "Q441913"
+  },
+  {
+    "tmdb_id": 1771,
+    "name": "Giovanni Ribisi",
+    "gender": "male",
+    "wikidata_id": "Q224081"
+  },
+  {
+    "tmdb_id": 1810,
+    "name": "Heath Ledger",
+    "gender": "male",
+    "wikidata_id": "Q40572"
+  },
+  {
+    "tmdb_id": 1812,
+    "name": "Michelle Williams",
+    "gender": "female",
+    "wikidata_id": "Q156796"
+  },
+  {
+    "tmdb_id": 1813,
+    "name": "Anne Hathaway",
+    "gender": "female",
+    "wikidata_id": "Q36301"
+  },
+  {
+    "tmdb_id": 1844,
+    "name": "Til Schweiger",
+    "gender": "male",
+    "wikidata_id": "Q57391"
+  },
+  {
+    "tmdb_id": 1892,
+    "name": "Matt Damon",
+    "gender": "male",
+    "wikidata_id": "Q175535"
+  },
+  {
+    "tmdb_id": 1893,
+    "name": "Casey Affleck",
+    "gender": "male",
+    "wikidata_id": "Q270730"
+  },
+  {
+    "tmdb_id": 1896,
+    "name": "Don Cheadle",
+    "gender": "male",
+    "wikidata_id": "Q272019"
+  },
+  {
+    "tmdb_id": 1923,
+    "name": "Robbie Coltrane",
+    "gender": "male",
+    "wikidata_id": "Q296008"
+  },
+  {
+    "tmdb_id": 1925,
+    "name": "Vincent Cassel",
+    "gender": "male",
+    "wikidata_id": "Q193504"
+  },
+  {
+    "tmdb_id": 1954,
+    "name": "Billy Zane",
+    "gender": "male",
+    "wikidata_id": "Q205435"
+  },
+  {
+    "tmdb_id": 2037,
+    "name": "Cillian Murphy",
+    "gender": "male",
+    "wikidata_id": "Q202589"
+  },
+  {
+    "tmdb_id": 2039,
+    "name": "Brendan Gleeson",
+    "gender": "male",
+    "wikidata_id": "Q206659"
+  },
+  {
+    "tmdb_id": 2040,
+    "name": "Christopher Eccleston",
+    "gender": "male",
+    "wikidata_id": "Q312380"
+  },
+  {
+    "tmdb_id": 2053,
+    "name": "Bill Paxton",
+    "gender": "male",
+    "wikidata_id": "Q110374"
+  },
+  {
+    "tmdb_id": 2076,
+    "name": "David Warner",
+    "gender": "male",
+    "wikidata_id": "Q363271"
+  },
+  {
+    "tmdb_id": 2169,
+    "name": "Michael Jeter",
+    "gender": "male",
+    "wikidata_id": "Q329716"
+  },
+  {
+    "tmdb_id": 2176,
+    "name": "Tommy Lee Jones",
+    "gender": "male",
+    "wikidata_id": "Q170587"
+  },
+  {
+    "tmdb_id": 2178,
+    "name": "Forest Whitaker",
+    "gender": "male",
+    "wikidata_id": "Q182763"
+  },
+  {
+    "tmdb_id": 2199,
+    "name": "Scott Frank",
+    "gender": "male",
+    "wikidata_id": "Q557208"
+  },
+  {
+    "tmdb_id": 2201,
+    "name": "Max von Sydow",
+    "gender": "male",
+    "wikidata_id": "Q203215"
+  },
+  {
+    "tmdb_id": 2206,
+    "name": "Samantha Morton",
+    "gender": "female",
+    "wikidata_id": "Q230190"
+  },
+  {
+    "tmdb_id": 2219,
+    "name": "Tobey Maguire",
+    "gender": "male",
+    "wikidata_id": "Q165524"
+  },
+  {
+    "tmdb_id": 2229,
+    "name": "Catherine Keener",
+    "gender": "female",
+    "wikidata_id": "Q230378"
+  },
+  {
+    "tmdb_id": 2231,
+    "name": "Samuel L. Jackson",
+    "gender": "male",
+    "wikidata_id": "Q172678"
+  },
+  {
+    "tmdb_id": 2232,
+    "name": "Michael Keaton",
+    "gender": "male",
+    "wikidata_id": "Q138005"
+  },
+  {
+    "tmdb_id": 2282,
+    "name": "Ben Kingsley",
+    "gender": "male",
+    "wikidata_id": "Q173158"
+  },
+  {
+    "tmdb_id": 2283,
+    "name": "Stanley Tucci",
+    "gender": "male",
+    "wikidata_id": "Q223117"
+  },
+  {
+    "tmdb_id": 2295,
+    "name": "Mickey Rourke",
+    "gender": "male",
+    "wikidata_id": "Q178552"
+  },
+  {
+    "tmdb_id": 2319,
+    "name": "Maria de Medeiros",
+    "gender": "female",
+    "wikidata_id": "Q235115"
+  },
+  {
+    "tmdb_id": 2372,
+    "name": "Ron Perlman",
+    "gender": "male",
+    "wikidata_id": "Q220698"
+  },
+  {
+    "tmdb_id": 2387,
+    "name": "Patrick Stewart",
+    "gender": "male",
+    "wikidata_id": "Q16296"
+  },
+  {
+    "tmdb_id": 2395,
+    "name": "Whoopi Goldberg",
+    "gender": "female",
+    "wikidata_id": "Q49001"
+  },
+  {
+    "tmdb_id": 2411,
+    "name": "Clotilde Mollet",
+    "gender": "female",
+    "wikidata_id": "Q2979699"
+  },
+  {
+    "tmdb_id": 2440,
+    "name": "Bill Nighy",
+    "gender": "male",
+    "wikidata_id": "Q207179"
+  },
+  {
+    "tmdb_id": 2505,
+    "name": "James Cromwell",
+    "gender": "male",
+    "wikidata_id": "Q299483"
+  },
+  {
+    "tmdb_id": 2524,
+    "name": "Tom Hardy",
+    "gender": "male",
+    "wikidata_id": "Q208026"
+  },
+  {
+    "tmdb_id": 2535,
+    "name": "Vivica A. Fox",
+    "gender": "female",
+    "wikidata_id": "Q220396"
+  },
+  {
+    "tmdb_id": 2537,
+    "name": "Sonny Chiba",
+    "gender": "male",
+    "wikidata_id": "Q351732"
+  },
+  {
+    "tmdb_id": 2538,
+    "name": "Chiaki Kuriyama",
+    "gender": "female",
+    "wikidata_id": "Q234094"
+  },
+  {
+    "tmdb_id": 2539,
+    "name": "Julie Dreyfus",
+    "gender": "female",
+    "wikidata_id": "Q263178"
+  },
+  {
+    "tmdb_id": 2690,
+    "name": "Peter Weir",
+    "gender": "male",
+    "wikidata_id": "Q55424"
+  },
+  {
+    "tmdb_id": 2710,
+    "name": "James Cameron",
+    "gender": "male",
+    "wikidata_id": "Q42574"
+  },
+  {
+    "tmdb_id": 2882,
+    "name": "Diane Lane",
+    "gender": "female",
+    "wikidata_id": "Q255070"
+  },
+  {
+    "tmdb_id": 2888,
+    "name": "Will Smith",
+    "gender": "male",
+    "wikidata_id": "Q40096"
+  },
+  {
+    "tmdb_id": 2954,
+    "name": "Jeffrey Wright",
+    "gender": "male",
+    "wikidata_id": "Q343059"
+  },
+  {
+    "tmdb_id": 2975,
+    "name": "Laurence Fishburne",
+    "gender": "male",
+    "wikidata_id": "Q193048"
+  },
+  {
+    "tmdb_id": 2983,
+    "name": "Mark Strong",
+    "gender": "male",
+    "wikidata_id": "Q312712"
+  },
+  {
+    "tmdb_id": 3026,
+    "name": "Rob Reiner",
+    "gender": "male",
+    "wikidata_id": "Q287607"
+  },
+  {
+    "tmdb_id": 3027,
+    "name": "Stephen King",
+    "gender": "male",
+    "wikidata_id": "Q39829"
+  },
+  {
+    "tmdb_id": 3063,
+    "name": "Tilda Swinton",
+    "gender": "female",
+    "wikidata_id": "Q200534"
+  },
+  {
+    "tmdb_id": 3129,
+    "name": "Tim Roth",
+    "gender": "male",
+    "wikidata_id": "Q203804"
+  },
+  {
+    "tmdb_id": 3141,
+    "name": "Marisa Tomei",
+    "gender": "female",
+    "wikidata_id": "Q191828"
+  },
+  {
+    "tmdb_id": 3223,
+    "name": "Robert Downey Jr.",
+    "gender": "male",
+    "wikidata_id": "Q165219"
+  },
+  {
+    "tmdb_id": 3292,
+    "name": "Nicholas Hoult",
+    "gender": "male",
+    "wikidata_id": "Q298347"
+  },
+  {
+    "tmdb_id": 3392,
+    "name": "Michael Douglas",
+    "gender": "male",
+    "wikidata_id": "Q119798"
+  },
+  {
+    "tmdb_id": 3497,
+    "name": "Kyle Chandler",
+    "gender": "male",
+    "wikidata_id": "Q359604"
+  },
+  {
+    "tmdb_id": 3713,
+    "name": "Frances Fisher",
+    "gender": "female",
+    "wikidata_id": "Q35011"
+  },
+  {
+    "tmdb_id": 3794,
+    "name": "Bob Kane",
+    "gender": "male",
+    "wikidata_id": "Q313048"
+  },
+  {
+    "tmdb_id": 3799,
+    "name": "Billy Dee Williams",
+    "gender": "male",
+    "wikidata_id": "Q358345"
+  },
+  {
+    "tmdb_id": 3801,
+    "name": "Tracey Walter",
+    "gender": "male",
+    "wikidata_id": "Q1366460"
+  },
+  {
+    "tmdb_id": 3872,
+    "name": "Daniel Brühl",
+    "gender": "male",
+    "wikidata_id": "Q58592"
+  },
+  {
+    "tmdb_id": 3893,
+    "name": "David S. Goyer",
+    "gender": "male",
+    "wikidata_id": "Q352010"
+  },
+  {
+    "tmdb_id": 3894,
+    "name": "Christian Bale",
+    "gender": "male",
+    "wikidata_id": "Q45772"
+  },
+  {
+    "tmdb_id": 3895,
+    "name": "Michael Caine",
+    "gender": "male",
+    "wikidata_id": "Q123351"
+  },
+  {
+    "tmdb_id": 3896,
+    "name": "Liam Neeson",
+    "gender": "male",
+    "wikidata_id": "Q58444"
+  },
+  {
+    "tmdb_id": 3897,
+    "name": "Katie Holmes",
+    "gender": "female",
+    "wikidata_id": "Q174346"
+  },
+  {
+    "tmdb_id": 3899,
+    "name": "Ken Watanabe",
+    "gender": "male",
+    "wikidata_id": "Q211553"
+  },
+  {
+    "tmdb_id": 3911,
+    "name": "John Carroll Lynch",
+    "gender": "male",
+    "wikidata_id": "Q707759"
+  },
+  {
+    "tmdb_id": 4027,
+    "name": "Frank Darabont",
+    "gender": "male",
+    "wikidata_id": "Q295445"
+  },
+  {
+    "tmdb_id": 4029,
+    "name": "Bob Gunton",
+    "gender": "male",
+    "wikidata_id": "Q352203"
+  },
+  {
+    "tmdb_id": 4135,
+    "name": "Robert Redford",
+    "gender": "male",
+    "wikidata_id": "Q59215"
+  },
+  {
+    "tmdb_id": 4173,
+    "name": "Anthony Hopkins",
+    "gender": "male",
+    "wikidata_id": "Q65932"
+  },
+  {
+    "tmdb_id": 4175,
+    "name": "Jeffrey Tambor",
+    "gender": "male",
+    "wikidata_id": "Q320204"
+  },
+  {
+    "tmdb_id": 4298,
+    "name": "Leigh Brackett",
+    "gender": "female",
+    "wikidata_id": "Q298242"
+  },
+  {
+    "tmdb_id": 4391,
+    "name": "Charles Dance",
+    "gender": "male",
+    "wikidata_id": "Q309690"
+  },
+  {
+    "tmdb_id": 4432,
+    "name": "Frances Conroy",
+    "gender": "female",
+    "wikidata_id": "Q233882"
+  },
+  {
+    "tmdb_id": 4566,
+    "name": "Alan Rickman",
+    "gender": "male",
+    "wikidata_id": "Q106481"
+  },
+  {
+    "tmdb_id": 4589,
+    "name": "Benjamin Bratt",
+    "gender": "male",
+    "wikidata_id": "Q73362"
+  },
+  {
+    "tmdb_id": 4722,
+    "name": "Dennis Lehane",
+    "gender": "male",
+    "wikidata_id": "Q311744"
+  },
+  {
+    "tmdb_id": 4756,
+    "name": "Matthew Broderick",
+    "gender": "male",
+    "wikidata_id": "Q28755"
+  },
+  {
+    "tmdb_id": 4764,
+    "name": "John C. Reilly",
+    "gender": "male",
+    "wikidata_id": "Q223110"
+  },
+  {
+    "tmdb_id": 4782,
+    "name": "Michael Crichton",
+    "gender": "male",
+    "wikidata_id": "Q172140"
+  },
+  {
+    "tmdb_id": 4785,
+    "name": "Jeff Goldblum",
+    "gender": "male",
+    "wikidata_id": "Q106706"
+  },
+  {
+    "tmdb_id": 4935,
+    "name": "Pete Postlethwaite",
+    "gender": "male",
+    "wikidata_id": "Q217137"
+  },
+  {
+    "tmdb_id": 4945,
+    "name": "Joe Johnston",
+    "gender": "male",
+    "wikidata_id": "Q352948"
+  },
+  {
+    "tmdb_id": 4992,
+    "name": "Lombardo Boyar",
+    "gender": "male",
+    "wikidata_id": "Q6669396"
+  },
+  {
+    "tmdb_id": 5149,
+    "name": "Bonnie Hunt",
+    "gender": "female",
+    "wikidata_id": "Q272952"
+  },
+  {
+    "tmdb_id": 5293,
+    "name": "Willem Dafoe",
+    "gender": "male",
+    "wikidata_id": "Q188772"
+  },
+  {
+    "tmdb_id": 5294,
+    "name": "Chiwetel Ejiofor",
+    "gender": "male",
+    "wikidata_id": "Q317343"
+  },
+  {
+    "tmdb_id": 5419,
+    "name": "Saïd Taghmaoui",
+    "gender": "male",
+    "wikidata_id": "Q373034"
+  },
+  {
+    "tmdb_id": 5469,
+    "name": "Ralph Fiennes",
+    "gender": "male",
+    "wikidata_id": "Q28493"
+  },
+  {
+    "tmdb_id": 5502,
+    "name": "Bill Nunn",
+    "gender": "male",
+    "wikidata_id": "Q279834"
+  },
+  {
+    "tmdb_id": 5524,
+    "name": "Andrew Adamson",
+    "gender": "male",
+    "wikidata_id": "Q432845"
+  },
+  {
+    "tmdb_id": 5530,
+    "name": "James McAvoy",
+    "gender": "male",
+    "wikidata_id": "Q193659"
+  },
+  {
+    "tmdb_id": 5551,
+    "name": "Christopher Markus",
+    "gender": "male",
+    "wikidata_id": "Q5112818"
+  },
+  {
+    "tmdb_id": 5552,
+    "name": "Stephen McFeely",
+    "gender": "male",
+    "wikidata_id": "Q5933887"
+  },
+  {
+    "tmdb_id": 5563,
+    "name": "James Coburn",
+    "gender": "male",
+    "wikidata_id": "Q4227"
+  },
+  {
+    "tmdb_id": 5658,
+    "name": "Michael Gambon",
+    "gender": "male",
+    "wikidata_id": "Q203545"
+  },
+  {
+    "tmdb_id": 5724,
+    "name": "Denis Leary",
+    "gender": "male",
+    "wikidata_id": "Q310283"
+  },
+  {
+    "tmdb_id": 6162,
+    "name": "Paul Bettany",
+    "gender": "male",
+    "wikidata_id": "Q242707"
+  },
+  {
+    "tmdb_id": 6168,
+    "name": "Austin Pendleton",
+    "gender": "male",
+    "wikidata_id": "Q572004"
+  },
+  {
+    "tmdb_id": 6181,
+    "name": "Josh Pais",
+    "gender": "male",
+    "wikidata_id": "Q2050378"
+  },
+  {
+    "tmdb_id": 6193,
+    "name": "Leonardo DiCaprio",
+    "gender": "male",
+    "wikidata_id": "Q38111"
+  },
+  {
+    "tmdb_id": 6197,
+    "name": "Brian Dennehy",
+    "gender": "male",
+    "wikidata_id": "Q313545"
+  },
+  {
+    "tmdb_id": 6210,
+    "name": "William Shakespeare",
+    "gender": "male",
+    "wikidata_id": "Q692"
+  },
+  {
+    "tmdb_id": 6283,
+    "name": "Michael Nyqvist",
+    "gender": "male",
+    "wikidata_id": "Q382278"
+  },
+  {
+    "tmdb_id": 6368,
+    "name": "Embeth Davidtz",
+    "gender": "female",
+    "wikidata_id": "Q260622"
+  },
+  {
+    "tmdb_id": 6383,
+    "name": "Aaron Eckhart",
+    "gender": "male",
+    "wikidata_id": "Q192643"
+  },
+  {
+    "tmdb_id": 6384,
+    "name": "Keanu Reeves",
+    "gender": "male",
+    "wikidata_id": "Q43416"
+  },
+  {
+    "tmdb_id": 6413,
+    "name": "Danny Huston",
+    "gender": "male",
+    "wikidata_id": "Q357762"
+  },
+  {
+    "tmdb_id": 6573,
+    "name": "William Sadler",
+    "gender": "male",
+    "wikidata_id": "Q152542"
+  },
+  {
+    "tmdb_id": 6574,
+    "name": "Clancy Brown",
+    "gender": "male",
+    "wikidata_id": "Q4488"
+  },
+  {
+    "tmdb_id": 6575,
+    "name": "Gil Bellows",
+    "gender": "male",
+    "wikidata_id": "Q360313"
+  },
+  {
+    "tmdb_id": 6576,
+    "name": "Mark Rolston",
+    "gender": "male",
+    "wikidata_id": "Q693301"
+  },
+  {
+    "tmdb_id": 6577,
+    "name": "James Whitmore",
+    "gender": "male",
+    "wikidata_id": "Q313040"
+  },
+  {
+    "tmdb_id": 6579,
+    "name": "Brian Delate",
+    "gender": "male",
+    "wikidata_id": "Q2690748"
+  },
+  {
+    "tmdb_id": 6677,
+    "name": "Kyle MacLachlan",
+    "gender": "male",
+    "wikidata_id": "Q207506"
+  },
+  {
+    "tmdb_id": 6751,
+    "name": "Siobhan Fallon Hogan",
+    "gender": "female",
+    "wikidata_id": "Q457991"
+  },
+  {
+    "tmdb_id": 6804,
+    "name": "Graham Greene",
+    "gender": "male",
+    "wikidata_id": "Q311169"
+  },
+  {
+    "tmdb_id": 6806,
+    "name": "Doug Hutchison",
+    "gender": "male",
+    "wikidata_id": "Q506778"
+  },
+  {
+    "tmdb_id": 6807,
+    "name": "Sam Rockwell",
+    "gender": "male",
+    "wikidata_id": "Q316446"
+  },
+  {
+    "tmdb_id": 6854,
+    "name": "Mark Protosevich",
+    "gender": "male",
+    "wikidata_id": "Q1406447"
+  },
+  {
+    "tmdb_id": 6856,
+    "name": "Kurt Russell",
+    "gender": "male",
+    "wikidata_id": "Q103157"
+  },
+  {
+    "tmdb_id": 6884,
+    "name": "Patty Jenkins",
+    "gender": "female",
+    "wikidata_id": "Q456910"
+  },
+  {
+    "tmdb_id": 6885,
+    "name": "Charlize Theron",
+    "gender": "female",
+    "wikidata_id": "Q80046"
+  },
+  {
+    "tmdb_id": 6930,
+    "name": "Diane Baker",
+    "gender": "female",
+    "wikidata_id": "Q266313"
+  },
+  {
+    "tmdb_id": 6941,
+    "name": "Cameron Diaz",
+    "gender": "female",
+    "wikidata_id": "Q44380"
+  },
+  {
+    "tmdb_id": 6944,
+    "name": "Octavia Spencer",
+    "gender": "female",
+    "wikidata_id": "Q229254"
+  },
+  {
+    "tmdb_id": 6968,
+    "name": "Hugh Jackman",
+    "gender": "male",
+    "wikidata_id": "Q129591"
+  },
+  {
+    "tmdb_id": 7026,
+    "name": "Rhys Ifans",
+    "gender": "male",
+    "wikidata_id": "Q215017"
+  },
+  {
+    "tmdb_id": 7036,
+    "name": "Eric Stoltz",
+    "gender": "male",
+    "wikidata_id": "Q318267"
+  },
+  {
+    "tmdb_id": 7060,
+    "name": "Martin Freeman",
+    "gender": "male",
+    "wikidata_id": "Q309486"
+  },
+  {
+    "tmdb_id": 7077,
+    "name": "Scatman Crothers",
+    "gender": "male",
+    "wikidata_id": "Q501996"
+  },
+  {
+    "tmdb_id": 7087,
+    "name": "Brad Bird",
+    "gender": "male",
+    "wikidata_id": "Q310960"
+  },
+  {
+    "tmdb_id": 7132,
+    "name": "Vincent D'Onofrio",
+    "gender": "male",
+    "wikidata_id": "Q320052"
+  },
+  {
+    "tmdb_id": 7167,
+    "name": "Don Rickles",
+    "gender": "male",
+    "wikidata_id": "Q269890"
+  },
+  {
+    "tmdb_id": 7219,
+    "name": "David Andrews",
+    "gender": "male",
+    "wikidata_id": "Q330801"
+  },
+  {
+    "tmdb_id": 7244,
+    "name": "Julian Arahanga",
+    "gender": "male",
+    "wikidata_id": "Q6306950"
+  },
+  {
+    "tmdb_id": 7430,
+    "name": "Elizabeth Peña",
+    "gender": "female",
+    "wikidata_id": "Q262267"
+  },
+  {
+    "tmdb_id": 7467,
+    "name": "David Fincher",
+    "gender": "male",
+    "wikidata_id": "Q184903"
+  },
+  {
+    "tmdb_id": 7468,
+    "name": "Chuck Palahniuk",
+    "gender": "male",
+    "wikidata_id": "Q268181"
+  },
+  {
+    "tmdb_id": 7469,
+    "name": "Jim Uhls",
+    "gender": "male",
+    "wikidata_id": "Q3178961"
+  },
+  {
+    "tmdb_id": 7470,
+    "name": "Meat Loaf",
+    "gender": "male",
+    "wikidata_id": "Q152929"
+  },
+  {
+    "tmdb_id": 7471,
+    "name": "Zach Grenier",
+    "gender": "male",
+    "wikidata_id": "Q139341"
+  },
+  {
+    "tmdb_id": 7472,
+    "name": "Richmond Arquette",
+    "gender": "male",
+    "wikidata_id": "Q1139511"
+  },
+  {
+    "tmdb_id": 7497,
+    "name": "Holt McCallany",
+    "gender": "male",
+    "wikidata_id": "Q1368141"
+  },
+  {
+    "tmdb_id": 7498,
+    "name": "Eion Bailey",
+    "gender": "male",
+    "wikidata_id": "Q964006"
+  },
+  {
+    "tmdb_id": 7499,
+    "name": "Jared Leto",
+    "gender": "male",
+    "wikidata_id": "Q484523"
+  },
+  {
+    "tmdb_id": 7623,
+    "name": "Sam Raimi",
+    "gender": "male",
+    "wikidata_id": "Q275402"
+  },
+  {
+    "tmdb_id": 7624,
+    "name": "Stan Lee",
+    "gender": "male",
+    "wikidata_id": "Q181900"
+  },
+  {
+    "tmdb_id": 7625,
+    "name": "Steve Ditko",
+    "gender": "male",
+    "wikidata_id": "Q355652"
+  },
+  {
+    "tmdb_id": 7630,
+    "name": "Alvin Sargent",
+    "gender": "male",
+    "wikidata_id": "Q449238"
+  },
+  {
+    "tmdb_id": 7879,
+    "name": "John Lasseter",
+    "gender": "male",
+    "wikidata_id": "Q269214"
+  },
+  {
+    "tmdb_id": 7881,
+    "name": "Jill Culton",
+    "gender": "female",
+    "wikidata_id": "Q6192787"
+  },
+  {
+    "tmdb_id": 7882,
+    "name": "Jeff Pidgeon",
+    "gender": "male",
+    "wikidata_id": "Q2066733"
+  },
+  {
+    "tmdb_id": 7883,
+    "name": "Ralph Eggleston",
+    "gender": "male",
+    "wikidata_id": "Q507423"
+  },
+  {
+    "tmdb_id": 7884,
+    "name": "Daniel Gerson",
+    "gender": "male",
+    "wikidata_id": "Q4473347"
+  },
+  {
+    "tmdb_id": 7904,
+    "name": "Billy Crystal",
+    "gender": "male",
+    "wikidata_id": "Q186485"
+  },
+  {
+    "tmdb_id": 7905,
+    "name": "Mary Gibbs",
+    "gender": "female",
+    "wikidata_id": "Q3296178"
+  },
+  {
+    "tmdb_id": 7906,
+    "name": "Jennifer Tilly",
+    "gender": "female",
+    "wikidata_id": "Q495549"
+  },
+  {
+    "tmdb_id": 7907,
+    "name": "John Ratzenberger",
+    "gender": "male",
+    "wikidata_id": "Q374093"
+  },
+  {
+    "tmdb_id": 7908,
+    "name": "Frank Oz",
+    "gender": "male",
+    "wikidata_id": "Q311319"
+  },
+  {
+    "tmdb_id": 7911,
+    "name": "Joe Ranft",
+    "gender": "male",
+    "wikidata_id": "Q453094"
+  },
+  {
+    "tmdb_id": 7912,
+    "name": "Marcia Gwendolyn Jones",
+    "gender": "female",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 7924,
+    "name": "Nathan Stanton",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 7930,
+    "name": "Jan Pinkava",
+    "gender": "male",
+    "wikidata_id": "Q1455793"
+  },
+  {
+    "tmdb_id": 7932,
+    "name": "Rhett Reese",
+    "gender": "male",
+    "wikidata_id": "Q7320469"
+  },
+  {
+    "tmdb_id": 7933,
+    "name": "Jonathan Roberts",
+    "gender": "male",
+    "wikidata_id": "Q946215"
+  },
+  {
+    "tmdb_id": 7960,
+    "name": "Jerome Ranft",
+    "gender": "male",
+    "wikidata_id": "Q29940924"
+  },
+  {
+    "tmdb_id": 7962,
+    "name": "Lou Romano",
+    "gender": "male",
+    "wikidata_id": "Q1841344"
+  },
+  {
+    "tmdb_id": 7982,
+    "name": "Louis Gonzales",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 8027,
+    "name": "Ricardo Curtis",
+    "gender": "male",
+    "wikidata_id": "Q115210525"
+  },
+  {
+    "tmdb_id": 8210,
+    "name": "Wes Bentley",
+    "gender": "male",
+    "wikidata_id": "Q368037"
+  },
+  {
+    "tmdb_id": 8293,
+    "name": "Marion Cotillard",
+    "gender": "female",
+    "wikidata_id": "Q8927"
+  },
+  {
+    "tmdb_id": 8294,
+    "name": "Robert Guillaume",
+    "gender": "male",
+    "wikidata_id": "Q465442"
+  },
+  {
+    "tmdb_id": 8297,
+    "name": "Roger Avary",
+    "gender": "male",
+    "wikidata_id": "Q450720"
+  },
+  {
+    "tmdb_id": 8349,
+    "name": "Martin Sheen",
+    "gender": "male",
+    "wikidata_id": "Q184572"
+  },
+  {
+    "tmdb_id": 8447,
+    "name": "Jeff Daniels",
+    "gender": "male",
+    "wikidata_id": "Q53680"
+  },
+  {
+    "tmdb_id": 8534,
+    "name": "Kathy Bates",
+    "gender": "female",
+    "wikidata_id": "Q544465"
+  },
+  {
+    "tmdb_id": 8535,
+    "name": "Gloria Stuart",
+    "gender": "female",
+    "wikidata_id": "Q189407"
+  },
+  {
+    "tmdb_id": 8536,
+    "name": "Victor Garber",
+    "gender": "male",
+    "wikidata_id": "Q270664"
+  },
+  {
+    "tmdb_id": 8654,
+    "name": "Matthew Modine",
+    "gender": "male",
+    "wikidata_id": "Q318249"
+  },
+  {
+    "tmdb_id": 8655,
+    "name": "R. Lee Ermey",
+    "gender": "male",
+    "wikidata_id": "Q353978"
+  },
+  {
+    "tmdb_id": 8685,
+    "name": "Andrew Niccol",
+    "gender": "male",
+    "wikidata_id": "Q360737"
+  },
+  {
+    "tmdb_id": 8691,
+    "name": "Zoe Saldaña",
+    "gender": "female",
+    "wikidata_id": "Q190162"
+  },
+  {
+    "tmdb_id": 8785,
+    "name": "Ciarán Hinds",
+    "gender": "male",
+    "wikidata_id": "Q314892"
+  },
+  {
+    "tmdb_id": 8844,
+    "name": "Lawrence Kasdan",
+    "gender": "male",
+    "wikidata_id": "Q240872"
+  },
+  {
+    "tmdb_id": 8873,
+    "name": "Annie Potts",
+    "gender": "female",
+    "wikidata_id": "Q253536"
+  },
+  {
+    "tmdb_id": 8891,
+    "name": "John Travolta",
+    "gender": "male",
+    "wikidata_id": "Q80938"
+  },
+  {
+    "tmdb_id": 8977,
+    "name": "Craig T. Nelson",
+    "gender": "male",
+    "wikidata_id": "Q329807"
+  },
+  {
+    "tmdb_id": 9048,
+    "name": "Clark Gregg",
+    "gender": "male",
+    "wikidata_id": "Q113206"
+  },
+  {
+    "tmdb_id": 9191,
+    "name": "Timothy Spall",
+    "gender": "male",
+    "wikidata_id": "Q287824"
+  },
+  {
+    "tmdb_id": 9273,
+    "name": "Amy Adams",
+    "gender": "female",
+    "wikidata_id": "Q481832"
+  },
+  {
+    "tmdb_id": 9281,
+    "name": "Elizabeth Banks",
+    "gender": "female",
+    "wikidata_id": "Q219373"
+  },
+  {
+    "tmdb_id": 9339,
+    "name": "Lilly Wachowski",
+    "gender": "female",
+    "wikidata_id": "Q9544977"
+  },
+  {
+    "tmdb_id": 9340,
+    "name": "Lana Wachowski",
+    "gender": "female",
+    "wikidata_id": "Q9545711"
+  },
+  {
+    "tmdb_id": 9364,
+    "name": "Gloria Foster",
+    "gender": "female",
+    "wikidata_id": "Q455234"
+  },
+  {
+    "tmdb_id": 9372,
+    "name": "Marcus Chong",
+    "gender": "male",
+    "wikidata_id": "Q1236595"
+  },
+  {
+    "tmdb_id": 9374,
+    "name": "Matt Doran",
+    "gender": "male",
+    "wikidata_id": "Q2424724"
+  },
+  {
+    "tmdb_id": 9376,
+    "name": "Belinda McClory",
+    "gender": "female",
+    "wikidata_id": "Q4882899"
+  },
+  {
+    "tmdb_id": 9452,
+    "name": "Daniel Bernhardt",
+    "gender": "male",
+    "wikidata_id": "Q115932"
+  },
+  {
+    "tmdb_id": 9560,
+    "name": "Ellen Burstyn",
+    "gender": "female",
+    "wikidata_id": "Q211144"
+  },
+  {
+    "tmdb_id": 9640,
+    "name": "Haley Joel Osment",
+    "gender": "male",
+    "wikidata_id": "Q489856"
+  },
+  {
+    "tmdb_id": 9780,
+    "name": "Angela Bassett",
+    "gender": "female",
+    "wikidata_id": "Q232120"
+  },
+  {
+    "tmdb_id": 9824,
+    "name": "Diane Kruger",
+    "gender": "female",
+    "wikidata_id": "Q57118"
+  },
+  {
+    "tmdb_id": 10127,
+    "name": "Jon Voight",
+    "gender": "male",
+    "wikidata_id": "Q167520"
+  },
+  {
+    "tmdb_id": 10132,
+    "name": "Colm Feore",
+    "gender": "male",
+    "wikidata_id": "Q449679"
+  },
+  {
+    "tmdb_id": 10182,
+    "name": "Ving Rhames",
+    "gender": "male",
+    "wikidata_id": "Q310315"
+  },
+  {
+    "tmdb_id": 10205,
+    "name": "Sigourney Weaver",
+    "gender": "female",
+    "wikidata_id": "Q102124"
+  },
+  {
+    "tmdb_id": 10296,
+    "name": "Michael Goldenberg",
+    "gender": "male",
+    "wikidata_id": "Q643461"
+  },
+  {
+    "tmdb_id": 10297,
+    "name": "Matthew McConaughey",
+    "gender": "male",
+    "wikidata_id": "Q188955"
+  },
+  {
+    "tmdb_id": 10402,
+    "name": "Alanna Ubach",
+    "gender": "female",
+    "wikidata_id": "Q2830641"
+  },
+  {
+    "tmdb_id": 10404,
+    "name": "Diane Johnson",
+    "gender": "female",
+    "wikidata_id": "Q533343"
+  },
+  {
+    "tmdb_id": 10409,
+    "name": "Shelley Duvall",
+    "gender": "female",
+    "wikidata_id": "Q235478"
+  },
+  {
+    "tmdb_id": 10410,
+    "name": "Danny Lloyd",
+    "gender": "male",
+    "wikidata_id": "Q959299"
+  },
+  {
+    "tmdb_id": 10411,
+    "name": "Barry Nelson",
+    "gender": "male",
+    "wikidata_id": "Q443790"
+  },
+  {
+    "tmdb_id": 10412,
+    "name": "Anne Jackson",
+    "gender": "female",
+    "wikidata_id": "Q454394"
+  },
+  {
+    "tmdb_id": 10723,
+    "name": "Mike Newell",
+    "gender": "male",
+    "wikidata_id": "Q312088"
+  },
+  {
+    "tmdb_id": 10730,
+    "name": "Rowan Atkinson",
+    "gender": "male",
+    "wikidata_id": "Q23760"
+  },
+  {
+    "tmdb_id": 10828,
+    "name": "Guillermo del Toro",
+    "gender": "male",
+    "wikidata_id": "Q219124"
+  },
+  {
+    "tmdb_id": 10859,
+    "name": "Ryan Reynolds",
+    "gender": "male",
+    "wikidata_id": "Q192682"
+  },
+  {
+    "tmdb_id": 10872,
+    "name": "Patton Oswalt",
+    "gender": "male",
+    "wikidata_id": "Q374065"
+  },
+  {
+    "tmdb_id": 10882,
+    "name": "Rosamund Pike",
+    "gender": "female",
+    "wikidata_id": "Q230004"
+  },
+  {
+    "tmdb_id": 10930,
+    "name": "Irvin Kershner",
+    "gender": "male",
+    "wikidata_id": "Q119348"
+  },
+  {
+    "tmdb_id": 10943,
+    "name": "Francis Lawrence",
+    "gender": "male",
+    "wikidata_id": "Q561387"
+  },
+  {
+    "tmdb_id": 10964,
+    "name": "Laz Alonso",
+    "gender": "male",
+    "wikidata_id": "Q302335"
+  },
+  {
+    "tmdb_id": 10965,
+    "name": "Chris Columbus",
+    "gender": "male",
+    "wikidata_id": "Q75079"
+  },
+  {
+    "tmdb_id": 10966,
+    "name": "J.K. Rowling",
+    "gender": "female",
+    "wikidata_id": "Q34660"
+  },
+  {
+    "tmdb_id": 10967,
+    "name": "Steve Kloves",
+    "gender": "male",
+    "wikidata_id": "Q362061"
+  },
+  {
+    "tmdb_id": 10978,
+    "name": "Maggie Smith",
+    "gender": "female",
+    "wikidata_id": "Q172653"
+  },
+  {
+    "tmdb_id": 10980,
+    "name": "Daniel Radcliffe",
+    "gender": "male",
+    "wikidata_id": "Q38119"
+  },
+  {
+    "tmdb_id": 10983,
+    "name": "Richard Griffiths",
+    "gender": "male",
+    "wikidata_id": "Q314831"
+  },
+  {
+    "tmdb_id": 10985,
+    "name": "Ian Hart",
+    "gender": "male",
+    "wikidata_id": "Q336486"
+  },
+  {
+    "tmdb_id": 10989,
+    "name": "Rupert Grint",
+    "gender": "male",
+    "wikidata_id": "Q19190"
+  },
+  {
+    "tmdb_id": 10990,
+    "name": "Emma Watson",
+    "gender": "female",
+    "wikidata_id": "Q39476"
+  },
+  {
+    "tmdb_id": 10991,
+    "name": "Bonnie Wright",
+    "gender": "female",
+    "wikidata_id": "Q105466"
+  },
+  {
+    "tmdb_id": 10993,
+    "name": "Tom Felton",
+    "gender": "male",
+    "wikidata_id": "Q105682"
+  },
+  {
+    "tmdb_id": 11011,
+    "name": "Zak Penn",
+    "gender": "male",
+    "wikidata_id": "Q19031"
+  },
+  {
+    "tmdb_id": 11074,
+    "name": "Kathy Najimy",
+    "gender": "female",
+    "wikidata_id": "Q235460"
+  },
+  {
+    "tmdb_id": 11090,
+    "name": "Edgar Wright",
+    "gender": "male",
+    "wikidata_id": "Q522057"
+  },
+  {
+    "tmdb_id": 11111,
+    "name": "Lucy Davis",
+    "gender": "female",
+    "wikidata_id": "Q436620"
+  },
+  {
+    "tmdb_id": 11159,
+    "name": "Cheech Marin",
+    "gender": "male",
+    "wikidata_id": "Q73007"
+  },
+  {
+    "tmdb_id": 11181,
+    "name": "Kenneth Branagh",
+    "gender": "male",
+    "wikidata_id": "Q55294"
+  },
+  {
+    "tmdb_id": 11184,
+    "name": "Warwick Davis",
+    "gender": "male",
+    "wikidata_id": "Q108270"
+  },
+  {
+    "tmdb_id": 11207,
+    "name": "David Thewlis",
+    "gender": "male",
+    "wikidata_id": "Q212790"
+  },
+  {
+    "tmdb_id": 11218,
+    "name": "Alfonso Cuarón",
+    "gender": "male",
+    "wikidata_id": "Q28028"
+  },
+  {
+    "tmdb_id": 11288,
+    "name": "Robert Pattinson",
+    "gender": "male",
+    "wikidata_id": "Q36767"
+  },
+  {
+    "tmdb_id": 11315,
+    "name": "Noah Emmerich",
+    "gender": "male",
+    "wikidata_id": "Q720530"
+  },
+  {
+    "tmdb_id": 11317,
+    "name": "Natascha McElhone",
+    "gender": "female",
+    "wikidata_id": "Q229237"
+  },
+  {
+    "tmdb_id": 11318,
+    "name": "Holland Taylor",
+    "gender": "female",
+    "wikidata_id": "Q235198"
+  },
+  {
+    "tmdb_id": 11325,
+    "name": "Stephen Sinclair",
+    "gender": "male",
+    "wikidata_id": "Q3498652"
+  },
+  {
+    "tmdb_id": 11343,
+    "name": "David Yates",
+    "gender": "male",
+    "wikidata_id": "Q312988"
+  },
+  {
+    "tmdb_id": 11355,
+    "name": "Jason Isaacs",
+    "gender": "male",
+    "wikidata_id": "Q214223"
+  },
+  {
+    "tmdb_id": 11356,
+    "name": "Imelda Staunton",
+    "gender": "female",
+    "wikidata_id": "Q234798"
+  },
+  {
+    "tmdb_id": 11367,
+    "name": "Bradley Whitford",
+    "gender": "male",
+    "wikidata_id": "Q352180"
+  },
+  {
+    "tmdb_id": 11390,
+    "name": "Peter O'Toole",
+    "gender": "male",
+    "wikidata_id": "Q103876"
+  },
+  {
+    "tmdb_id": 11614,
+    "name": "M. Night Shyamalan",
+    "gender": "male",
+    "wikidata_id": "Q51489"
+  },
+  {
+    "tmdb_id": 11662,
+    "name": "Jason Lee",
+    "gender": "male",
+    "wikidata_id": "Q4960"
+  },
+  {
+    "tmdb_id": 11663,
+    "name": "Patrick Fugit",
+    "gender": "male",
+    "wikidata_id": "Q465152"
+  },
+  {
+    "tmdb_id": 11703,
+    "name": "Kerry Washington",
+    "gender": "female",
+    "wikidata_id": "Q232104"
+  },
+  {
+    "tmdb_id": 12047,
+    "name": "Andrew Kevin Walker",
+    "gender": "male",
+    "wikidata_id": "Q505689"
+  },
+  {
+    "tmdb_id": 12052,
+    "name": "Gwyneth Paltrow",
+    "gender": "female",
+    "wikidata_id": "Q34460"
+  },
+  {
+    "tmdb_id": 12054,
+    "name": "Daniel Zacapa",
+    "gender": "male",
+    "wikidata_id": "Q5219143"
+  },
+  {
+    "tmdb_id": 12055,
+    "name": "John Cassini",
+    "gender": "male",
+    "wikidata_id": "Q6225504"
+  },
+  {
+    "tmdb_id": 12058,
+    "name": "Vicky Jenson",
+    "gender": "female",
+    "wikidata_id": "Q4011210"
+  },
+  {
+    "tmdb_id": 12061,
+    "name": "Roger S.H. Schulman",
+    "gender": "male",
+    "wikidata_id": "Q3137925"
+  },
+  {
+    "tmdb_id": 12073,
+    "name": "Mike Myers",
+    "gender": "male",
+    "wikidata_id": "Q185724"
+  },
+  {
+    "tmdb_id": 12074,
+    "name": "John Lithgow",
+    "gender": "male",
+    "wikidata_id": "Q311271"
+  },
+  {
+    "tmdb_id": 12075,
+    "name": "Peter Dennis",
+    "gender": "male",
+    "wikidata_id": "Q2746721"
+  },
+  {
+    "tmdb_id": 12076,
+    "name": "Clive Pearse",
+    "gender": "male",
+    "wikidata_id": "Q5134646"
+  },
+  {
+    "tmdb_id": 12077,
+    "name": "Jim Cummings",
+    "gender": "male",
+    "wikidata_id": "Q310292"
+  },
+  {
+    "tmdb_id": 12078,
+    "name": "Bobby Block",
+    "gender": "male",
+    "wikidata_id": "Q28974007"
+  },
+  {
+    "tmdb_id": 12079,
+    "name": "Kelly Asbury",
+    "gender": "male",
+    "wikidata_id": "Q269497"
+  },
+  {
+    "tmdb_id": 12081,
+    "name": "William Steig",
+    "gender": "male",
+    "wikidata_id": "Q552255"
+  },
+  {
+    "tmdb_id": 12083,
+    "name": "Joe Stillman",
+    "gender": "male",
+    "wikidata_id": "Q4442602"
+  },
+  {
+    "tmdb_id": 12098,
+    "name": "Chris Miller",
+    "gender": "male",
+    "wikidata_id": "Q283700"
+  },
+  {
+    "tmdb_id": 12132,
+    "name": "Michael Rooker",
+    "gender": "male",
+    "wikidata_id": "Q525065"
+  },
+  {
+    "tmdb_id": 12133,
+    "name": "Laurie Metcalf",
+    "gender": "female",
+    "wikidata_id": "Q236711"
+  },
+  {
+    "tmdb_id": 12248,
+    "name": "Alec Guinness",
+    "gender": "male",
+    "wikidata_id": "Q103894"
+  },
+  {
+    "tmdb_id": 12645,
+    "name": "Jeffrey DeMunn",
+    "gender": "male",
+    "wikidata_id": "Q443343"
+  },
+  {
+    "tmdb_id": 12832,
+    "name": "Robert Rodat",
+    "gender": "male",
+    "wikidata_id": "Q49016"
+  },
+  {
+    "tmdb_id": 12834,
+    "name": "Barry Pepper",
+    "gender": "male",
+    "wikidata_id": "Q315604"
+  },
+  {
+    "tmdb_id": 12835,
+    "name": "Vin Diesel",
+    "gender": "male",
+    "wikidata_id": "Q178166"
+  },
+  {
+    "tmdb_id": 12890,
+    "name": "Pete Docter",
+    "gender": "male",
+    "wikidata_id": "Q357627"
+  },
+  {
+    "tmdb_id": 12891,
+    "name": "Joss Whedon",
+    "gender": "male",
+    "wikidata_id": "Q298025"
+  },
+  {
+    "tmdb_id": 12892,
+    "name": "Joel Cohen",
+    "gender": "male",
+    "wikidata_id": "Q3397612"
+  },
+  {
+    "tmdb_id": 12893,
+    "name": "Alec Sokolow",
+    "gender": "male",
+    "wikidata_id": "Q3609030"
+  },
+  {
+    "tmdb_id": 12898,
+    "name": "Tim Allen",
+    "gender": "male",
+    "wikidata_id": "Q208408"
+  },
+  {
+    "tmdb_id": 12899,
+    "name": "Jim Varney",
+    "gender": "male",
+    "wikidata_id": "Q276181"
+  },
+  {
+    "tmdb_id": 12900,
+    "name": "Wallace Shawn",
+    "gender": "male",
+    "wikidata_id": "Q311068"
+  },
+  {
+    "tmdb_id": 12901,
+    "name": "Erik von Detten",
+    "gender": "male",
+    "wikidata_id": "Q979189"
+  },
+  {
+    "tmdb_id": 13014,
+    "name": "Toby Jones",
+    "gender": "male",
+    "wikidata_id": "Q342419"
+  },
+  {
+    "tmdb_id": 13022,
+    "name": "Tom Berenger",
+    "gender": "male",
+    "wikidata_id": "Q299317"
+  },
+  {
+    "tmdb_id": 13242,
+    "name": "Paul Giamatti",
+    "gender": "male",
+    "wikidata_id": "Q208649"
+  },
+  {
+    "tmdb_id": 13275,
+    "name": "Tadanobu Asano",
+    "gender": "male",
+    "wikidata_id": "Q379824"
+  },
+  {
+    "tmdb_id": 13548,
+    "name": "James Spader",
+    "gender": "male",
+    "wikidata_id": "Q296928"
+  },
+  {
+    "tmdb_id": 13936,
+    "name": "Frankie Faison",
+    "gender": "male",
+    "wikidata_id": "Q943589"
+  },
+  {
+    "tmdb_id": 14592,
+    "name": "BD Wong",
+    "gender": "male",
+    "wikidata_id": "Q359207"
+  },
+  {
+    "tmdb_id": 14723,
+    "name": "Vicki Lewis",
+    "gender": "female",
+    "wikidata_id": "Q2426173"
+  },
+  {
+    "tmdb_id": 14892,
+    "name": "Rosemarie DeWitt",
+    "gender": "female",
+    "wikidata_id": "Q236956"
+  },
+  {
+    "tmdb_id": 15009,
+    "name": "Justin Theroux",
+    "gender": "male",
+    "wikidata_id": "Q316596"
+  },
+  {
+    "tmdb_id": 15020,
+    "name": "Jim Reardon",
+    "gender": "male",
+    "wikidata_id": "Q1689199"
+  },
+  {
+    "tmdb_id": 15152,
+    "name": "James Earl Jones",
+    "gender": "male",
+    "wikidata_id": "Q203960"
+  },
+  {
+    "tmdb_id": 15217,
+    "name": "Zack Snyder",
+    "gender": "male",
+    "wikidata_id": "Q139890"
+  },
+  {
+    "tmdb_id": 15218,
+    "name": "James Gunn",
+    "gender": "male",
+    "wikidata_id": "Q717015"
+  },
+  {
+    "tmdb_id": 15277,
+    "name": "Jon Favreau",
+    "gender": "male",
+    "wikidata_id": "Q295964"
+  },
+  {
+    "tmdb_id": 15344,
+    "name": "J.J. Abrams",
+    "gender": "male",
+    "wikidata_id": "Q188137"
+  },
+  {
+    "tmdb_id": 15376,
+    "name": "Brad William Henke",
+    "gender": "male",
+    "wikidata_id": "Q641408"
+  },
+  {
+    "tmdb_id": 15412,
+    "name": "David Clennon",
+    "gender": "male",
+    "wikidata_id": "Q118763"
+  },
+  {
+    "tmdb_id": 15556,
+    "name": "Rebecca Hall",
+    "gender": "female",
+    "wikidata_id": "Q230534"
+  },
+  {
+    "tmdb_id": 15812,
+    "name": "Roger Allers",
+    "gender": "male",
+    "wikidata_id": "Q847468"
+  },
+  {
+    "tmdb_id": 15853,
+    "name": "Wes Studi",
+    "gender": "male",
+    "wikidata_id": "Q350819"
+  },
+  {
+    "tmdb_id": 15854,
+    "name": "Ted Levine",
+    "gender": "male",
+    "wikidata_id": "Q433520"
+  },
+  {
+    "tmdb_id": 16293,
+    "name": "Anthony Heald",
+    "gender": "male",
+    "wikidata_id": "Q573332"
+  },
+  {
+    "tmdb_id": 16294,
+    "name": "Jonathan Demme",
+    "gender": "male",
+    "wikidata_id": "Q48987"
+  },
+  {
+    "tmdb_id": 16358,
+    "name": "Simon McBurney",
+    "gender": "male",
+    "wikidata_id": "Q705602"
+  },
+  {
+    "tmdb_id": 16483,
+    "name": "Sylvester Stallone",
+    "gender": "male",
+    "wikidata_id": "Q40026"
+  },
+  {
+    "tmdb_id": 16504,
+    "name": "Tony Burton",
+    "gender": "male",
+    "wikidata_id": "Q1337159"
+  },
+  {
+    "tmdb_id": 16607,
+    "name": "Alon Aboutboul",
+    "gender": "male",
+    "wikidata_id": "Q2438420"
+  },
+  {
+    "tmdb_id": 16786,
+    "name": "Thomas Harris",
+    "gender": "male",
+    "wikidata_id": "Q313377"
+  },
+  {
+    "tmdb_id": 16828,
+    "name": "Chris Evans",
+    "gender": "male",
+    "wikidata_id": "Q178348"
+  },
+  {
+    "tmdb_id": 16841,
+    "name": "Brett Cullen",
+    "gender": "male",
+    "wikidata_id": "Q176277"
+  },
+  {
+    "tmdb_id": 16847,
+    "name": "Eli Roth",
+    "gender": "male",
+    "wikidata_id": "Q358714"
+  },
+  {
+    "tmdb_id": 16851,
+    "name": "Josh Brolin",
+    "gender": "male",
+    "wikidata_id": "Q41396"
+  },
+  {
+    "tmdb_id": 16857,
+    "name": "Tom Everett Scott",
+    "gender": "male",
+    "wikidata_id": "Q494393"
+  },
+  {
+    "tmdb_id": 16940,
+    "name": "Jeremy Irons",
+    "gender": "male",
+    "wikidata_id": "Q171745"
+  },
+  {
+    "tmdb_id": 16961,
+    "name": "Michael Arndt",
+    "gender": "male",
+    "wikidata_id": "Q705156"
+  },
+  {
+    "tmdb_id": 17051,
+    "name": "James Franco",
+    "gender": "male",
+    "wikidata_id": "Q306403"
+  },
+  {
+    "tmdb_id": 17052,
+    "name": "Topher Grace",
+    "gender": "male",
+    "wikidata_id": "Q277978"
+  },
+  {
+    "tmdb_id": 17181,
+    "name": "Ty Simpkins",
+    "gender": "male",
+    "wikidata_id": "Q545357"
+  },
+  {
+    "tmdb_id": 17183,
+    "name": "Jackie Earle Haley",
+    "gender": "male",
+    "wikidata_id": "Q314841"
+  },
+  {
+    "tmdb_id": 17200,
+    "name": "Bill Smitrovich",
+    "gender": "male",
+    "wikidata_id": "Q862481"
+  },
+  {
+    "tmdb_id": 17288,
+    "name": "Michael Fassbender",
+    "gender": "male",
+    "wikidata_id": "Q57147"
+  },
+  {
+    "tmdb_id": 17401,
+    "name": "Stephen Root",
+    "gender": "male",
+    "wikidata_id": "Q464320"
+  },
+  {
+    "tmdb_id": 17604,
+    "name": "Jeremy Renner",
+    "gender": "male",
+    "wikidata_id": "Q23365"
+  },
+  {
+    "tmdb_id": 17605,
+    "name": "Idris Elba",
+    "gender": "male",
+    "wikidata_id": "Q342604"
+  },
+  {
+    "tmdb_id": 17647,
+    "name": "Michelle Rodriguez",
+    "gender": "female",
+    "wikidata_id": "Q184219"
+  },
+  {
+    "tmdb_id": 17857,
+    "name": "Shaun Toub",
+    "gender": "male",
+    "wikidata_id": "Q144643"
+  },
+  {
+    "tmdb_id": 17867,
+    "name": "Tom McCarthy",
+    "gender": "male",
+    "wikidata_id": "Q514527"
+  },
+  {
+    "tmdb_id": 18288,
+    "name": "Terrence Howard",
+    "gender": "male",
+    "wikidata_id": "Q296500"
+  },
+  {
+    "tmdb_id": 18354,
+    "name": "Bridget Moynahan",
+    "gender": "female",
+    "wikidata_id": "Q232343"
+  },
+  {
+    "tmdb_id": 18473,
+    "name": "James Badge Dale",
+    "gender": "male",
+    "wikidata_id": "Q451974"
+  },
+  {
+    "tmdb_id": 18686,
+    "name": "Holly Hunter",
+    "gender": "female",
+    "wikidata_id": "Q105660"
+  },
+  {
+    "tmdb_id": 18792,
+    "name": "Delroy Lindo",
+    "gender": "male",
+    "wikidata_id": "Q362559"
+  },
+  {
+    "tmdb_id": 18866,
+    "name": "Jack Kirby",
+    "gender": "male",
+    "wikidata_id": "Q311607"
+  },
+  {
+    "tmdb_id": 18873,
+    "name": "Art Marcum",
+    "gender": "male",
+    "wikidata_id": "Q15069840"
+  },
+  {
+    "tmdb_id": 18875,
+    "name": "Matt Holloway",
+    "gender": "male",
+    "wikidata_id": "Q15069853"
+  },
+  {
+    "tmdb_id": 18876,
+    "name": "Larry Lieber",
+    "gender": "male",
+    "wikidata_id": "Q2009797"
+  },
+  {
+    "tmdb_id": 18877,
+    "name": "Don Heck",
+    "gender": "male",
+    "wikidata_id": "Q2548090"
+  },
+  {
+    "tmdb_id": 18898,
+    "name": "Rob Minkoff",
+    "gender": "male",
+    "wikidata_id": "Q1151111"
+  },
+  {
+    "tmdb_id": 18996,
+    "name": "Joe Simon",
+    "gender": "male",
+    "wikidata_id": "Q725384"
+  },
+  {
+    "tmdb_id": 18997,
+    "name": "Bryce Dallas Howard",
+    "gender": "female",
+    "wikidata_id": "Q229775"
+  },
+  {
+    "tmdb_id": 18998,
+    "name": "Rosemary Harris",
+    "gender": "female",
+    "wikidata_id": "Q234195"
+  },
+  {
+    "tmdb_id": 18999,
+    "name": "J.K. Simmons",
+    "gender": "male",
+    "wikidata_id": "Q150482"
+  },
+  {
+    "tmdb_id": 19034,
+    "name": "Evangeline Lilly",
+    "gender": "female",
+    "wikidata_id": "Q160392"
+  },
+  {
+    "tmdb_id": 19119,
+    "name": "Mélanie Laurent",
+    "gender": "female",
+    "wikidata_id": "Q234581"
+  },
+  {
+    "tmdb_id": 19153,
+    "name": "Cliff Robertson",
+    "gender": "male",
+    "wikidata_id": "Q181899"
+  },
+  {
+    "tmdb_id": 19271,
+    "name": "Anthony Russo",
+    "gender": "male",
+    "wikidata_id": "Q18018415"
+  },
+  {
+    "tmdb_id": 19272,
+    "name": "Joe Russo",
+    "gender": "male",
+    "wikidata_id": "Q20675767"
+  },
+  {
+    "tmdb_id": 19278,
+    "name": "Bill Hader",
+    "gender": "male",
+    "wikidata_id": "Q14537"
+  },
+  {
+    "tmdb_id": 19370,
+    "name": "Anne Le Ny",
+    "gender": "female",
+    "wikidata_id": "Q2851174"
+  },
+  {
+    "tmdb_id": 19468,
+    "name": "Gerry Becker",
+    "gender": "male",
+    "wikidata_id": "Q982840"
+  },
+  {
+    "tmdb_id": 19487,
+    "name": "Jay Hernandez",
+    "gender": "male",
+    "wikidata_id": "Q533655"
+  },
+  {
+    "tmdb_id": 19492,
+    "name": "Viola Davis",
+    "gender": "female",
+    "wikidata_id": "Q229181"
+  },
+  {
+    "tmdb_id": 19498,
+    "name": "Jon Bernthal",
+    "gender": "male",
+    "wikidata_id": "Q362616"
+  },
+  {
+    "tmdb_id": 19587,
+    "name": "Rumi Hiiragi",
+    "gender": "female",
+    "wikidata_id": "Q2500252"
+  },
+  {
+    "tmdb_id": 19588,
+    "name": "Miyu Irino",
+    "gender": "male",
+    "wikidata_id": "Q2994624"
+  },
+  {
+    "tmdb_id": 19589,
+    "name": "Mari Natsuki",
+    "gender": "female",
+    "wikidata_id": "Q1190336"
+  },
+  {
+    "tmdb_id": 19590,
+    "name": "Takashi Naito",
+    "gender": "male",
+    "wikidata_id": "Q3980268"
+  },
+  {
+    "tmdb_id": 19591,
+    "name": "Yasuko Sawaguchi",
+    "gender": "female",
+    "wikidata_id": "Q1190294"
+  },
+  {
+    "tmdb_id": 19592,
+    "name": "Tatsuya Gashuin",
+    "gender": "male",
+    "wikidata_id": "Q11495841"
+  },
+  {
+    "tmdb_id": 19594,
+    "name": "Yumi Tamai",
+    "gender": "female",
+    "wikidata_id": "Q11572373"
+  },
+  {
+    "tmdb_id": 19769,
+    "name": "David Ayer",
+    "gender": "male",
+    "wikidata_id": "Q1091339"
+  },
+  {
+    "tmdb_id": 20005,
+    "name": "Moira Kelly",
+    "gender": "female",
+    "wikidata_id": "Q237537"
+  },
+  {
+    "tmdb_id": 20007,
+    "name": "Jerry Siegel",
+    "gender": "male",
+    "wikidata_id": "Q380113"
+  },
+  {
+    "tmdb_id": 20008,
+    "name": "Joe Shuster",
+    "gender": "male",
+    "wikidata_id": "Q471619"
+  },
+  {
+    "tmdb_id": 20049,
+    "name": "David Tennant",
+    "gender": "male",
+    "wikidata_id": "Q214601"
+  },
+  {
+    "tmdb_id": 20204,
+    "name": "James Vanderbilt",
+    "gender": "male",
+    "wikidata_id": "Q919049"
+  },
+  {
+    "tmdb_id": 20294,
+    "name": "Laeta Kalogridis",
+    "gender": "female",
+    "wikidata_id": "Q276278"
+  },
+  {
+    "tmdb_id": 20401,
+    "name": "Don Payne",
+    "gender": "male",
+    "wikidata_id": "Q2502683"
+  },
+  {
+    "tmdb_id": 20580,
+    "name": "Joe Manganiello",
+    "gender": "male",
+    "wikidata_id": "Q470005"
+  },
+  {
+    "tmdb_id": 20629,
+    "name": "George Miller",
+    "gender": "male",
+    "wikidata_id": "Q446960"
+  },
+  {
+    "tmdb_id": 20738,
+    "name": "Song Kang-ho",
+    "gender": "male",
+    "wikidata_id": "Q484400"
+  },
+  {
+    "tmdb_id": 20750,
+    "name": "Judy Greer",
+    "gender": "female",
+    "wikidata_id": "Q236189"
+  },
+  {
+    "tmdb_id": 20753,
+    "name": "Fred Willard",
+    "gender": "male",
+    "wikidata_id": "Q449521"
+  },
+  {
+    "tmdb_id": 20766,
+    "name": "Richard E. Grant",
+    "gender": "male",
+    "wikidata_id": "Q380856"
+  },
+  {
+    "tmdb_id": 21007,
+    "name": "Jonah Hill",
+    "gender": "male",
+    "wikidata_id": "Q313388"
+  },
+  {
+    "tmdb_id": 21125,
+    "name": "Richard Kind",
+    "gender": "male",
+    "wikidata_id": "Q449959"
+  },
+  {
+    "tmdb_id": 21127,
+    "name": "Bobby Cannavale",
+    "gender": "male",
+    "wikidata_id": "Q428819"
+  },
+  {
+    "tmdb_id": 21134,
+    "name": "John Slattery",
+    "gender": "male",
+    "wikidata_id": "Q374346"
+  },
+  {
+    "tmdb_id": 21165,
+    "name": "Kim Dickens",
+    "gender": "female",
+    "wikidata_id": "Q269894"
+  },
+  {
+    "tmdb_id": 21180,
+    "name": "Justin Bartha",
+    "gender": "male",
+    "wikidata_id": "Q110379"
+  },
+  {
+    "tmdb_id": 21197,
+    "name": "Janeane Garofalo",
+    "gender": "female",
+    "wikidata_id": "Q40143"
+  },
+  {
+    "tmdb_id": 21198,
+    "name": "Peter Sohn",
+    "gender": "male",
+    "wikidata_id": "Q7177024"
+  },
+  {
+    "tmdb_id": 21200,
+    "name": "Will Arnett",
+    "gender": "male",
+    "wikidata_id": "Q355116"
+  },
+  {
+    "tmdb_id": 21215,
+    "name": "Elise Neal",
+    "gender": "female",
+    "wikidata_id": "Q1319793"
+  },
+  {
+    "tmdb_id": 21629,
+    "name": "Tzi Ma",
+    "gender": "male",
+    "wikidata_id": "Q598178"
+  },
+  {
+    "tmdb_id": 21684,
+    "name": "Bong Joon Ho",
+    "gender": "male",
+    "wikidata_id": "Q495980"
+  },
+  {
+    "tmdb_id": 21807,
+    "name": "Billy Ray",
+    "gender": "male",
+    "wikidata_id": "Q2679090"
+  },
+  {
+    "tmdb_id": 22226,
+    "name": "Paul Rudd",
+    "gender": "male",
+    "wikidata_id": "Q276525"
+  },
+  {
+    "tmdb_id": 22767,
+    "name": "Alfonso Arau",
+    "gender": "male",
+    "wikidata_id": "Q920072"
+  },
+  {
+    "tmdb_id": 23119,
+    "name": "Peter Krause",
+    "gender": "male",
+    "wikidata_id": "Q433513"
+  },
+  {
+    "tmdb_id": 23532,
+    "name": "Jason Bateman",
+    "gender": "male",
+    "wikidata_id": "Q284636"
+  },
+  {
+    "tmdb_id": 23628,
+    "name": "Eriq La Salle",
+    "gender": "male",
+    "wikidata_id": "Q532944"
+  },
+  {
+    "tmdb_id": 23964,
+    "name": "Gary Ross",
+    "gender": "male",
+    "wikidata_id": "Q598675"
+  },
+  {
+    "tmdb_id": 24045,
+    "name": "Joseph Gordon-Levitt",
+    "gender": "male",
+    "wikidata_id": "Q177311"
+  },
+  {
+    "tmdb_id": 24204,
+    "name": "Julie Lynn",
+    "gender": "female",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 24342,
+    "name": "David Prowse",
+    "gender": "male",
+    "wikidata_id": "Q128379"
+  },
+  {
+    "tmdb_id": 24343,
+    "name": "Peter Mayhew",
+    "gender": "male",
+    "wikidata_id": "Q560552"
+  },
+  {
+    "tmdb_id": 24358,
+    "name": "Lori Alan",
+    "gender": "female",
+    "wikidata_id": "Q2748093"
+  },
+  {
+    "tmdb_id": 24898,
+    "name": "Nathan Jones",
+    "gender": "male",
+    "wikidata_id": "Q707158"
+  },
+  {
+    "tmdb_id": 25072,
+    "name": "Oscar Isaac",
+    "gender": "male",
+    "wikidata_id": "Q336788"
+  },
+  {
+    "tmdb_id": 25136,
+    "name": "Ken Stott",
+    "gender": "male",
+    "wikidata_id": "Q722927"
+  },
+  {
+    "tmdb_id": 25663,
+    "name": "Thomas Brodie-Sangster",
+    "gender": "male",
+    "wikidata_id": "Q312531"
+  },
+  {
+    "tmdb_id": 26060,
+    "name": "Hugh Keays-Byrne",
+    "gender": "male",
+    "wikidata_id": "Q2065707"
+  },
+  {
+    "tmdb_id": 26107,
+    "name": "Alba Gaïa Bellugi",
+    "gender": "female",
+    "wikidata_id": "Q2830742"
+  },
+  {
+    "tmdb_id": 27105,
+    "name": "Ed Helms",
+    "gender": "male",
+    "wikidata_id": "Q328790"
+  },
+  {
+    "tmdb_id": 27319,
+    "name": "Christoph Waltz",
+    "gender": "male",
+    "wikidata_id": "Q76819"
+  },
+  {
+    "tmdb_id": 27428,
+    "name": "Aaron Taylor-Johnson",
+    "gender": "male",
+    "wikidata_id": "Q45923"
+  },
+  {
+    "tmdb_id": 27530,
+    "name": "Don Lake",
+    "gender": "male",
+    "wikidata_id": "Q5292954"
+  },
+  {
+    "tmdb_id": 27578,
+    "name": "Elliot Page",
+    "gender": "non-binary",
+    "wikidata_id": "Q173399"
+  },
+  {
+    "tmdb_id": 27740,
+    "name": "Walton Goggins",
+    "gender": "male",
+    "wikidata_id": "Q516690"
+  },
+  {
+    "tmdb_id": 27770,
+    "name": "Dennis Christopher",
+    "gender": "male",
+    "wikidata_id": "Q1278871"
+  },
+  {
+    "tmdb_id": 27972,
+    "name": "Josh Hutcherson",
+    "gender": "male",
+    "wikidata_id": "Q217004"
+  },
+  {
+    "tmdb_id": 30082,
+    "name": "Benedict Wong",
+    "gender": "male",
+    "wikidata_id": "Q3329808"
+  },
+  {
+    "tmdb_id": 30315,
+    "name": "Richard Armitage",
+    "gender": "male",
+    "wikidata_id": "Q181806"
+  },
+  {
+    "tmdb_id": 30485,
+    "name": "CCH Pounder",
+    "gender": "female",
+    "wikidata_id": "Q236434"
+  },
+  {
+    "tmdb_id": 30487,
+    "name": "Peter Crombie",
+    "gender": "male",
+    "wikidata_id": "Q7173458"
+  },
+  {
+    "tmdb_id": 30614,
+    "name": "Ryan Gosling",
+    "gender": "male",
+    "wikidata_id": "Q193815"
+  },
+  {
+    "tmdb_id": 31164,
+    "name": "Adewale Akinnuoye-Agbaje",
+    "gender": "male",
+    "wikidata_id": "Q294586"
+  },
+  {
+    "tmdb_id": 31649,
+    "name": "Brooke Smith",
+    "gender": "female",
+    "wikidata_id": "Q235725"
+  },
+  {
+    "tmdb_id": 32535,
+    "name": "Jim Capobianco",
+    "gender": "male",
+    "wikidata_id": "Q1689059"
+  },
+  {
+    "tmdb_id": 32536,
+    "name": "Julius Callahan",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 32747,
+    "name": "Stephen Lang",
+    "gender": "male",
+    "wikidata_id": "Q312902"
+  },
+  {
+    "tmdb_id": 32823,
+    "name": "Gedeon Burkhard",
+    "gender": "male",
+    "wikidata_id": "Q57686"
+  },
+  {
+    "tmdb_id": 33045,
+    "name": "J. Michael Straczynski",
+    "gender": "male",
+    "wikidata_id": "Q126941"
+  },
+  {
+    "tmdb_id": 33161,
+    "name": "François Cluzet",
+    "gender": "male",
+    "wikidata_id": "Q600051"
+  },
+  {
+    "tmdb_id": 34715,
+    "name": "James Nesbitt",
+    "gender": "male",
+    "wikidata_id": "Q439174"
+  },
+  {
+    "tmdb_id": 34901,
+    "name": "Joanna Lumley",
+    "gender": "female",
+    "wikidata_id": "Q254886"
+  },
+  {
+    "tmdb_id": 34933,
+    "name": "Steve Gerber",
+    "gender": "male",
+    "wikidata_id": "Q2569995"
+  },
+  {
+    "tmdb_id": 37153,
+    "name": "Zoë Kravitz",
+    "gender": "female",
+    "wikidata_id": "Q227129"
+  },
+  {
+    "tmdb_id": 37158,
+    "name": "Carmen Ejogo",
+    "gender": "female",
+    "wikidata_id": "Q391536"
+  },
+  {
+    "tmdb_id": 37625,
+    "name": "Andrew Garfield",
+    "gender": "male",
+    "wikidata_id": "Q23891"
+  },
+  {
+    "tmdb_id": 37632,
+    "name": "Eddie Redmayne",
+    "gender": "male",
+    "wikidata_id": "Q28288"
+  },
+  {
+    "tmdb_id": 37821,
+    "name": "Michael Conner Humphreys",
+    "gender": "male",
+    "wikidata_id": "Q1357803"
+  },
+  {
+    "tmdb_id": 38792,
+    "name": "Linda Woolverton",
+    "gender": "female",
+    "wikidata_id": "Q1072923"
+  },
+  {
+    "tmdb_id": 38951,
+    "name": "Reg E. Cathey",
+    "gender": "male",
+    "wikidata_id": "Q973783"
+  },
+  {
+    "tmdb_id": 39189,
+    "name": "Stephen Merchant",
+    "gender": "male",
+    "wikidata_id": "Q23814"
+  },
+  {
+    "tmdb_id": 39459,
+    "name": "Hayley Atwell",
+    "gender": "female",
+    "wikidata_id": "Q234959"
+  },
+  {
+    "tmdb_id": 40450,
+    "name": "Yo Oizumi",
+    "gender": "male",
+    "wikidata_id": "Q1041739"
+  },
+  {
+    "tmdb_id": 40644,
+    "name": "Chad Stahelski",
+    "gender": "male",
+    "wikidata_id": "Q22277301"
+  },
+  {
+    "tmdb_id": 40684,
+    "name": "David Leitch",
+    "gender": "male",
+    "wikidata_id": "Q5236475"
+  },
+  {
+    "tmdb_id": 41091,
+    "name": "Kristen Wiig",
+    "gender": "female",
+    "wikidata_id": "Q231382"
+  },
+  {
+    "tmdb_id": 41565,
+    "name": "Nate Torrence",
+    "gender": "male",
+    "wikidata_id": "Q3936377"
+  },
+  {
+    "tmdb_id": 41686,
+    "name": "Neil Patrick Harris",
+    "gender": "male",
+    "wikidata_id": "Q485310"
+  },
+  {
+    "tmdb_id": 43034,
+    "name": "Tom Goodman-Hill",
+    "gender": "male",
+    "wikidata_id": "Q7815969"
+  },
+  {
+    "tmdb_id": 44735,
+    "name": "Jesse Eisenberg",
+    "gender": "male",
+    "wikidata_id": "Q219512"
+  },
+  {
+    "tmdb_id": 46074,
+    "name": "Rachael Harris",
+    "gender": "female",
+    "wikidata_id": "Q267400"
+  },
+  {
+    "tmdb_id": 47005,
+    "name": "Alan Taylor",
+    "gender": "male",
+    "wikidata_id": "Q1113146"
+  },
+  {
+    "tmdb_id": 47506,
+    "name": "Drew Goddard",
+    "gender": "male",
+    "wikidata_id": "Q922368"
+  },
+  {
+    "tmdb_id": 51072,
+    "name": "Kate Mara",
+    "gender": "female",
+    "wikidata_id": "Q231249"
+  },
+  {
+    "tmdb_id": 51329,
+    "name": "Bradley Cooper",
+    "gender": "male",
+    "wikidata_id": "Q205707"
+  },
+  {
+    "tmdb_id": 51636,
+    "name": "Jacky Ido",
+    "gender": "male",
+    "wikidata_id": "Q731602"
+  },
+  {
+    "tmdb_id": 51864,
+    "name": "Kasi Lemmons",
+    "gender": "female",
+    "wikidata_id": "Q459933"
+  },
+  {
+    "tmdb_id": 51990,
+    "name": "T.J. Miller",
+    "gender": "male",
+    "wikidata_id": "Q1148822"
+  },
+  {
+    "tmdb_id": 52114,
+    "name": "Jon Lucas",
+    "gender": "male",
+    "wikidata_id": "Q3081957"
+  },
+  {
+    "tmdb_id": 52115,
+    "name": "Scott Moore",
+    "gender": "male",
+    "wikidata_id": "Q7436898"
+  },
+  {
+    "tmdb_id": 52462,
+    "name": "Betty Buckley",
+    "gender": "female",
+    "wikidata_id": "Q271782"
+  },
+  {
+    "tmdb_id": 52852,
+    "name": "Kat Dennings",
+    "gender": "female",
+    "wikidata_id": "Q231751"
+  },
+  {
+    "tmdb_id": 52865,
+    "name": "Garry Shandling",
+    "gender": "male",
+    "wikidata_id": "Q1374481"
+  },
+  {
+    "tmdb_id": 52878,
+    "name": "Lisa Banes",
+    "gender": "female",
+    "wikidata_id": "Q6557799"
+  },
+  {
+    "tmdb_id": 52935,
+    "name": "John Francis Daley",
+    "gender": "male",
+    "wikidata_id": "Q342636"
+  },
+  {
+    "tmdb_id": 53650,
+    "name": "Anthony Mackie",
+    "gender": "male",
+    "wikidata_id": "Q511554"
+  },
+  {
+    "tmdb_id": 53651,
+    "name": "Monique Gabriela Curnen",
+    "gender": "female",
+    "wikidata_id": "Q456426"
+  },
+  {
+    "tmdb_id": 53714,
+    "name": "Rachel McAdams",
+    "gender": "female",
+    "wikidata_id": "Q190386"
+  },
+  {
+    "tmdb_id": 54693,
+    "name": "Emma Stone",
+    "gender": "female",
+    "wikidata_id": "Q147077"
+  },
+  {
+    "tmdb_id": 54882,
+    "name": "Morena Baccarin",
+    "gender": "female",
+    "wikidata_id": "Q231091"
+  },
+  {
+    "tmdb_id": 55152,
+    "name": "Campbell Scott",
+    "gender": "male",
+    "wikidata_id": "Q528527"
+  },
+  {
+    "tmdb_id": 55252,
+    "name": "Tim Miller",
+    "gender": "male",
+    "wikidata_id": "Q19561563"
+  },
+  {
+    "tmdb_id": 55470,
+    "name": "Dominic Cooper",
+    "gender": "male",
+    "wikidata_id": "Q317761"
+  },
+  {
+    "tmdb_id": 55499,
+    "name": "Scott Derrickson",
+    "gender": "male",
+    "wikidata_id": "Q558806"
+  },
+  {
+    "tmdb_id": 55636,
+    "name": "Donald Sutherland",
+    "gender": "male",
+    "wikidata_id": "Q103784"
+  },
+  {
+    "tmdb_id": 55710,
+    "name": "Adam McKay",
+    "gender": "male",
+    "wikidata_id": "Q350405"
+  },
+  {
+    "tmdb_id": 55934,
+    "name": "Taika Waititi",
+    "gender": "male",
+    "wikidata_id": "Q2388576"
+  },
+  {
+    "tmdb_id": 56024,
+    "name": "Jean Dujardin",
+    "gender": "male",
+    "wikidata_id": "Q189422"
+  },
+  {
+    "tmdb_id": 56041,
+    "name": "Irene Mecchi",
+    "gender": "female",
+    "wikidata_id": "Q6069146"
+  },
+  {
+    "tmdb_id": 56322,
+    "name": "Amy Poehler",
+    "gender": "female",
+    "wikidata_id": "Q230203"
+  },
+  {
+    "tmdb_id": 56614,
+    "name": "Ray Stevenson",
+    "gender": "male",
+    "wikidata_id": "Q372947"
+  },
+  {
+    "tmdb_id": 56660,
+    "name": "Lorna Cook",
+    "gender": "female",
+    "wikidata_id": "Q28842910"
+  },
+  {
+    "tmdb_id": 56850,
+    "name": "Toby Shelton",
+    "gender": "male",
+    "wikidata_id": "Q21091612"
+  },
+  {
+    "tmdb_id": 57130,
+    "name": "Todd Phillips",
+    "gender": "male",
+    "wikidata_id": "Q362824"
+  },
+  {
+    "tmdb_id": 57451,
+    "name": "Leslie Bibb",
+    "gender": "female",
+    "wikidata_id": "Q239453"
+  },
+  {
+    "tmdb_id": 57452,
+    "name": "Faran Tahir",
+    "gender": "male",
+    "wikidata_id": "Q371972"
+  },
+  {
+    "tmdb_id": 57597,
+    "name": "Ron Dean",
+    "gender": "male",
+    "wikidata_id": "Q7363691"
+  },
+  {
+    "tmdb_id": 57631,
+    "name": "Simon Beaufoy",
+    "gender": "male",
+    "wikidata_id": "Q931009"
+  },
+  {
+    "tmdb_id": 57755,
+    "name": "Woody Harrelson",
+    "gender": "male",
+    "wikidata_id": "Q201279"
+  },
+  {
+    "tmdb_id": 57862,
+    "name": "Ted Tally",
+    "gender": "male",
+    "wikidata_id": "Q721671"
+  },
+  {
+    "tmdb_id": 58225,
+    "name": "Zach Galifianakis",
+    "gender": "male",
+    "wikidata_id": "Q139325"
+  },
+  {
+    "tmdb_id": 58544,
+    "name": "Neal Huff",
+    "gender": "male",
+    "wikidata_id": "Q217732"
+  },
+  {
+    "tmdb_id": 58656,
+    "name": "Doug Lefler",
+    "gender": "male",
+    "wikidata_id": "Q369276"
+  },
+  {
+    "tmdb_id": 58873,
+    "name": "Dan Fogler",
+    "gender": "male",
+    "wikidata_id": "Q374263"
+  },
+  {
+    "tmdb_id": 59026,
+    "name": "Peyton Reed",
+    "gender": "male",
+    "wikidata_id": "Q944763"
+  },
+  {
+    "tmdb_id": 59231,
+    "name": "Joel David Moore",
+    "gender": "male",
+    "wikidata_id": "Q371786"
+  },
+  {
+    "tmdb_id": 59233,
+    "name": "Scoot McNairy",
+    "gender": "male",
+    "wikidata_id": "Q566037"
+  },
+  {
+    "tmdb_id": 59258,
+    "name": "Lewis Black",
+    "gender": "male",
+    "wikidata_id": "Q180252"
+  },
+  {
+    "tmdb_id": 59358,
+    "name": "Eli Fucile",
+    "gender": "male",
+    "wikidata_id": "Q126684504"
+  },
+  {
+    "tmdb_id": 59359,
+    "name": "Maeve Andrews",
+    "gender": "female",
+    "wikidata_id": "Q134384186"
+  },
+  {
+    "tmdb_id": 59360,
+    "name": "Spencer Fox",
+    "gender": "male",
+    "wikidata_id": "Q2476019"
+  },
+  {
+    "tmdb_id": 59361,
+    "name": "Sarah Vowell",
+    "gender": "female",
+    "wikidata_id": "Q452147"
+  },
+  {
+    "tmdb_id": 59803,
+    "name": "Brenda Chapman",
+    "gender": "female",
+    "wikidata_id": "Q429715"
+  },
+  {
+    "tmdb_id": 59817,
+    "name": "Jaimie Alexander",
+    "gender": "female",
+    "wikidata_id": "Q253343"
+  },
+  {
+    "tmdb_id": 60074,
+    "name": "Jeff Garlin",
+    "gender": "male",
+    "wikidata_id": "Q983082"
+  },
+  {
+    "tmdb_id": 60898,
+    "name": "Sebastian Stan",
+    "gender": "male",
+    "wikidata_id": "Q455898"
+  },
+  {
+    "tmdb_id": 61677,
+    "name": "Burny Mattinson",
+    "gender": "male",
+    "wikidata_id": "Q2928589"
+  },
+  {
+    "tmdb_id": 61981,
+    "name": "Michael Clarke Duncan",
+    "gender": "male",
+    "wikidata_id": "Q483148"
+  },
+  {
+    "tmdb_id": 62047,
+    "name": "Gary Trousdale",
+    "gender": "male",
+    "wikidata_id": "Q1152051"
+  },
+  {
+    "tmdb_id": 62064,
+    "name": "Chris Pine",
+    "gender": "male",
+    "wikidata_id": "Q23466"
+  },
+  {
+    "tmdb_id": 62561,
+    "name": "Tessa Thompson",
+    "gender": "female",
+    "wikidata_id": "Q271500"
+  },
+  {
+    "tmdb_id": 62635,
+    "name": "Terence Winter",
+    "gender": "male",
+    "wikidata_id": "Q591945"
+  },
+  {
+    "tmdb_id": 63208,
+    "name": "Tommy Chong",
+    "gender": "male",
+    "wikidata_id": "Q369174"
+  },
+  {
+    "tmdb_id": 64785,
+    "name": "Mark L. Smith",
+    "gender": "male",
+    "wikidata_id": "Q6768454"
+  },
+  {
+    "tmdb_id": 65421,
+    "name": "Elizabeth Rodriguez",
+    "gender": "female",
+    "wikidata_id": "Q2256321"
+  },
+  {
+    "tmdb_id": 65731,
+    "name": "Sam Worthington",
+    "gender": "male",
+    "wikidata_id": "Q82085"
+  },
+  {
+    "tmdb_id": 66193,
+    "name": "Chris Sanders",
+    "gender": "male",
+    "wikidata_id": "Q201641"
+  },
+  {
+    "tmdb_id": 67484,
+    "name": "Ashley Miller",
+    "gender": "male",
+    "wikidata_id": "Q4805527"
+  },
+  {
+    "tmdb_id": 67485,
+    "name": "Zack Stentz",
+    "gender": "male",
+    "wikidata_id": "Q7475875"
+  },
+  {
+    "tmdb_id": 67802,
+    "name": "Rick Jaffa",
+    "gender": "male",
+    "wikidata_id": "Q17372908"
+  },
+  {
+    "tmdb_id": 67803,
+    "name": "Amanda Silver",
+    "gender": "female",
+    "wikidata_id": "Q15069865"
+  },
+  {
+    "tmdb_id": 68763,
+    "name": "Dean Winters",
+    "gender": "male",
+    "wikidata_id": "Q515415"
+  },
+  {
+    "tmdb_id": 68812,
+    "name": "Ed Asner",
+    "gender": "male",
+    "wikidata_id": "Q154421"
+  },
+  {
+    "tmdb_id": 69122,
+    "name": "Heather Graham",
+    "gender": "female",
+    "wikidata_id": "Q224026"
+  },
+  {
+    "tmdb_id": 69415,
+    "name": "Ernie Sabella",
+    "gender": "male",
+    "wikidata_id": "Q451833"
+  },
+  {
+    "tmdb_id": 69899,
+    "name": "Zachary Levi",
+    "gender": "male",
+    "wikidata_id": "Q139638"
+  },
+  {
+    "tmdb_id": 71132,
+    "name": "Barry Johnson",
+    "gender": "male",
+    "wikidata_id": "Q28860624"
+  },
+  {
+    "tmdb_id": 71189,
+    "name": "Cobie Smulders",
+    "gender": "female",
+    "wikidata_id": "Q200566"
+  },
+  {
+    "tmdb_id": 71580,
+    "name": "Benedict Cumberbatch",
+    "gender": "male",
+    "wikidata_id": "Q244674"
+  },
+  {
+    "tmdb_id": 71586,
+    "name": "Alfie Allen",
+    "gender": "male",
+    "wikidata_id": "Q552026"
+  },
+  {
+    "tmdb_id": 72095,
+    "name": "Lee Pace",
+    "gender": "male",
+    "wikidata_id": "Q355168"
+  },
+  {
+    "tmdb_id": 72129,
+    "name": "Jennifer Lawrence",
+    "gender": "female",
+    "wikidata_id": "Q189490"
+  },
+  {
+    "tmdb_id": 72466,
+    "name": "Colin Farrell",
+    "gender": "male",
+    "wikidata_id": "Q172035"
+  },
+  {
+    "tmdb_id": 72754,
+    "name": "Elissa Knight",
+    "gender": "female",
+    "wikidata_id": "Q3723336"
+  },
+  {
+    "tmdb_id": 72873,
+    "name": "Michael Stuhlbarg",
+    "gender": "male",
+    "wikidata_id": "Q438445"
+  },
+  {
+    "tmdb_id": 73421,
+    "name": "Joaquin Phoenix",
+    "gender": "male",
+    "wikidata_id": "Q185140"
+  },
+  {
+    "tmdb_id": 73457,
+    "name": "Chris Pratt",
+    "gender": "male",
+    "wikidata_id": "Q503706"
+  },
+  {
+    "tmdb_id": 73968,
+    "name": "Henry Cavill",
+    "gender": "male",
+    "wikidata_id": "Q295498"
+  },
+  {
+    "tmdb_id": 74242,
+    "name": "Shea Whigham",
+    "gender": "male",
+    "wikidata_id": "Q3959303"
+  },
+  {
+    "tmdb_id": 74298,
+    "name": "Francis Glebas",
+    "gender": "male",
+    "wikidata_id": "Q5481077"
+  },
+  {
+    "tmdb_id": 74343,
+    "name": "Matthew Aldrich",
+    "gender": "male",
+    "wikidata_id": "Q113414202"
+  },
+  {
+    "tmdb_id": 74541,
+    "name": "Corey Stoll",
+    "gender": "male",
+    "wikidata_id": "Q26231"
+  },
+  {
+    "tmdb_id": 74568,
+    "name": "Chris Hemsworth",
+    "gender": "male",
+    "wikidata_id": "Q54314"
+  },
+  {
+    "tmdb_id": 76547,
+    "name": "Aksel Hennie",
+    "gender": "male",
+    "wikidata_id": "Q421471"
+  },
+  {
+    "tmdb_id": 76595,
+    "name": "Byron Howard",
+    "gender": "male",
+    "wikidata_id": "Q1018606"
+  },
+  {
+    "tmdb_id": 76793,
+    "name": "Irrfan Khan",
+    "gender": "male",
+    "wikidata_id": "Q360927"
+  },
+  {
+    "tmdb_id": 77069,
+    "name": "Lenny Kravitz",
+    "gender": "male",
+    "wikidata_id": "Q180224"
+  },
+  {
+    "tmdb_id": 77795,
+    "name": "Katherine Waterston",
+    "gender": "female",
+    "wikidata_id": "Q15222780"
+  },
+  {
+    "tmdb_id": 77965,
+    "name": "Morten Tyldum",
+    "gender": "male",
+    "wikidata_id": "Q3425142"
+  },
+  {
+    "tmdb_id": 78062,
+    "name": "Aml Ameen",
+    "gender": "male",
+    "wikidata_id": "Q4747043"
+  },
+  {
+    "tmdb_id": 78110,
+    "name": "Scott Adkins",
+    "gender": "male",
+    "wikidata_id": "Q28310"
+  },
+  {
+    "tmdb_id": 78317,
+    "name": "Bob Bergen",
+    "gender": "male",
+    "wikidata_id": "Q773512"
+  },
+  {
+    "tmdb_id": 78423,
+    "name": "Omar Sy",
+    "gender": "male",
+    "wikidata_id": "Q357387"
+  },
+  {
+    "tmdb_id": 78452,
+    "name": "Gina Carano",
+    "gender": "female",
+    "wikidata_id": "Q233017"
+  },
+  {
+    "tmdb_id": 78729,
+    "name": "Nathan Lane",
+    "gender": "male",
+    "wikidata_id": "Q491264"
+  },
+  {
+    "tmdb_id": 79207,
+    "name": "Mark Fergus",
+    "gender": "male",
+    "wikidata_id": "Q615343"
+  },
+  {
+    "tmdb_id": 79209,
+    "name": "Hawk Ostby",
+    "gender": "male",
+    "wikidata_id": "Q3128755"
+  },
+  {
+    "tmdb_id": 80112,
+    "name": "Sylvester McCoy",
+    "gender": "male",
+    "wikidata_id": "Q455551"
+  },
+  {
+    "tmdb_id": 80507,
+    "name": "Stefan Kapičić",
+    "gender": "male",
+    "wikidata_id": "Q1262154"
+  },
+  {
+    "tmdb_id": 80602,
+    "name": "Tyler Perry",
+    "gender": "male",
+    "wikidata_id": "Q686301"
+  },
+  {
+    "tmdb_id": 80676,
+    "name": "Jordan Nagai",
+    "gender": "male",
+    "wikidata_id": "Q4259780"
+  },
+  {
+    "tmdb_id": 80757,
+    "name": "Mike Tyson",
+    "gender": "male",
+    "wikidata_id": "Q79031"
+  },
+  {
+    "tmdb_id": 81685,
+    "name": "Frank Grillo",
+    "gender": "male",
+    "wikidata_id": "Q918616"
+  },
+  {
+    "tmdb_id": 82104,
+    "name": "Danai Gurira",
+    "gender": "female",
+    "wikidata_id": "Q636653"
+  },
+  {
+    "tmdb_id": 83002,
+    "name": "Jessica Chastain",
+    "gender": "female",
+    "wikidata_id": "Q229313"
+  },
+  {
+    "tmdb_id": 83585,
+    "name": "Sasha Barrese",
+    "gender": "female",
+    "wikidata_id": "Q290370"
+  },
+  {
+    "tmdb_id": 83586,
+    "name": "Ken Jeong",
+    "gender": "male",
+    "wikidata_id": "Q440910"
+  },
+  {
+    "tmdb_id": 83854,
+    "name": "David Dastmalchian",
+    "gender": "male",
+    "wikidata_id": "Q16203767"
+  },
+  {
+    "tmdb_id": 84247,
+    "name": "Emily VanCamp",
+    "gender": "female",
+    "wikidata_id": "Q233216"
+  },
+  {
+    "tmdb_id": 84425,
+    "name": "Éric Toledano",
+    "gender": "male",
+    "wikidata_id": "Q2778106"
+  },
+  {
+    "tmdb_id": 84426,
+    "name": "Olivier Nakache",
+    "gender": "male",
+    "wikidata_id": "Q74428"
+  },
+  {
+    "tmdb_id": 84430,
+    "name": "Joséphine de Meaux",
+    "gender": "female",
+    "wikidata_id": "Q511485"
+  },
+  {
+    "tmdb_id": 84490,
+    "name": "David Kaye",
+    "gender": "male",
+    "wikidata_id": "Q3018199"
+  },
+  {
+    "tmdb_id": 84491,
+    "name": "Elie Docter",
+    "gender": "female",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 84492,
+    "name": "Jeremy Leary",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 84496,
+    "name": "Josh Cooley",
+    "gender": "male",
+    "wikidata_id": "Q22073999"
+  },
+  {
+    "tmdb_id": 85718,
+    "name": "Allen Leech",
+    "gender": "male",
+    "wikidata_id": "Q2152459"
+  },
+  {
+    "tmdb_id": 86498,
+    "name": "Gabriel Iglesias",
+    "gender": "male",
+    "wikidata_id": "Q2738010"
+  },
+  {
+    "tmdb_id": 87173,
+    "name": "Craig Kyle",
+    "gender": "male",
+    "wikidata_id": "Q5181136"
+  },
+  {
+    "tmdb_id": 87257,
+    "name": "Cary Joji Fukunaga",
+    "gender": "male",
+    "wikidata_id": "Q512103"
+  },
+  {
+    "tmdb_id": 87742,
+    "name": "Marc Webb",
+    "gender": "male",
+    "wikidata_id": "Q357998"
+  },
+  {
+    "tmdb_id": 88995,
+    "name": "Adrianne Palicki",
+    "gender": "female",
+    "wikidata_id": "Q262278"
+  },
+  {
+    "tmdb_id": 90633,
+    "name": "Gal Gadot",
+    "gender": "female",
+    "wikidata_id": "Q185654"
+  },
+  {
+    "tmdb_id": 91269,
+    "name": "Paul Wernick",
+    "gender": "male",
+    "wikidata_id": "Q7154302"
+  },
+  {
+    "tmdb_id": 91606,
+    "name": "Tom Hiddleston",
+    "gender": "male",
+    "wikidata_id": "Q295803"
+  },
+  {
+    "tmdb_id": 92119,
+    "name": "Larry Brandenburg",
+    "gender": "male",
+    "wikidata_id": "Q3827125"
+  },
+  {
+    "tmdb_id": 92404,
+    "name": "Joel Kinnaman",
+    "gender": "male",
+    "wikidata_id": "Q28262"
+  },
+  {
+    "tmdb_id": 93210,
+    "name": "Domhnall Gleeson",
+    "gender": "male",
+    "wikidata_id": "Q456047"
+  },
+  {
+    "tmdb_id": 93491,
+    "name": "Will Poulter",
+    "gender": "male",
+    "wikidata_id": "Q1319882"
+  },
+  {
+    "tmdb_id": 95047,
+    "name": "Graham McTavish",
+    "gender": "male",
+    "wikidata_id": "Q609464"
+  },
+  {
+    "tmdb_id": 95697,
+    "name": "Dileep Rao",
+    "gender": "male",
+    "wikidata_id": "Q1225469"
+  },
+  {
+    "tmdb_id": 96066,
+    "name": "Liam Hemsworth",
+    "gender": "male",
+    "wikidata_id": "Q32045"
+  },
+  {
+    "tmdb_id": 96841,
+    "name": "Matthew Lewis",
+    "gender": "male",
+    "wikidata_id": "Q111230"
+  },
+  {
+    "tmdb_id": 98522,
+    "name": "Riley Keough",
+    "gender": "female",
+    "wikidata_id": "Q254947"
+  },
+  {
+    "tmdb_id": 101814,
+    "name": "Christopher Ford",
+    "gender": "male",
+    "wikidata_id": "Q26268901"
+  },
+  {
+    "tmdb_id": 103545,
+    "name": "Sebastian Arcelus",
+    "gender": "male",
+    "wikidata_id": "Q7442359"
+  },
+  {
+    "tmdb_id": 105643,
+    "name": "Jay Oliva",
+    "gender": "male",
+    "wikidata_id": "Q11866244"
+  },
+  {
+    "tmdb_id": 109542,
+    "name": "Christopher L. Yost",
+    "gender": "male",
+    "wikidata_id": "Q5113482"
+  },
+  {
+    "tmdb_id": 113461,
+    "name": "John Legend",
+    "gender": "male",
+    "wikidata_id": "Q44857"
+  },
+  {
+    "tmdb_id": 115033,
+    "name": "Eric Heisserer",
+    "gender": "male",
+    "wikidata_id": "Q5386707"
+  },
+  {
+    "tmdb_id": 115150,
+    "name": "Kaya Scodelario",
+    "gender": "female",
+    "wikidata_id": "Q229651"
+  },
+  {
+    "tmdb_id": 115290,
+    "name": "Lee Sun-kyun",
+    "gender": "male",
+    "wikidata_id": "Q489681"
+  },
+  {
+    "tmdb_id": 116898,
+    "name": "Blair Slater",
+    "gender": "male",
+    "wikidata_id": "Q42308094"
+  },
+  {
+    "tmdb_id": 117428,
+    "name": "Duane Howard",
+    "gender": "male",
+    "wikidata_id": "Q22277625"
+  },
+  {
+    "tmdb_id": 119589,
+    "name": "Donald Glover",
+    "gender": "male",
+    "wikidata_id": "Q1239933"
+  },
+  {
+    "tmdb_id": 121718,
+    "name": "Bill Camp",
+    "gender": "male",
+    "wikidata_id": "Q3639959"
+  },
+  {
+    "tmdb_id": 121953,
+    "name": "Stephanie Szostak",
+    "gender": "female",
+    "wikidata_id": "Q45827"
+  },
+  {
+    "tmdb_id": 122750,
+    "name": "Leslie Uggams",
+    "gender": "female",
+    "wikidata_id": "Q534925"
+  },
+  {
+    "tmdb_id": 125167,
+    "name": "Mindy Kaling",
+    "gender": "female",
+    "wikidata_id": "Q539917"
+  },
+  {
+    "tmdb_id": 126638,
+    "name": "Mark Andrews",
+    "gender": "male",
+    "wikidata_id": "Q1408804"
+  },
+  {
+    "tmdb_id": 131680,
+    "name": "Chris Terrio",
+    "gender": "male",
+    "wikidata_id": "Q3208159"
+  },
+  {
+    "tmdb_id": 131947,
+    "name": "Jason Fuchs",
+    "gender": "male",
+    "wikidata_id": "Q1683907"
+  },
+  {
+    "tmdb_id": 132157,
+    "name": "Ezra Miller",
+    "gender": "non-binary",
+    "wikidata_id": "Q508049"
+  },
+  {
+    "tmdb_id": 135651,
+    "name": "Michael B. Jordan",
+    "gender": "male",
+    "wikidata_id": "Q3308007"
+  },
+  {
+    "tmdb_id": 135993,
+    "name": "Frank Schorpion",
+    "gender": "male",
+    "wikidata_id": "Q3082790"
+  },
+  {
+    "tmdb_id": 136495,
+    "name": "Damien Chazelle",
+    "gender": "male",
+    "wikidata_id": "Q18350026"
+  },
+  {
+    "tmdb_id": 137427,
+    "name": "Denis Villeneuve",
+    "gender": "male",
+    "wikidata_id": "Q548823"
+  },
+  {
+    "tmdb_id": 137905,
+    "name": "Bill Skarsgård",
+    "gender": "male",
+    "wikidata_id": "Q862460"
+  },
+  {
+    "tmdb_id": 139549,
+    "name": "Rory Kinnear",
+    "gender": "male",
+    "wikidata_id": "Q1320782"
+  },
+  {
+    "tmdb_id": 139820,
+    "name": "Pom Klementieff",
+    "gender": "female",
+    "wikidata_id": "Q3395911"
+  },
+  {
+    "tmdb_id": 140367,
+    "name": "Evanna Lynch",
+    "gender": "female",
+    "wikidata_id": "Q211730"
+  },
+  {
+    "tmdb_id": 145170,
+    "name": "Dan Abnett",
+    "gender": "male",
+    "wikidata_id": "Q720317"
+  },
+  {
+    "tmdb_id": 152566,
+    "name": "Dean O'Gorman",
+    "gender": "male",
+    "wikidata_id": "Q328618"
+  },
+  {
+    "tmdb_id": 154004,
+    "name": "Renée Victor",
+    "gender": "female",
+    "wikidata_id": "Q7313853"
+  },
+  {
+    "tmdb_id": 155531,
+    "name": "Joe Cornish",
+    "gender": "male",
+    "wikidata_id": "Q2070525"
+  },
+  {
+    "tmdb_id": 165787,
+    "name": "Rich Moore",
+    "gender": "male",
+    "wikidata_id": "Q2499079"
+  },
+  {
+    "tmdb_id": 167295,
+    "name": "John Cygan",
+    "gender": "male",
+    "wikidata_id": "Q2639476"
+  },
+  {
+    "tmdb_id": 168877,
+    "name": "Finn Wittrock",
+    "gender": "male",
+    "wikidata_id": "Q5450687"
+  },
+  {
+    "tmdb_id": 169200,
+    "name": "Phyllis Smith",
+    "gender": "female",
+    "wikidata_id": "Q508280"
+  },
+  {
+    "tmdb_id": 172069,
+    "name": "Chadwick Boseman",
+    "gender": "male",
+    "wikidata_id": "Q5066520"
+  },
+  {
+    "tmdb_id": 173810,
+    "name": "Sayed Badreya",
+    "gender": "male",
+    "wikidata_id": "Q1429065"
+  },
+  {
+    "tmdb_id": 178667,
+    "name": "Herbert Siguenza",
+    "gender": "male",
+    "wikidata_id": "Q42847022"
+  },
+  {
+    "tmdb_id": 187857,
+    "name": "Toby Leonard Moore",
+    "gender": "male",
+    "wikidata_id": "Q20669310"
+  },
+  {
+    "tmdb_id": 189111,
+    "name": "Suzanne Collins",
+    "gender": "female",
+    "wikidata_id": "Q228624"
+  },
+  {
+    "tmdb_id": 191937,
+    "name": "Michael Green",
+    "gender": "male",
+    "wikidata_id": "Q6830765"
+  },
+  {
+    "tmdb_id": 196502,
+    "name": "Paula Poundstone",
+    "gender": "female",
+    "wikidata_id": "Q3372564"
+  },
+  {
+    "tmdb_id": 198034,
+    "name": "Bill Finger",
+    "gender": "male",
+    "wikidata_id": "Q464282"
+  },
+  {
+    "tmdb_id": 198150,
+    "name": "Ike Barinholtz",
+    "gender": "male",
+    "wikidata_id": "Q739062"
+  },
+  {
+    "tmdb_id": 202109,
+    "name": "Alexander Woo",
+    "gender": "male",
+    "wikidata_id": "Q135222242"
+  },
+  {
+    "tmdb_id": 204997,
+    "name": "Hanna Hall",
+    "gender": "female",
+    "wikidata_id": "Q14446"
+  },
+  {
+    "tmdb_id": 206919,
+    "name": "Daniel Kaluuya",
+    "gender": "male",
+    "wikidata_id": "Q510970"
+  },
+  {
+    "tmdb_id": 207558,
+    "name": "Aidan Turner",
+    "gender": "male",
+    "wikidata_id": "Q403905"
+  },
+  {
+    "tmdb_id": 213001,
+    "name": "Jenny Slate",
+    "gender": "female",
+    "wikidata_id": "Q744166"
+  },
+  {
+    "tmdb_id": 213394,
+    "name": "Matthew Beard",
+    "gender": "male",
+    "wikidata_id": "Q511475"
+  },
+  {
+    "tmdb_id": 215887,
+    "name": "Randal Reeder",
+    "gender": "male",
+    "wikidata_id": "Q7291478"
+  },
+  {
+    "tmdb_id": 219708,
+    "name": "Audrey Fleurot",
+    "gender": "female",
+    "wikidata_id": "Q457089"
+  },
+  {
+    "tmdb_id": 221850,
+    "name": "Graham Moore",
+    "gender": "male",
+    "wikidata_id": "Q15429387"
+  },
+  {
+    "tmdb_id": 224181,
+    "name": "Jai Courtney",
+    "gender": "male",
+    "wikidata_id": "Q604849"
+  },
+  {
+    "tmdb_id": 225411,
+    "name": "Mark O'Brien",
+    "gender": "male",
+    "wikidata_id": "Q15867224"
+  },
+  {
+    "tmdb_id": 225730,
+    "name": "Ryunosuke Kamiki",
+    "gender": "male",
+    "wikidata_id": "Q1041546"
+  },
+  {
+    "tmdb_id": 225977,
+    "name": "Ted Mathot",
+    "gender": "male",
+    "wikidata_id": "Q107494378"
+  },
+  {
+    "tmdb_id": 231547,
+    "name": "Chris Zylka",
+    "gender": "male",
+    "wikidata_id": "Q507888"
+  },
+  {
+    "tmdb_id": 234352,
+    "name": "Margot Robbie",
+    "gender": "female",
+    "wikidata_id": "Q1924847"
+  },
+  {
+    "tmdb_id": 234924,
+    "name": "Jessie Cave",
+    "gender": "female",
+    "wikidata_id": "Q233439"
+  },
+  {
+    "tmdb_id": 236048,
+    "name": "Rosie Huntington-Whiteley",
+    "gender": "female",
+    "wikidata_id": "Q212006"
+  },
+  {
+    "tmdb_id": 236695,
+    "name": "John Boyega",
+    "gender": "male",
+    "wikidata_id": "Q1699385"
+  },
+  {
+    "tmdb_id": 240171,
+    "name": "Gordon Liu Chia-hui",
+    "gender": "male",
+    "wikidata_id": "Q1071583"
+  },
+  {
+    "tmdb_id": 291263,
+    "name": "Jordan Peele",
+    "gender": "male",
+    "wikidata_id": "Q3371986"
+  },
+  {
+    "tmdb_id": 467645,
+    "name": "Boyd Holbrook",
+    "gender": "male",
+    "wikidata_id": "Q611096"
+  },
+  {
+    "tmdb_id": 505710,
+    "name": "Zendaya",
+    "gender": "female",
+    "wikidata_id": "Q189489"
+  },
+  {
+    "tmdb_id": 512316,
+    "name": "Jacob Latimore",
+    "gender": "male",
+    "wikidata_id": "Q3076630"
+  },
+  {
+    "tmdb_id": 527393,
+    "name": "Dylan O'Brien",
+    "gender": "male",
+    "wikidata_id": "Q714458"
+  },
+  {
+    "tmdb_id": 543261,
+    "name": "Karen Gillan",
+    "gender": "female",
+    "wikidata_id": "Q231237"
+  },
+  {
+    "tmdb_id": 543505,
+    "name": "Jake Johnson",
+    "gender": "male",
+    "wikidata_id": "Q171525"
+  },
+  {
+    "tmdb_id": 543530,
+    "name": "Dave Bautista",
+    "gender": "male",
+    "wikidata_id": "Q44158"
+  },
+  {
+    "tmdb_id": 545087,
+    "name": "Jaime Camil",
+    "gender": "male",
+    "wikidata_id": "Q1278135"
+  },
+  {
+    "tmdb_id": 550843,
+    "name": "Elizabeth Olsen",
+    "gender": "female",
+    "wikidata_id": "Q234644"
+  },
+  {
+    "tmdb_id": 554423,
+    "name": "Koba Hayashi",
+    "gender": "male",
+    "wikidata_id": "Q11275803"
+  },
+  {
+    "tmdb_id": 556435,
+    "name": "Cho Yeo-jeong",
+    "gender": "female",
+    "wikidata_id": "Q626347"
+  },
+  {
+    "tmdb_id": 564940,
+    "name": "Jon Spaihts",
+    "gender": "male",
+    "wikidata_id": "Q6271612"
+  },
+  {
+    "tmdb_id": 567562,
+    "name": "Phil Johnston",
+    "gender": "male",
+    "wikidata_id": "Q21411187"
+  },
+  {
+    "tmdb_id": 572541,
+    "name": "Caleb Landry Jones",
+    "gender": "male",
+    "wikidata_id": "Q920607"
+  },
+  {
+    "tmdb_id": 579281,
+    "name": "Eric Pearson",
+    "gender": "male",
+    "wikidata_id": "Q42244196"
+  },
+  {
+    "tmdb_id": 581728,
+    "name": "Cyril Mendy",
+    "gender": "male",
+    "wikidata_id": "Q3009038"
+  },
+  {
+    "tmdb_id": 851784,
+    "name": "Mackenzie Foy",
+    "gender": "female",
+    "wikidata_id": "Q94913"
+  },
+  {
+    "tmdb_id": 928106,
+    "name": "C. Robert Cargill",
+    "gender": "male",
+    "wikidata_id": "Q16201865"
+  },
+  {
+    "tmdb_id": 928532,
+    "name": "Josh Pence",
+    "gender": "male",
+    "wikidata_id": "Q967833"
+  },
+  {
+    "tmdb_id": 930567,
+    "name": "Enrico Casarosa",
+    "gender": "male",
+    "wikidata_id": "Q1343730"
+  },
+  {
+    "tmdb_id": 930707,
+    "name": "Colin Trevorrow",
+    "gender": "male",
+    "wikidata_id": "Q5145625"
+  },
+  {
+    "tmdb_id": 934844,
+    "name": "Rob Liefeld",
+    "gender": "male",
+    "wikidata_id": "Q2061990"
+  },
+  {
+    "tmdb_id": 948199,
+    "name": "Jordan Belfort",
+    "gender": "male",
+    "wikidata_id": "Q3183674"
+  },
+  {
+    "tmdb_id": 952327,
+    "name": "Larry Leker",
+    "gender": "male",
+    "wikidata_id": "Q28854818"
+  },
+  {
+    "tmdb_id": 957663,
+    "name": "Thom Enriquez",
+    "gender": "male",
+    "wikidata_id": "Q28810938"
+  },
+  {
+    "tmdb_id": 958055,
+    "name": "Jason Katz",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 958088,
+    "name": "Jørgen Klubien",
+    "gender": "male",
+    "wikidata_id": "Q12320808"
+  },
+  {
+    "tmdb_id": 958881,
+    "name": "Robert Lence",
+    "gender": "male",
+    "wikidata_id": "Q28824042"
+  },
+  {
+    "tmdb_id": 968977,
+    "name": "Omer Barnea",
+    "gender": "male",
+    "wikidata_id": "Q6649919"
+  },
+  {
+    "tmdb_id": 998225,
+    "name": "Alison Sudol",
+    "gender": "female",
+    "wikidata_id": "Q240830"
+  },
+  {
+    "tmdb_id": 1014468,
+    "name": "Mark Kausler",
+    "gender": "male",
+    "wikidata_id": "Q28846433"
+  },
+  {
+    "tmdb_id": 1018947,
+    "name": "Maximiliano Hernández",
+    "gender": "male",
+    "wikidata_id": "Q15834608"
+  },
+  {
+    "tmdb_id": 1020013,
+    "name": "Derek Connolly",
+    "gender": "male",
+    "wikidata_id": "Q5261887"
+  },
+  {
+    "tmdb_id": 1023139,
+    "name": "Adam Driver",
+    "gender": "male",
+    "wikidata_id": "Q4678990"
+  },
+  {
+    "tmdb_id": 1027146,
+    "name": "Nico Lathouris",
+    "gender": "male",
+    "wikidata_id": "Q7028802"
+  },
+  {
+    "tmdb_id": 1031923,
+    "name": "Philippe Pozzo di Borgo",
+    "gender": "male",
+    "wikidata_id": "Q3380569"
+  },
+  {
+    "tmdb_id": 1033844,
+    "name": "Tom Ellery",
+    "gender": "male",
+    "wikidata_id": "Q22246193"
+  },
+  {
+    "tmdb_id": 1036196,
+    "name": "Dexter Darden",
+    "gender": "male",
+    "wikidata_id": "Q18149105"
+  },
+  {
+    "tmdb_id": 1036288,
+    "name": "Abbey Lee",
+    "gender": "female",
+    "wikidata_id": "Q479451"
+  },
+  {
+    "tmdb_id": 1047649,
+    "name": "Ed Skrein",
+    "gender": "male",
+    "wikidata_id": "Q5335413"
+  },
+  {
+    "tmdb_id": 1056053,
+    "name": "Josh Helman",
+    "gender": "male",
+    "wikidata_id": "Q5799862"
+  },
+  {
+    "tmdb_id": 1056121,
+    "name": "Ryan Coogler",
+    "gender": "male",
+    "wikidata_id": "Q7383978"
+  },
+  {
+    "tmdb_id": 1067187,
+    "name": "David Steen",
+    "gender": "male",
+    "wikidata_id": "Q5240051"
+  },
+  {
+    "tmdb_id": 1070721,
+    "name": "Zara Phythian",
+    "gender": "female",
+    "wikidata_id": "Q27624417"
+  },
+  {
+    "tmdb_id": 1076800,
+    "name": "Derek Kolstad",
+    "gender": "male",
+    "wikidata_id": "Q30136697"
+  },
+  {
+    "tmdb_id": 1083010,
+    "name": "Letitia Wright",
+    "gender": "female",
+    "wikidata_id": "Q27489535"
+  },
+  {
+    "tmdb_id": 1083425,
+    "name": "Kevin Harkey",
+    "gender": "male",
+    "wikidata_id": "Q28753838"
+  },
+  {
+    "tmdb_id": 1108907,
+    "name": "Nick Robinson",
+    "gender": "male",
+    "wikidata_id": "Q2985242"
+  },
+  {
+    "tmdb_id": 1109702,
+    "name": "Karan Soni",
+    "gender": "male",
+    "wikidata_id": "Q22815258"
+  },
+  {
+    "tmdb_id": 1113116,
+    "name": "Andy Muschietti",
+    "gender": "male",
+    "wikidata_id": "Q6385039"
+  },
+  {
+    "tmdb_id": 1116442,
+    "name": "John Morris",
+    "gender": "male",
+    "wikidata_id": "Q3048680"
+  },
+  {
+    "tmdb_id": 1117716,
+    "name": "Enfys Dickinson",
+    "gender": "female",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1120694,
+    "name": "Jennifer Lee",
+    "gender": "female",
+    "wikidata_id": "Q5929198"
+  },
+  {
+    "tmdb_id": 1122954,
+    "name": "Brian Larsen",
+    "gender": "male",
+    "wikidata_id": "Q114919220"
+  },
+  {
+    "tmdb_id": 1131069,
+    "name": "Jake Sim",
+    "gender": "male",
+    "wikidata_id": "Q55137435"
+  },
+  {
+    "tmdb_id": 1133063,
+    "name": "Dana Gourrier",
+    "gender": "female",
+    "wikidata_id": "Q23010323"
+  },
+  {
+    "tmdb_id": 1136406,
+    "name": "Tom Holland",
+    "gender": "male",
+    "wikidata_id": "Q2023710"
+  },
+  {
+    "tmdb_id": 1139349,
+    "name": "Julian Dennison",
+    "gender": "male",
+    "wikidata_id": "Q24189388"
+  },
+  {
+    "tmdb_id": 1148455,
+    "name": "Wyatt Oleff",
+    "gender": "male",
+    "wikidata_id": "Q26703281"
+  },
+  {
+    "tmdb_id": 1151834,
+    "name": "Joe Robert Cole",
+    "gender": "male",
+    "wikidata_id": "Q23780935"
+  },
+  {
+    "tmdb_id": 1171123,
+    "name": "Nicole Perlman",
+    "gender": "female",
+    "wikidata_id": "Q19665855"
+  },
+  {
+    "tmdb_id": 1171950,
+    "name": "Madeline Sharafian",
+    "gender": "female",
+    "wikidata_id": "Q106595662"
+  },
+  {
+    "tmdb_id": 1179066,
+    "name": "Wes Ball",
+    "gender": "male",
+    "wikidata_id": "Q18148710"
+  },
+  {
+    "tmdb_id": 1193391,
+    "name": "Anthony Gonzalez",
+    "gender": "male",
+    "wikidata_id": "Q42720644"
+  },
+  {
+    "tmdb_id": 1194205,
+    "name": "Gillian Flynn",
+    "gender": "female",
+    "wikidata_id": "Q311755"
+  },
+  {
+    "tmdb_id": 1200864,
+    "name": "LaKeith Stanfield",
+    "gender": "male",
+    "wikidata_id": "Q16762370"
+  },
+  {
+    "tmdb_id": 1213170,
+    "name": "Allan Heinberg",
+    "gender": "male",
+    "wikidata_id": "Q2837716"
+  },
+  {
+    "tmdb_id": 1214800,
+    "name": "Lauren MacMullan",
+    "gender": "female",
+    "wikidata_id": "Q3181202"
+  },
+  {
+    "tmdb_id": 1219041,
+    "name": "Kevin O'Brien",
+    "gender": "male",
+    "wikidata_id": "Q6397119"
+  },
+  {
+    "tmdb_id": 1221085,
+    "name": "Jessica Sula",
+    "gender": "female",
+    "wikidata_id": "Q1058973"
+  },
+  {
+    "tmdb_id": 1222480,
+    "name": "Fabian Nicieza",
+    "gender": "male",
+    "wikidata_id": "Q1994601"
+  },
+  {
+    "tmdb_id": 1222494,
+    "name": "Walt Simonson",
+    "gender": "male",
+    "wikidata_id": "Q675791"
+  },
+  {
+    "tmdb_id": 1222509,
+    "name": "Keith Giffen",
+    "gender": "male",
+    "wikidata_id": "Q727703"
+  },
+  {
+    "tmdb_id": 1223634,
+    "name": "Nancy Kruse",
+    "gender": "female",
+    "wikidata_id": "Q3335585"
+  },
+  {
+    "tmdb_id": 1225953,
+    "name": "Sterling K. Brown",
+    "gender": "male",
+    "wikidata_id": "Q3295000"
+  },
+  {
+    "tmdb_id": 1227160,
+    "name": "Noah Oppenheim",
+    "gender": "male",
+    "wikidata_id": "Q7045439"
+  },
+  {
+    "tmdb_id": 1236448,
+    "name": "William Moulton Marston",
+    "gender": "male",
+    "wikidata_id": "Q1388010"
+  },
+  {
+    "tmdb_id": 1236458,
+    "name": "Ronnie del Carmen",
+    "gender": "male",
+    "wikidata_id": "Q7366035"
+  },
+  {
+    "tmdb_id": 1236679,
+    "name": "Jonathan Goldstein",
+    "gender": "male",
+    "wikidata_id": "Q6273224"
+  },
+  {
+    "tmdb_id": 1239407,
+    "name": "Drew Pearce",
+    "gender": "male",
+    "wikidata_id": "Q1984101"
+  },
+  {
+    "tmdb_id": 1246818,
+    "name": "Tom Sito",
+    "gender": "male",
+    "wikidata_id": "Q7817597"
+  },
+  {
+    "tmdb_id": 1246890,
+    "name": "Chris McKenna",
+    "gender": "male",
+    "wikidata_id": "Q5107425"
+  },
+  {
+    "tmdb_id": 1255540,
+    "name": "Allison Williams",
+    "gender": "female",
+    "wikidata_id": "Q4455554"
+  },
+  {
+    "tmdb_id": 1255881,
+    "name": "Choi Woo-shik",
+    "gender": "male",
+    "wikidata_id": "Q492701"
+  },
+  {
+    "tmdb_id": 1257087,
+    "name": "James Dashner",
+    "gender": "male",
+    "wikidata_id": "Q6132354"
+  },
+  {
+    "tmdb_id": 1257095,
+    "name": "Grant Pierce Myers",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1257144,
+    "name": "T.S. Nowlin",
+    "gender": "male",
+    "wikidata_id": "Q27965070"
+  },
+  {
+    "tmdb_id": 1267329,
+    "name": "Lupita Nyong'o",
+    "gender": "female",
+    "wikidata_id": "Q3840847"
+  },
+  {
+    "tmdb_id": 1269497,
+    "name": "Steve Montal",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1274508,
+    "name": "Jaeden Martell",
+    "gender": "male",
+    "wikidata_id": "Q19019158"
+  },
+  {
+    "tmdb_id": 1286328,
+    "name": "Haley Lu Richardson",
+    "gender": "female",
+    "wikidata_id": "Q16236978"
+  },
+  {
+    "tmdb_id": 1289968,
+    "name": "Cara Delevingne",
+    "gender": "female",
+    "wikidata_id": "Q1395624"
+  },
+  {
+    "tmdb_id": 1291350,
+    "name": "Tony Revolori",
+    "gender": "male",
+    "wikidata_id": "Q16237562"
+  },
+  {
+    "tmdb_id": 1291961,
+    "name": "Marcus Henderson",
+    "gender": "male",
+    "wikidata_id": "Q26721111"
+  },
+  {
+    "tmdb_id": 1292258,
+    "name": "Jack Kesy",
+    "gender": "male",
+    "wikidata_id": "Q30110185"
+  },
+  {
+    "tmdb_id": 1293994,
+    "name": "Jon Watts",
+    "gender": "male",
+    "wikidata_id": "Q18519749"
+  },
+  {
+    "tmdb_id": 1308445,
+    "name": "Carrie Coon",
+    "gender": "female",
+    "wikidata_id": "Q17317909"
+  },
+  {
+    "tmdb_id": 1310760,
+    "name": "Ki Hong Lee",
+    "gender": "male",
+    "wikidata_id": "Q18044568"
+  },
+  {
+    "tmdb_id": 1315036,
+    "name": "Daisy Ridley",
+    "gender": "female",
+    "wikidata_id": "Q16738674"
+  },
+  {
+    "tmdb_id": 1318201,
+    "name": "Jared Bush",
+    "gender": "male",
+    "wikidata_id": "Q20995253"
+  },
+  {
+    "tmdb_id": 1338249,
+    "name": "Gary Dauberman",
+    "gender": "male",
+    "wikidata_id": "Q23877023"
+  },
+  {
+    "tmdb_id": 1350918,
+    "name": "Erik Sommers",
+    "gender": "male",
+    "wikidata_id": "Q26268915"
+  },
+  {
+    "tmdb_id": 1352034,
+    "name": "Andy Lanning",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1352085,
+    "name": "Andy Weir",
+    "gender": "male",
+    "wikidata_id": "Q18590295"
+  },
+  {
+    "tmdb_id": 1356195,
+    "name": "Jerry Robinson",
+    "gender": "male",
+    "wikidata_id": "Q1339641"
+  },
+  {
+    "tmdb_id": 1360010,
+    "name": "Abby Ryder Fortson",
+    "gender": "female",
+    "wikidata_id": "Q20740858"
+  },
+  {
+    "tmdb_id": 1362119,
+    "name": "James Northcote",
+    "gender": "male",
+    "wikidata_id": "Q17198404"
+  },
+  {
+    "tmdb_id": 1371894,
+    "name": "Kaitlyn Dias",
+    "gender": "female",
+    "wikidata_id": "Q22004049"
+  },
+  {
+    "tmdb_id": 1372782,
+    "name": "Steve Englehart",
+    "gender": "male",
+    "wikidata_id": "Q964815"
+  },
+  {
+    "tmdb_id": 1374544,
+    "name": "Kim Dae-hwan",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1377670,
+    "name": "Glenn Fleshler",
+    "gender": "male",
+    "wikidata_id": "Q15965642"
+  },
+  {
+    "tmdb_id": 1389339,
+    "name": "Blake Cooper",
+    "gender": "male",
+    "wikidata_id": "Q18148980"
+  },
+  {
+    "tmdb_id": 1397778,
+    "name": "Anya Taylor-Joy",
+    "gender": "female",
+    "wikidata_id": "Q20882479"
+  },
+  {
+    "tmdb_id": 1401075,
+    "name": "Ed Gombert",
+    "gender": "male",
+    "wikidata_id": "Q28753820"
+  },
+  {
+    "tmdb_id": 1411815,
+    "name": "Salimata Kamate",
+    "gender": "female",
+    "wikidata_id": "Q111356489"
+  },
+  {
+    "tmdb_id": 1411817,
+    "name": "Absa Diatou Toure",
+    "gender": "female",
+    "wikidata_id": "Q116036024"
+  },
+  {
+    "tmdb_id": 1413939,
+    "name": "Lia Beldam",
+    "gender": "female",
+    "wikidata_id": "Q122782753"
+  },
+  {
+    "tmdb_id": 1416346,
+    "name": "Val Mayerik",
+    "gender": "male",
+    "wikidata_id": "Q7909115"
+  },
+  {
+    "tmdb_id": 1416396,
+    "name": "Leigh Gill",
+    "gender": "male",
+    "wikidata_id": "Q72759049"
+  },
+  {
+    "tmdb_id": 1418762,
+    "name": "Jung Zi-so",
+    "gender": "female",
+    "wikidata_id": "Q16177322"
+  },
+  {
+    "tmdb_id": 1427680,
+    "name": "Jessica Rothe",
+    "gender": "female",
+    "wikidata_id": "Q31833598"
+  },
+  {
+    "tmdb_id": 1442069,
+    "name": "Finn Wolfhard",
+    "gender": "male",
+    "wikidata_id": "Q26308335"
+  },
+  {
+    "tmdb_id": 1442583,
+    "name": "Park So-dam",
+    "gender": "female",
+    "wikidata_id": "Q18700040"
+  },
+  {
+    "tmdb_id": 1447307,
+    "name": "Josie Trinidad",
+    "gender": "female",
+    "wikidata_id": "Q24574567"
+  },
+  {
+    "tmdb_id": 1447357,
+    "name": "Rick Maki",
+    "gender": "male",
+    "wikidata_id": "Q28860625"
+  },
+  {
+    "tmdb_id": 1447932,
+    "name": "Winston Duke",
+    "gender": "male",
+    "wikidata_id": "Q27045579"
+  },
+  {
+    "tmdb_id": 1451299,
+    "name": "Matt Jones",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1454714,
+    "name": "Robert Koo",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1456906,
+    "name": "Justin Paul",
+    "gender": "male",
+    "wikidata_id": "Q6317989"
+  },
+  {
+    "tmdb_id": 1457025,
+    "name": "Meg LeFauve",
+    "gender": "female",
+    "wikidata_id": "Q19880918"
+  },
+  {
+    "tmdb_id": 1457238,
+    "name": "Sonoya Mizuno",
+    "gender": "female",
+    "wikidata_id": "Q19665276"
+  },
+  {
+    "tmdb_id": 1457910,
+    "name": "Simeon Wilkins",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1459473,
+    "name": "Steve Markowski",
+    "gender": "male",
+    "wikidata_id": "Q28806171"
+  },
+  {
+    "tmdb_id": 1461367,
+    "name": "Jeremy Spears",
+    "gender": "male",
+    "wikidata_id": "Q29001895"
+  },
+  {
+    "tmdb_id": 1461394,
+    "name": "Jason Hand",
+    "gender": "male",
+    "wikidata_id": "Q29000781"
+  },
+  {
+    "tmdb_id": 1462008,
+    "name": "Normand Lemay",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1464650,
+    "name": "Dafne Keen",
+    "gender": "female",
+    "wikidata_id": "Q27560621"
+  },
+  {
+    "tmdb_id": 1468313,
+    "name": "Brendan McCarthy",
+    "gender": "male",
+    "wikidata_id": "Q4960985"
+  },
+  {
+    "tmdb_id": 1481238,
+    "name": "Sophia Lillis",
+    "gender": "female",
+    "wikidata_id": "Q39048667"
+  },
+  {
+    "tmdb_id": 1486488,
+    "name": "Callie Hernandez",
+    "gender": "female",
+    "wikidata_id": "Q24444473"
+  },
+  {
+    "tmdb_id": 1488961,
+    "name": "Lil Rel Howery",
+    "gender": "male",
+    "wikidata_id": "Q21067271"
+  },
+  {
+    "tmdb_id": 1492293,
+    "name": "Stephen Dunlevy",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1492326,
+    "name": "Brianna Hildebrand",
+    "gender": "female",
+    "wikidata_id": "Q19956159"
+  },
+  {
+    "tmdb_id": 1504947,
+    "name": "Nicholas Hamilton",
+    "gender": "male",
+    "wikidata_id": "Q26422949"
+  },
+  {
+    "tmdb_id": 1522166,
+    "name": "Julia Scarlett Dan",
+    "gender": "female",
+    "wikidata_id": "Q68925175"
+  },
+  {
+    "tmdb_id": 1545693,
+    "name": "Zazie Beetz",
+    "gender": "female",
+    "wikidata_id": "Q26997611"
+  },
+  {
+    "tmdb_id": 1548070,
+    "name": "Michael Punke",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1554188,
+    "name": "Grace Dove",
+    "gender": "female",
+    "wikidata_id": "Q22247340"
+  },
+  {
+    "tmdb_id": 1559689,
+    "name": "Jeremy Ray Taylor",
+    "gender": "male",
+    "wikidata_id": "Q39739164"
+  },
+  {
+    "tmdb_id": 1560185,
+    "name": "Forrest Goodluck",
+    "gender": "male",
+    "wikidata_id": "Q22277817"
+  },
+  {
+    "tmdb_id": 1565455,
+    "name": "Andrea Datzman",
+    "gender": "female",
+    "wikidata_id": "Q493728"
+  },
+  {
+    "tmdb_id": 1565465,
+    "name": "Tony Maki",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1572354,
+    "name": "Lee Jung-eun",
+    "gender": "female",
+    "wikidata_id": "Q21710318"
+  },
+  {
+    "tmdb_id": 1583695,
+    "name": "George Christy",
+    "gender": "male",
+    "wikidata_id": "Q98380585"
+  },
+  {
+    "tmdb_id": 1606394,
+    "name": "Laura Harrier",
+    "gender": "female",
+    "wikidata_id": "Q23894602"
+  },
+  {
+    "tmdb_id": 1624187,
+    "name": "Vladimir Kooperman",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1625271,
+    "name": "Chase Palmer",
+    "gender": "male",
+    "wikidata_id": "Q39356907"
+  },
+  {
+    "tmdb_id": 1643043,
+    "name": "Chosen Jacobs",
+    "gender": "male",
+    "wikidata_id": "Q29452504"
+  },
+  {
+    "tmdb_id": 1646444,
+    "name": "Abigail Pniowsky",
+    "gender": "female",
+    "wikidata_id": "Q63813859"
+  },
+  {
+    "tmdb_id": 1646448,
+    "name": "Jadyn Malone",
+    "gender": "female",
+    "wikidata_id": "Q68925453"
+  },
+  {
+    "tmdb_id": 1646469,
+    "name": "Ted Chiang",
+    "gender": "male",
+    "wikidata_id": "Q503095"
+  },
+  {
+    "tmdb_id": 1649152,
+    "name": "Jacob Batalon",
+    "gender": "male",
+    "wikidata_id": "Q26213909"
+  },
+  {
+    "tmdb_id": 1653447,
+    "name": "Andrew Gaskill",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1657685,
+    "name": "Izzie Coffey",
+    "gender": "female",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1660452,
+    "name": "Betty Gabriel",
+    "gender": "female",
+    "wikidata_id": "Q28812610"
+  },
+  {
+    "tmdb_id": 1678634,
+    "name": "Jeff Snow",
+    "gender": "male",
+    "wikidata_id": "Q28881525"
+  },
+  {
+    "tmdb_id": 1684652,
+    "name": "Adrian Molina",
+    "gender": "male",
+    "wikidata_id": "Q27975427"
+  },
+  {
+    "tmdb_id": 1694435,
+    "name": "Park Myung-hoon",
+    "gender": "male",
+    "wikidata_id": "Q24867395"
+  },
+  {
+    "tmdb_id": 1713975,
+    "name": "Jim Starlin",
+    "gender": "male",
+    "wikidata_id": "Q1376982"
+  },
+  {
+    "tmdb_id": 1719097,
+    "name": "Esther Pearl",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1739972,
+    "name": "Ukee Washington",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1742717,
+    "name": "Dallis Anderson",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1748978,
+    "name": "Andrew Hodges",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1768857,
+    "name": "Bill Mantlo",
+    "gender": "male",
+    "wikidata_id": "Q2323986"
+  },
+  {
+    "tmdb_id": 1774679,
+    "name": "Jack Dylan Grazer",
+    "gender": "male",
+    "wikidata_id": "Q26703280"
+  },
+  {
+    "tmdb_id": 1777376,
+    "name": "Benj Pasek",
+    "gender": "male",
+    "wikidata_id": "Q27660156"
+  },
+  {
+    "tmdb_id": 1781619,
+    "name": "Maxwell Brace IV",
+    "gender": "male",
+    "wikidata_id": "Q28039349"
+  },
+  {
+    "tmdb_id": 1823591,
+    "name": "Eugene Brave Rock",
+    "gender": "male",
+    "wikidata_id": "Q30068053"
+  },
+  {
+    "tmdb_id": 1839463,
+    "name": "Arthur Redcloud",
+    "gender": "male",
+    "wikidata_id": "Q23058836"
+  },
+  {
+    "tmdb_id": 1992727,
+    "name": "James S. Baker",
+    "gender": "male",
+    "wikidata_id": "Q99830980"
+  },
+  {
+    "tmdb_id": 1993493,
+    "name": "Matthew Luhn",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1994647,
+    "name": "Will Csaklos",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1994834,
+    "name": "Chris Hubbard",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1995178,
+    "name": "John Ripa",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 1995179,
+    "name": "Marc Smith",
+    "gender": "male",
+    "wikidata_id": "Q27926986"
+  },
+  {
+    "tmdb_id": 1995662,
+    "name": "Jenna Grigg Thomas",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 2000488,
+    "name": "Kesten Migdal",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 2004922,
+    "name": "Adam Bronstein",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 2005074,
+    "name": "Sabine Magdelena Koch",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 2131038,
+    "name": "Bill Presing",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 2143627,
+    "name": "Chris Katinas",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 2158882,
+    "name": "Jang Hye-jin",
+    "gender": "female",
+    "wikidata_id": "Q55733858"
+  },
+  {
+    "tmdb_id": 2216342,
+    "name": "Blake Tucker",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 2305958,
+    "name": "Jessica Coon",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 2306987,
+    "name": "Jung Hyeon-jun",
+    "gender": "male",
+    "wikidata_id": "Q85306794"
+  },
+  {
+    "tmdb_id": 2320121,
+    "name": "Han Jin-won",
+    "gender": "male",
+    "wikidata_id": "Q81911860"
+  },
+  {
+    "tmdb_id": 2375591,
+    "name": "Fawn Veerasunthorn",
+    "gender": "female",
+    "wikidata_id": "Q120931616"
+  },
+  {
+    "tmdb_id": 2498673,
+    "name": "Melaw Nakehk'o",
+    "gender": "female",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 2804733,
+    "name": "Benjamin Lane",
+    "gender": null,
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 3016888,
+    "name": "Steve Gan",
+    "gender": "male",
+    "wikidata_id": "Q22959197"
+  },
+  {
+    "tmdb_id": 3267928,
+    "name": "Kuk Harrell",
+    "gender": "male",
+    "wikidata_id": "Q1653721"
+  },
+  {
+    "tmdb_id": 3558240,
+    "name": "Lissa Treiman",
+    "gender": "female",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 3817610,
+    "name": "Rebecca Williams",
+    "gender": "female",
+    "wikidata_id": "Q26857959"
+  },
+  {
+    "tmdb_id": 3997537,
+    "name": "Will Jennings",
+    "gender": "male",
+    "wikidata_id": null
+  },
+  {
+    "tmdb_id": 4078461,
+    "name": "J. Garett Sheldrew",
+    "gender": "male",
+    "wikidata_id": null
+  }
+]

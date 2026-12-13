@@ -1,0 +1,205 @@
+12 | narrativeLocation | United Kingdom | 1
+12 | settingEnvironment | small town | 2
+22 | plotEvent | death of a loved one | 2
+22 | plotEvent | prison escape | 1
+24 | plotEvent | investigation | 1
+24 | timePeriod | early 20th century | 1
+98 | antagonistType | criminal organisation | 1
+98 | narrativeLocation | Paris | 1
+98 | plotEvent | prison escape | 2
+98 | protagonistOccupation | politician | 1
+98 | theme | social class | 1
+105 | plotEvent | murder | 1
+105 | protagonistAgeGroup | young adult | 2
+120 | plotEvent | con | 1
+120 | protagonistGoal | survival | 1
+121 | narrativeLocation | Japan | 2
+121 | protagonistGoal | love | 1
+122 | antagonistType | monster | 1
+122 | plotEvent | con | 1
+122 | plotEvent | terrorist attack | 1
+122 | protagonistOccupation | criminal | 1
+122 | theme | ambition | 1
+155 | plotEvent | con | 1
+272 | narrativeLocation | London | 1
+272 | narrativeLocation | Tokyo | 2
+272 | protagonistOccupation | politician | 1
+274 | protagonistOccupation | spy | 1
+278 | narrativeLocation | London | 1
+550 | plotEvent | investigation | 3
+550 | plotEvent | trial | 1
+550 | protagonistAgeGroup | young adult | 3
+557 | plotEvent | journey | 2
+557 | plotEvent | murder | 1
+557 | protagonistAgeGroup | young adult | 1
+557 | protagonistGoal | revenge | 1
+585 | protagonistAgeGroup | teenager | 1
+585 | protagonistOccupation | detective | 1
+597 | protagonistGoal | freedom | 1
+603 | plotEvent | investigation | 1
+603 | protagonistOccupation | student | 1
+603 | timePeriod | present day | 1
+671 | antagonistType | rival | 2
+671 | narrativeLocation | Japan | 2
+672 | narrativeLocation | Germany | 1
+672 | plotEvent | con | 2
+673 | narrativeLocation | Germany | 2
+673 | narrativeLocation | Japan | 2
+673 | plotEvent | terrorist attack | 3
+673 | protagonistGoal | freedom | 1
+674 | antagonistType | criminal organisation | 1
+674 | settingEnvironment | prison | 1
+675 | narrativeLocation | Germany | 1
+675 | narrativeLocation | Japan | 3
+675 | plotEvent | terrorist attack | 2
+675 | protagonistGoal | freedom | 1
+675 | theme | ambition | 2
+680 | plotEvent | time travel | 2
+680 | timePeriod | early 20th century | 1
+694 | narrativeLocation | Japan | 1
+694 | protagonistOccupation | criminal | 2
+694 | protagonistOccupation | detective | 2
+694 | protagonistOccupation | politician | 1
+694 | theme | ambition | 3
+694 | timePeriod | early 20th century | 1
+767 | narrativeLocation | Japan | 1
+767 | plotEvent | terrorist attack | 1
+807 | protagonistGoal | revenge | 2
+807 | timePeriod | 19th century | 1
+808 | antagonistType | supernatural entity | 1
+808 | protagonistOccupation | criminal | 1
+808 | theme | family | 1
+808 | timePeriod | early 20th century | 1
+862 | protagonistAgeGroup | teenager | 1
+862 | protagonistOccupation | scientist | 1
+862 | protagonistOccupation | spy | 1
+862 | theme | coming of age | 2
+1726 | narrativeLocation | Japan | 2
+1726 | plotEvent | con | 1
+1726 | plotEvent | murder | 3
+1726 | plotEvent | war | 1
+1726 | protagonistOccupation | athlete | 1
+1726 | timePeriod | near future | 1
+1771 | antagonistType | terrorist | 3
+1771 | plotEvent | investigation | 2
+1771 | plotEvent | terrorist attack | 2
+1771 | protagonistGoal | success | 3
+1771 | protagonistGoal | survival | 2
+1891 | antagonistType | criminal organisation | 4
+1891 | plotEvent | investigation | 2
+1891 | plotEvent | terrorist attack | 1
+1891 | protagonistGoal | power | 1
+1930 | settingEnvironment | school | 2
+2062 | plotEvent | con | 3
+2062 | protagonistOccupation | criminal | 1
+2062 | theme | coming of age | 1
+8587 | plotEvent | investigation | 1
+8587 | protagonistOccupation | athlete | 1
+9806 | narrativeLocation | Los Angeles | 1
+9806 | plotEvent | con | 2
+9806 | protagonistGoal | revenge | 1
+10195 | protagonistGoal | success | 1
+10195 | protagonistGoal | survival | 1
+10195 | protagonistOccupation | assassin | 1
+10195 | settingEnvironment | rural | 2
+10195 | theme | ambition | 1
+10681 | protagonistGoal | survival | 5
+11324 | antagonistType | government | 2
+11324 | theme | grief | 2
+14160 | protagonistGoal | revenge | 1
+14160 | theme | good versus evil | 1
+16869 | antagonistType | terrorist | 3
+16869 | plotEvent | investigation | 3
+18785 | plotEvent | time travel | 1
+19995 | narrativeLocation | Japan | 1
+19995 | protagonistAgeGroup | young adult | 1
+19995 | protagonistGoal | survival | 2
+19995 | theme | friendship | 1
+24428 | protagonistGoal | survival | 2
+27205 | protagonistGoal | rescue | 1
+37165 | narrativeLocation | United Kingdom | 2
+49026 | narrativeLocation | Tokyo | 1
+49026 | plotEvent | death of a loved one | 1
+49051 | theme | friendship | 2
+68718 | antagonistType | government | 2
+68721 | plotEvent | con | 1
+70160 | narrativeLocation | Paris | 1
+70160 | plotEvent | investigation | 2
+76338 | plotEvent | death of a loved one | 4
+76338 | plotEvent | terrorist attack | 1
+76338 | protagonistGoal | freedom | 1
+76338 | protagonistGoal | return home | 1
+76338 | protagonistGoal | survival | 2
+76341 | plotEvent | journey | 3
+77338 | protagonistOccupation | criminal | 1
+77338 | theme | coming of age | 1
+77338 | timePeriod | early 20th century | 2
+99861 | plotEvent | terrorist attack | 5
+100402 | antagonistType | government | 1
+100402 | antagonistType | terrorist | 1
+100402 | protagonistGoal | escape | 2
+101299 | narrativeLocation | Japan | 2
+101299 | plotEvent | con | 1
+102899 | antagonistType | terrorist | 1
+102899 | protagonistOccupation | police officer | 1
+102899 | protagonistOccupation | soldier | 1
+102899 | protagonistOccupation | student | 1
+118340 | plotEvent | con | 1
+118340 | plotEvent | terrorist attack | 1
+118340 | timePeriod | near future | 1
+135397 | narrativeLocation | Japan | 3
+135397 | plotEvent | investigation | 2
+140607 | protagonistGoal | freedom | 1
+140607 | timePeriod | near future | 2
+150540 | narrativeLocation | New York City | 3
+150540 | theme | good versus evil | 2
+205596 | theme | ambition | 1
+209112 | antagonistType | terrorist | 1
+209112 | narrativeLocation | Paris | 1
+209112 | protagonistGoal | freedom | 1
+209112 | protagonistOccupation | criminal | 1
+210577 | antagonistType | criminal organisation | 1
+210577 | antagonistType | rival | 1
+245891 | timePeriod | early 20th century | 1
+263115 | theme | family | 2
+269149 | protagonistGoal | freedom | 1
+271110 | plotEvent | time travel | 1
+271110 | protagonistGoal | power | 1
+271110 | protagonistGoal | success | 1
+281957 | antagonistType | nature | 1
+281957 | protagonistOccupation | assassin | 1
+281957 | protagonistOccupation | athlete | 1
+281957 | protagonistOccupation | scientist | 1
+283995 | protagonistGoal | rescue | 2
+284052 | protagonistOccupation | student | 1
+284053 | plotEvent | investigation | 1
+284053 | plotEvent | natural disaster | 2
+286217 | plotEvent | con | 1
+297762 | theme | family | 1
+299534 | antagonistType | artificial intelligence | 1
+299534 | plotEvent | terrorist attack | 1
+299534 | theme | ambition | 1
+299534 | theme | family | 1
+299536 | plotEvent | terrorist attack | 5
+299536 | protagonistGoal | revenge | 3
+299536 | protagonistGoal | survival | 1
+313369 | plotEvent | con | 1
+313369 | plotEvent | investigation | 3
+329865 | timePeriod | near future | 1
+346364 | narrativeLocation | Italy | 1
+346364 | plotEvent | terrorist attack | 3
+346364 | settingEnvironment | urban | 2
+354912 | plotEvent | con | 1
+354912 | protagonistOccupation | writer | 1
+381288 | plotEvent | murder | 1
+383498 | antagonistType | artificial intelligence | 1
+383498 | plotEvent | terrorist attack | 2
+419430 | antagonistType | family member | 1
+419430 | antagonistType | rival | 1
+419430 | protagonistOccupation | journalist | 1
+475557 | antagonistType | criminal organisation | 1
+475557 | narrativeLocation | Tokyo | 2
+475557 | protagonistOccupation | writer | 1
+496243 | timePeriod | early 20th century | 2
+634649 | plotEvent | murder | 1
+634649 | protagonistAgeGroup | teenager | 2

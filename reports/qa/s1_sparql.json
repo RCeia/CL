@@ -1,0 +1,39 @@
+{
+  "runs": {
+    "S1_base_mixed": {
+      "plans": 150,
+      "same_answers": 150,
+      "different": 0,
+      "empty_both": 118,
+      "sparql_seconds_per_plan": 0.352
+    },
+    "S1_base_template": {
+      "plans": 300,
+      "same_answers": 300,
+      "different": 0,
+      "empty_both": 97,
+      "sparql_seconds_per_plan": 0.008
+    },
+    "S1_enriched_mixed": {
+      "plans": 150,
+      "same_answers": 150,
+      "different": 0,
+      "empty_both": 62,
+      "sparql_seconds_per_plan": 1.249
+    },
+    "S1_enriched_template": {
+      "plans": 300,
+      "same_answers": 300,
+      "different": 0,
+      "empty_both": 64,
+      "sparql_seconds_per_plan": 0.008
+    }
+  },
+  "differences": [],
+  "example": {
+    "run": "S1_base_mixed",
+    "id": "M008",
+    "question": "Which films directed by David Fincher whose plot involves a murder?",
+    "query": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nSELECT DISTINCT ?n1 WHERE {\n  ?n1 schema:director <http://example.org/kl/resource/person/7467> .\n  FILTER EXISTS { { ?n1 a kl:Film . ?n1 schema:keywords ?k5 . ?k5 schema:name ?kn5 . FILTER(CONTAINS(LCASE(STR(?kn5)), \"murder\")) } UNION { ?n1 a ?kind4 . FILTER(?kind4 IN (kl:Person, kl:Genre)) { ?f2 schema:actor ?n1 . } UNION { ?f2 schema:director ?n1 . } ?f2 schema:keywords ?k6 . ?k6 schema:name ?kn6 . FILTER(CONTAINS(LCASE(STR(?kn6)), \"murder\")) } }\n  FILTER(?n1 != <http://example.org/kl/resource/person/7467>)\n}"
+  }
+}

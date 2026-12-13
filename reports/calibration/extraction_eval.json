@@ -1,0 +1,207 @@
+{
+  "run_id": "ce4ad2feffd5",
+  "model": "gemma3:12b",
+  "precision": {
+    "annotated_items": 60,
+    "items": 200,
+    "label_status": {
+      "missing": 140,
+      "agreed": 55,
+      "adjudicated": 5
+    },
+    "sample_precision": 0.2167,
+    "precision_weighted": 0.2147,
+    "ece": 0.5508,
+    "levels": [
+      {
+        "support": 1,
+        "confidence": 0.2,
+        "population": 145,
+        "weight": 0.1504,
+        "annotated": 12,
+        "correct": 1,
+        "precision": 0.0833,
+        "wilson_95": [
+          0.0149,
+          0.3539
+        ]
+      },
+      {
+        "support": 2,
+        "confidence": 0.4,
+        "population": 105,
+        "weight": 0.1089,
+        "annotated": 12,
+        "correct": 0,
+        "precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.2425
+        ]
+      },
+      {
+        "support": 3,
+        "confidence": 0.6,
+        "population": 72,
+        "weight": 0.0747,
+        "annotated": 12,
+        "correct": 7,
+        "precision": 0.5833,
+        "wilson_95": [
+          0.3195,
+          0.8067
+        ]
+      },
+      {
+        "support": 4,
+        "confidence": 0.8,
+        "population": 91,
+        "weight": 0.0944,
+        "annotated": 12,
+        "correct": 2,
+        "precision": 0.1667,
+        "wilson_95": [
+          0.047,
+          0.448
+        ]
+      },
+      {
+        "support": 5,
+        "confidence": 1.0,
+        "population": 551,
+        "weight": 0.5716,
+        "annotated": 12,
+        "correct": 3,
+        "precision": 0.25,
+        "wilson_95": [
+          0.0889,
+          0.5323
+        ]
+      }
+    ],
+    "precision_at_min_confidence": [
+      {
+        "min_confidence": 0.2,
+        "coverage": 1.0,
+        "precision": 0.2147
+      },
+      {
+        "min_confidence": 0.4,
+        "coverage": 0.8496,
+        "precision": 0.238
+      },
+      {
+        "min_confidence": 0.6,
+        "coverage": 0.7407,
+        "precision": 0.273
+      },
+      {
+        "min_confidence": 0.8,
+        "coverage": 0.666,
+        "precision": 0.2382
+      },
+      {
+        "min_confidence": 1.0,
+        "coverage": 0.5716,
+        "precision": 0.25
+      }
+    ],
+    "precision_by_relation": {
+      "antagonistType": {
+        "annotated": 9,
+        "precision": 0.3333
+      },
+      "plotEvent": {
+        "annotated": 18,
+        "precision": 0.1667
+      },
+      "protagonistAgeGroup": {
+        "annotated": 2,
+        "precision": 0.5
+      },
+      "protagonistGoal": {
+        "annotated": 7,
+        "precision": 0.1429
+      },
+      "protagonistOccupation": {
+        "annotated": 4,
+        "precision": 0.0
+      },
+      "settingEnvironment": {
+        "annotated": 7,
+        "precision": 0.2857
+      },
+      "theme": {
+        "annotated": 11,
+        "precision": 0.2727
+      },
+      "timePeriod": {
+        "annotated": 2,
+        "precision": 0.0
+      }
+    },
+    "agreement": {
+      "items": 60,
+      "kappa": 0.7475,
+      "observed_agreement": 0.9167
+    }
+  },
+  "recall": {
+    "annotated_cells": 0,
+    "cells": 450,
+    "label_status": {
+      "missing": 450
+    },
+    "by_min_confidence": [
+      {
+        "min_confidence": 0.2,
+        "recall": null,
+        "precision": null,
+        "gold_values": 0,
+        "predicted_values": 0
+      },
+      {
+        "min_confidence": 0.4,
+        "recall": null,
+        "precision": null,
+        "gold_values": 0,
+        "predicted_values": 0
+      },
+      {
+        "min_confidence": 0.6,
+        "recall": null,
+        "precision": null,
+        "gold_values": 0,
+        "predicted_values": 0
+      },
+      {
+        "min_confidence": 0.8,
+        "recall": null,
+        "precision": null,
+        "gold_values": 0,
+        "predicted_values": 0
+      },
+      {
+        "min_confidence": 1.0,
+        "recall": null,
+        "precision": null,
+        "gold_values": 0,
+        "predicted_values": 0
+      }
+    ],
+    "agreement_per_value": {
+      "items": 0,
+      "kappa": null,
+      "observed_agreement": null
+    },
+    "unresolved_values": []
+  },
+  "claude_vs_humans": {
+    "items": 60,
+    "accuracy_of_claude": 0.85,
+    "kappa": 0.6121,
+    "claude_accepts_we_reject": 7,
+    "claude_rejects_we_accept": 2,
+    "claude_precision_weighted": 0.3395
+  }
+}

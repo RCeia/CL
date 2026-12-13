@@ -1,0 +1,406 @@
+{
+  "snapshot_utc": "2026-11-11T23:40:13+00:00",
+  "aligned": {
+    "157336": {
+      "qid": "Q13417189",
+      "source": "wikidata_p4947"
+    },
+    "27205": {
+      "qid": "Q25188",
+      "source": "wikidata_p4947"
+    },
+    "24428": {
+      "qid": "Q182218",
+      "source": "wikidata_p4947"
+    },
+    "155": {
+      "qid": "Q163872",
+      "source": "wikidata_p4947"
+    },
+    "19995": {
+      "qid": "Q24871",
+      "source": "wikidata_p4947"
+    },
+    "293660": {
+      "qid": "Q19347291",
+      "source": "wikidata_p4947"
+    },
+    "299536": {
+      "qid": "Q23780914",
+      "source": "wikidata_p4947"
+    },
+    "550": {
+      "qid": "Q190050",
+      "source": "wikidata_p4947"
+    },
+    "278": {
+      "qid": "Q172241",
+      "source": "wikidata_p4947"
+    },
+    "680": {
+      "qid": "Q104123",
+      "source": "wikidata_p4947"
+    },
+    "13": {
+      "qid": "Q134773",
+      "source": "wikidata_p4947"
+    },
+    "118340": {
+      "qid": "Q5887360",
+      "source": "wikidata_p4947"
+    },
+    "671": {
+      "qid": "Q102438",
+      "source": "wikidata_p4947"
+    },
+    "299534": {
+      "qid": "Q23781155",
+      "source": "wikidata_p4947"
+    },
+    "603": {
+      "qid": "Q83495",
+      "source": "wikidata_p4947"
+    },
+    "1726": {
+      "qid": "Q192724",
+      "source": "wikidata_p4947"
+    },
+    "68718": {
+      "qid": "Q571032",
+      "source": "wikidata_p4947"
+    },
+    "120": {
+      "qid": "Q127367",
+      "source": "wikidata_p4947"
+    },
+    "475557": {
+      "qid": "Q42759035",
+      "source": "wikidata_p4947"
+    },
+    "597": {
+      "qid": "Q44578",
+      "source": "wikidata_p4947"
+    },
+    "122": {
+      "qid": "Q131074",
+      "source": "wikidata_p4947"
+    },
+    "106646": {
+      "qid": "Q1392744",
+      "source": "wikidata_p4947"
+    },
+    "11324": {
+      "qid": "Q210364",
+      "source": "wikidata_p4947"
+    },
+    "99861": {
+      "qid": "Q14171368",
+      "source": "wikidata_p4947"
+    },
+    "49026": {
+      "qid": "Q189330",
+      "source": "wikidata_p4947"
+    },
+    "16869": {
+      "qid": "Q153723",
+      "source": "wikidata_p4947"
+    },
+    "121": {
+      "qid": "Q164963",
+      "source": "wikidata_p4947"
+    },
+    "76341": {
+      "qid": "Q1757288",
+      "source": "wikidata_p4947"
+    },
+    "271110": {
+      "qid": "Q18407657",
+      "source": "wikidata_p4947"
+    },
+    "672": {
+      "qid": "Q102244",
+      "source": "wikidata_p4947"
+    },
+    "315635": {
+      "qid": "Q23010088",
+      "source": "wikidata_p4947"
+    },
+    "284054": {
+      "qid": "Q23780734",
+      "source": "wikidata_p4947"
+    },
+    "807": {
+      "qid": "Q190908",
+      "source": "wikidata_p4947"
+    },
+    "284052": {
+      "qid": "Q18406872",
+      "source": "wikidata_p4947"
+    },
+    "150540": {
+      "qid": "Q6144664",
+      "source": "wikidata_p4947"
+    },
+    "68721": {
+      "qid": "Q209538",
+      "source": "wikidata_p4947"
+    },
+    "70160": {
+      "qid": "Q212965",
+      "source": "wikidata_p4947"
+    },
+    "673": {
+      "qid": "Q102448",
+      "source": "wikidata_p4947"
+    },
+    "283995": {
+      "qid": "Q20001199",
+      "source": "wikidata_p4947"
+    },
+    "634649": {
+      "qid": "Q68934496",
+      "source": "wikidata_p4947_ambiguous"
+    },
+    "272": {
+      "qid": "Q166262",
+      "source": "wikidata_p4947"
+    },
+    "1771": {
+      "qid": "Q275120",
+      "source": "wikidata_p4947"
+    },
+    "10138": {
+      "qid": "Q205028",
+      "source": "wikidata_p4947"
+    },
+    "22": {
+      "qid": "Q46717",
+      "source": "wikidata_p4947"
+    },
+    "10195": {
+      "qid": "Q217020",
+      "source": "wikidata_p4947"
+    },
+    "674": {
+      "qid": "Q102225",
+      "source": "wikidata_p4947"
+    },
+    "284053": {
+      "qid": "Q22665878",
+      "source": "wikidata_p4947"
+    },
+    "105": {
+      "qid": "Q91540",
+      "source": "wikidata_p4947"
+    },
+    "12445": {
+      "qid": "Q232009",
+      "source": "wikidata_p4947"
+    },
+    "297761": {
+      "qid": "Q18604504",
+      "source": "wikidata_p4947"
+    },
+    "14160": {
+      "qid": "Q174811",
+      "source": "wikidata_p4947"
+    },
+    "286217": {
+      "qid": "Q18547944",
+      "source": "wikidata_p4947"
+    },
+    "135397": {
+      "qid": "Q3512046",
+      "source": "wikidata_p4947"
+    },
+    "98": {
+      "qid": "Q128518",
+      "source": "wikidata_p4947"
+    },
+    "354912": {
+      "qid": "Q5815826",
+      "source": "wikidata_p4947"
+    },
+    "557": {
+      "qid": "Q484442",
+      "source": "wikidata_p4947"
+    },
+    "496243": {
+      "qid": "Q61448040",
+      "source": "wikidata_p4947"
+    },
+    "245891": {
+      "qid": "Q15732802",
+      "source": "wikidata_p4947"
+    },
+    "675": {
+      "qid": "Q102235",
+      "source": "wikidata_p4947"
+    },
+    "102899": {
+      "qid": "Q5901134",
+      "source": "wikidata_p4947"
+    },
+    "767": {
+      "qid": "Q161687",
+      "source": "wikidata_p4947"
+    },
+    "297762": {
+      "qid": "Q20502242",
+      "source": "wikidata_p4947"
+    },
+    "37165": {
+      "qid": "Q214801",
+      "source": "wikidata_p4947"
+    },
+    "12": {
+      "qid": "Q132863",
+      "source": "wikidata_p4947"
+    },
+    "10681": {
+      "qid": "Q104905",
+      "source": "wikidata_p4947"
+    },
+    "140607": {
+      "qid": "Q6074",
+      "source": "wikidata_p4947"
+    },
+    "263115": {
+      "qid": "Q24053263",
+      "source": "wikidata_p4947"
+    },
+    "12444": {
+      "qid": "Q161678",
+      "source": "wikidata_p4947"
+    },
+    "346364": {
+      "qid": "Q25136484",
+      "source": "wikidata_p4947"
+    },
+    "862": {
+      "qid": "Q171048",
+      "source": "wikidata_p4947"
+    },
+    "100402": {
+      "qid": "Q1765358",
+      "source": "wikidata_p4947"
+    },
+    "210577": {
+      "qid": "Q14920425",
+      "source": "wikidata_p4947"
+    },
+    "585": {
+      "qid": "Q187726",
+      "source": "wikidata_p4947"
+    },
+    "8587": {
+      "qid": "Q36479",
+      "source": "wikidata_p4947"
+    },
+    "49051": {
+      "qid": "Q80379",
+      "source": "wikidata_p4947"
+    },
+    "329865": {
+      "qid": "Q20382729",
+      "source": "wikidata_p4947"
+    },
+    "259316": {
+      "qid": "Q18199330",
+      "source": "wikidata_p4947"
+    },
+    "497": {
+      "qid": "Q208263",
+      "source": "wikidata_p4947"
+    },
+    "281957": {
+      "qid": "Q18002795",
+      "source": "wikidata_p4947"
+    },
+    "383498": {
+      "qid": "Q25431158",
+      "source": "wikidata_p4947"
+    },
+    "24": {
+      "qid": "Q165325",
+      "source": "wikidata_p4947"
+    },
+    "694": {
+      "qid": "Q186341",
+      "source": "wikidata_p4947"
+    },
+    "419430": {
+      "qid": "Q25136235",
+      "source": "wikidata_p4947"
+    },
+    "808": {
+      "qid": "Q483815",
+      "source": "wikidata_p4947"
+    },
+    "209112": {
+      "qid": "Q14772351",
+      "source": "wikidata_p4947"
+    },
+    "9806": {
+      "qid": "Q213326",
+      "source": "wikidata_p4947"
+    },
+    "1930": {
+      "qid": "Q229808",
+      "source": "wikidata_p4947"
+    },
+    "129": {
+      "qid": "Q155653",
+      "source": "wikidata_p4947"
+    },
+    "2062": {
+      "qid": "Q170035",
+      "source": "wikidata_p4947"
+    },
+    "1891": {
+      "qid": "Q181795",
+      "source": "wikidata_p4947"
+    },
+    "77338": {
+      "qid": "Q595",
+      "source": "wikidata_p4947"
+    },
+    "101299": {
+      "qid": "Q574583",
+      "source": "wikidata_p4947"
+    },
+    "76338": {
+      "qid": "Q1201853",
+      "source": "wikidata_p4947"
+    },
+    "274": {
+      "qid": "Q133654",
+      "source": "wikidata_p4947"
+    },
+    "381288": {
+      "qid": "Q21869840",
+      "source": "wikidata_p4947"
+    },
+    "18785": {
+      "qid": "Q219315",
+      "source": "wikidata_p4947"
+    },
+    "269149": {
+      "qid": "Q15270647",
+      "source": "wikidata_p4947"
+    },
+    "313369": {
+      "qid": "Q20856802",
+      "source": "wikidata_p4947"
+    },
+    "205596": {
+      "qid": "Q14918344",
+      "source": "wikidata_p4947"
+    },
+    "198663": {
+      "qid": "Q13099455",
+      "source": "wikidata_p4947"
+    }
+  },
+  "conflicts": []
+}

@@ -1,0 +1,6090 @@
+{
+  "summary": {
+    "questions": 150,
+    "available": 8607,
+    "by_template": {
+      "dir_films": 30,
+      "act_films": 30,
+      "film_cast_films": 30,
+      "dir_actors": 30,
+      "act_directors": 30
+    },
+    "by_relation": {
+      "protagonistGoal": 17,
+      "timePeriod": 19,
+      "protagonistAgeGroup": 17,
+      "protagonistOccupation": 15,
+      "narrativeLocation": 16,
+      "theme": 17,
+      "antagonistType": 16,
+      "plotEvent": 16,
+      "settingEnvironment": 17
+    },
+    "answers_per_question_mean": 1.7,
+    "keyword_equivalent": 23,
+    "gold_plot_source": "data/annotation/claude/gold_claude.json",
+    "gold_plot_annotator": "Claude (claude-opus-5-5), modelo de IA. NAO e uma anotacao humana: serve para comparar modelos ate existir a anotacao de Rodrigo e Ivan."
+  },
+  "questions": [
+    {
+      "id": "M001",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Christopher Nolan whose protagonist wants success?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/525",
+          "label": "Christopher Nolan"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "success"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "success"
+        }
+      ],
+      "candidates": 5,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/27205",
+          "label": "Inception"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/157336",
+          "label": "Interstellar"
+        }
+      ]
+    },
+    {
+      "id": "M002",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Frank Darabont that are set in the early 20th century?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4027",
+          "label": "Frank Darabont"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "early 20th century"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "early 20th century"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/278",
+          "label": "The Shawshank Redemption"
+        }
+      ]
+    },
+    {
+      "id": "M003",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Peter Jackson whose protagonist is a young adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/108",
+          "label": "Peter Jackson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "young adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "young adult"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/120",
+          "label": "The Lord of the Rings: The Fellowship of the Ring"
+        }
+      ]
+    },
+    {
+      "id": "M004",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Quentin Tarantino whose protagonist is an assassin?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/138",
+          "label": "Quentin Tarantino"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "assassin"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "assassin"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/24",
+          "label": "Kill Bill: Vol. 1"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/680",
+          "label": "Pulp Fiction"
+        }
+      ]
+    },
+    {
+      "id": "M005",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Quentin Tarantino that are set in United States?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/138",
+          "label": "Quentin Tarantino"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "United States"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "United States"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/68718",
+          "label": "Django Unchained"
+        }
+      ]
+    },
+    {
+      "id": "M006",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Anthony Russo that are about friendship?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/19271",
+          "label": "Anthony Russo"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "friendship"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "friendship"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/271110",
+          "label": "Captain America: Civil War"
+        }
+      ]
+    },
+    {
+      "id": "M007",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Christopher Nolan whose antagonist is a terrorist?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/525",
+          "label": "Christopher Nolan"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "terrorist"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "terrorist"
+        }
+      ],
+      "candidates": 5,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/49026",
+          "label": "The Dark Knight Rises"
+        }
+      ]
+    },
+    {
+      "id": "M008",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by David Fincher whose plot involves a murder?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7467",
+          "label": "David Fincher"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "murder"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "murder"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/807",
+          "label": "Se7en"
+        }
+      ]
+    },
+    {
+      "id": "M009",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Joe Russo that are set in outer space?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/19272",
+          "label": "Joe Russo"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "outer space"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "outer space"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/299534",
+          "label": "Avengers: Endgame"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/299536",
+          "label": "Avengers: Infinity War"
+        }
+      ]
+    },
+    {
+      "id": "M010",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Frank Darabont whose protagonist wants to rescue someone?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4027",
+          "label": "Frank Darabont"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "rescue"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "rescue"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/497",
+          "label": "The Green Mile"
+        }
+      ]
+    },
+    {
+      "id": "M011",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by James Cameron that are set in the early 20th century?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/2710",
+          "label": "James Cameron"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "early 20th century"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "early 20th century"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/597",
+          "label": "Titanic"
+        }
+      ]
+    },
+    {
+      "id": "M012",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Robert Zemeckis whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/24",
+          "label": "Robert Zemeckis"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/13",
+          "label": "Forrest Gump"
+        }
+      ]
+    },
+    {
+      "id": "M013",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by David Fincher whose protagonist is a businessperson?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7467",
+          "label": "David Fincher"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "businessperson"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "businessperson"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/550",
+          "label": "Fight Club"
+        }
+      ]
+    },
+    {
+      "id": "M014",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Jon Watts that are set in United States?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1293994",
+          "label": "Jon Watts"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "United States"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "United States"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/315635",
+          "label": "Spider-Man: Homecoming"
+        }
+      ]
+    },
+    {
+      "id": "M015",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Brad Bird that are about ambition?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7087",
+          "label": "Brad Bird"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "ambition"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "ambition"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/2062",
+          "label": "Ratatouille"
+        }
+      ]
+    },
+    {
+      "id": "M016",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Joss Whedon whose antagonist is a supervillain?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/12891",
+          "label": "Joss Whedon"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "supervillain"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "supervillain"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/99861",
+          "label": "Avengers: Age of Ultron"
+        }
+      ]
+    },
+    {
+      "id": "M017",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Chris Columbus whose plot involves a murder?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/10965",
+          "label": "Chris Columbus"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "murder"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "murder"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/671",
+          "label": "Harry Potter and the Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": "M018",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Martin Scorsese that are set in a prison?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1032",
+          "label": "Martin Scorsese"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "prison"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "prison"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/11324",
+          "label": "Shutter Island"
+        }
+      ]
+    },
+    {
+      "id": "M019",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by James Cameron whose protagonist wants to protect someone?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/2710",
+          "label": "James Cameron"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "protect someone"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "protect someone"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/19995",
+          "label": "Avatar"
+        }
+      ]
+    },
+    {
+      "id": "M020",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Andrew Stanton that are set in the far future?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7",
+          "label": "Andrew Stanton"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "far future"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "far future"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/10681",
+          "label": "WALL·E"
+        }
+      ]
+    },
+    {
+      "id": "M021",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by David Yates whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/11343",
+          "label": "David Yates"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        }
+      ],
+      "candidates": 5,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/259316",
+          "label": "Fantastic Beasts and Where to Find Them"
+        }
+      ]
+    },
+    {
+      "id": "M022",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Ridley Scott whose protagonist is a soldier?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/578",
+          "label": "Ridley Scott"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "soldier"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "soldier"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/98",
+          "label": "Gladiator"
+        }
+      ]
+    },
+    {
+      "id": "M023",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Brad Bird that are set in France?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7087",
+          "label": "Brad Bird"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "France"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "France"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/2062",
+          "label": "Ratatouille"
+        }
+      ]
+    },
+    {
+      "id": "M024",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Robert Zemeckis that are about love?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/24",
+          "label": "Robert Zemeckis"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "love"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "love"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/13",
+          "label": "Forrest Gump"
+        }
+      ]
+    },
+    {
+      "id": "M025",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Joe Russo whose antagonist is a supervillain?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/19272",
+          "label": "Joe Russo"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "supervillain"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "supervillain"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/299534",
+          "label": "Avengers: Endgame"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/299536",
+          "label": "Avengers: Infinity War"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/100402",
+          "label": "Captain America: The Winter Soldier"
+        }
+      ]
+    },
+    {
+      "id": "M026",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Anthony Russo whose plot involves a betrayal?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/19271",
+          "label": "Anthony Russo"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "betrayal"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "betrayal"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/271110",
+          "label": "Captain America: Civil War"
+        }
+      ]
+    },
+    {
+      "id": "M027",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Andrew Stanton that are set in outer space?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7",
+          "label": "Andrew Stanton"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "outer space"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "outer space"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/10681",
+          "label": "WALL·E"
+        }
+      ]
+    },
+    {
+      "id": "M028",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Jon Favreau whose protagonist wants justice?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/15277",
+          "label": "Jon Favreau"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "justice"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "justice"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/1726",
+          "label": "Iron Man"
+        }
+      ]
+    },
+    {
+      "id": "M029",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by David Yates that are set in the early 20th century?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/11343",
+          "label": "David Yates"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "early 20th century"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "early 20th century"
+        }
+      ],
+      "candidates": 5,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/259316",
+          "label": "Fantastic Beasts and Where to Find Them"
+        }
+      ]
+    },
+    {
+      "id": "M030",
+      "template": "dir_films",
+      "hops": 2,
+      "question": "Which films directed by Joss Whedon whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/12891",
+          "label": "Joss Whedon"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/24428",
+          "label": "The Avengers"
+        }
+      ]
+    },
+    {
+      "id": "M031",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Ian Holm that are set in the mountains?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/65",
+          "label": "Ian Holm"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "mountains"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "mountains"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/120",
+          "label": "The Lord of the Rings: The Fellowship of the Ring"
+        }
+      ]
+    },
+    {
+      "id": "M032",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Jamie Foxx that are about identity?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/134",
+          "label": "Jamie Foxx"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "identity"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "identity"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/634649",
+          "label": "Spider-Man: No Way Home"
+        }
+      ]
+    },
+    {
+      "id": "M033",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Alan Rickman whose antagonist is a supernatural entity?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4566",
+          "label": "Alan Rickman"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "supernatural entity"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "supernatural entity"
+        }
+      ],
+      "candidates": 8,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/12444",
+          "label": "Harry Potter and the Deathly Hallows: Part 1"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/12445",
+          "label": "Harry Potter and the Deathly Hallows: Part 2"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/674",
+          "label": "Harry Potter and the Goblet of Fire"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/767",
+          "label": "Harry Potter and the Half-Blood Prince"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/675",
+          "label": "Harry Potter and the Order of the Phoenix"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/673",
+          "label": "Harry Potter and the Prisoner of Azkaban"
+        }
+      ]
+    },
+    {
+      "id": "M034",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Holly Hunter whose protagonist is a businessperson?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/18686",
+          "label": "Holly Hunter"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "businessperson"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "businessperson"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/9806",
+          "label": "The Incredibles"
+        }
+      ]
+    },
+    {
+      "id": "M035",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Rupert Grint whose protagonist is a young adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/10989",
+          "label": "Rupert Grint"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "young adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "young adult"
+        }
+      ],
+      "candidates": 8,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/12444",
+          "label": "Harry Potter and the Deathly Hallows: Part 1"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/12445",
+          "label": "Harry Potter and the Deathly Hallows: Part 2"
+        }
+      ]
+    },
+    {
+      "id": "M036",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Robert Downey Jr. that are set in New York City?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/3223",
+          "label": "Robert Downey Jr."
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "New York City"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "New York City"
+        }
+      ],
+      "candidates": 9,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/315635",
+          "label": "Spider-Man: Homecoming"
+        }
+      ]
+    },
+    {
+      "id": "M037",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Tom Hardy that are set in the 19th century?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/2524",
+          "label": "Tom Hardy"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "19th century"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "19th century"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        }
+      ]
+    },
+    {
+      "id": "M038",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Joseph Gordon-Levitt whose protagonist wants to protect someone?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/24045",
+          "label": "Joseph Gordon-Levitt"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "protect someone"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "protect someone"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/49026",
+          "label": "The Dark Knight Rises"
+        }
+      ]
+    },
+    {
+      "id": "M039",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Ben Kingsley whose plot involves a terrorist attack?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/2282",
+          "label": "Ben Kingsley"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "terrorist attack"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "terrorist attack"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/68721",
+          "label": "Iron Man 3"
+        }
+      ]
+    },
+    {
+      "id": "M040",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Samuel L. Jackson that are set in the suburbs?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/2231",
+          "label": "Samuel L. Jackson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "suburban"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "suburban"
+        }
+      ],
+      "candidates": 7,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/9806",
+          "label": "The Incredibles"
+        }
+      ]
+    },
+    {
+      "id": "M041",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Gary Oldman that are about sacrifice?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/64",
+          "label": "Gary Oldman"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "sacrifice"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "sacrifice"
+        }
+      ],
+      "candidates": 5,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/49026",
+          "label": "The Dark Knight Rises"
+        }
+      ]
+    },
+    {
+      "id": "M042",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Richard Harris whose antagonist is a corrupt official?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/194",
+          "label": "Richard Harris"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "corrupt official"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "corrupt official"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/98",
+          "label": "Gladiator"
+        }
+      ]
+    },
+    {
+      "id": "M043",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Clark Gregg whose protagonist is a businessperson?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/9048",
+          "label": "Clark Gregg"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "businessperson"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "businessperson"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/1726",
+          "label": "Iron Man"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/10138",
+          "label": "Iron Man 2"
+        }
+      ]
+    },
+    {
+      "id": "M044",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Domhnall Gleeson whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/93210",
+          "label": "Domhnall Gleeson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        }
+      ]
+    },
+    {
+      "id": "M045",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Connie Nielsen that are set in Italy?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/935",
+          "label": "Connie Nielsen"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "Italy"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "Italy"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/98",
+          "label": "Gladiator"
+        }
+      ]
+    },
+    {
+      "id": "M046",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Hugo Weaving that are set in the near future?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1331",
+          "label": "Hugo Weaving"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "near future"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "near future"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/603",
+          "label": "The Matrix"
+        }
+      ]
+    },
+    {
+      "id": "M047",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Clark Gregg whose protagonist wants to protect someone?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/9048",
+          "label": "Clark Gregg"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "protect someone"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "protect someone"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/10195",
+          "label": "Thor"
+        }
+      ]
+    },
+    {
+      "id": "M048",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Anthony Mackie whose plot involves a heist?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/53650",
+          "label": "Anthony Mackie"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "heist"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "heist"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/102899",
+          "label": "Ant-Man"
+        }
+      ]
+    },
+    {
+      "id": "M049",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring John Lithgow that are set in outer space?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/12074",
+          "label": "John Lithgow"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "outer space"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "outer space"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/157336",
+          "label": "Interstellar"
+        }
+      ]
+    },
+    {
+      "id": "M050",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Leonardo DiCaprio that are about social class?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/6193",
+          "label": "Leonardo DiCaprio"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "social class"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "social class"
+        }
+      ],
+      "candidates": 6,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/597",
+          "label": "Titanic"
+        }
+      ]
+    },
+    {
+      "id": "M051",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Alan Rickman whose antagonist is a monster?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4566",
+          "label": "Alan Rickman"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "monster"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "monster"
+        }
+      ],
+      "candidates": 8,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/674",
+          "label": "Harry Potter and the Goblet of Fire"
+        }
+      ]
+    },
+    {
+      "id": "M052",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Zoe Saldaña whose protagonist is a soldier?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/8691",
+          "label": "Zoe Saldaña"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "soldier"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "soldier"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/19995",
+          "label": "Avatar"
+        }
+      ]
+    },
+    {
+      "id": "M053",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Sebastian Stan whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/60898",
+          "label": "Sebastian Stan"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/1771",
+          "label": "Captain America: The First Avenger"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/286217",
+          "label": "The Martian"
+        }
+      ]
+    },
+    {
+      "id": "M054",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Tom Holland that are set in United States?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1136406",
+          "label": "Tom Holland"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "United States"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "United States"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/315635",
+          "label": "Spider-Man: Homecoming"
+        }
+      ]
+    },
+    {
+      "id": "M055",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Sigourney Weaver that are set in the near future?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/10205",
+          "label": "Sigourney Weaver"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "near future"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "near future"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/19995",
+          "label": "Avatar"
+        }
+      ]
+    },
+    {
+      "id": "M056",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Jon Favreau whose protagonist wants justice?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/15277",
+          "label": "Jon Favreau"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "justice"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "justice"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/315635",
+          "label": "Spider-Man: Homecoming"
+        }
+      ]
+    },
+    {
+      "id": "M057",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Leonardo DiCaprio whose plot involves a trial?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/6193",
+          "label": "Leonardo DiCaprio"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "trial"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "trial"
+        }
+      ],
+      "candidates": 6,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/106646",
+          "label": "The Wolf of Wall Street"
+        }
+      ]
+    },
+    {
+      "id": "M058",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Orlando Bloom that are set at sea?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/114",
+          "label": "Orlando Bloom"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "at sea"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "at sea"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/22",
+          "label": "Pirates of the Caribbean: The Curse of the Black Pearl"
+        }
+      ]
+    },
+    {
+      "id": "M059",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Tom Holland that are about coming of age?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1136406",
+          "label": "Tom Holland"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "coming of age"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "coming of age"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/315635",
+          "label": "Spider-Man: Homecoming"
+        }
+      ]
+    },
+    {
+      "id": "M060",
+      "template": "act_films",
+      "hops": 2,
+      "question": "Which films starring Laurence Fishburne whose antagonist is an artificial intelligence?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/2975",
+          "label": "Laurence Fishburne"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "artificial intelligence"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "artificial intelligence"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/603",
+          "label": "The Matrix"
+        }
+      ]
+    },
+    {
+      "id": "M061",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from The Incredibles that are set in the present day?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/9806",
+          "label": "The Incredibles"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "present day"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "present day"
+        }
+      ],
+      "candidates": 7,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/100402",
+          "label": "Captain America: The Winter Soldier"
+        }
+      ]
+    },
+    {
+      "id": "M062",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Harry Potter and the Chamber of Secrets whose plot involves a kidnapping?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/672",
+          "label": "Harry Potter and the Chamber of Secrets"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "kidnapping"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "kidnapping"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/674",
+          "label": "Harry Potter and the Goblet of Fire"
+        }
+      ]
+    },
+    {
+      "id": "M063",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Harry Potter and the Deathly Hallows: Part 1 whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/12444",
+          "label": "Harry Potter and the Deathly Hallows: Part 1"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        }
+      ],
+      "candidates": 11,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/1771",
+          "label": "Captain America: The First Avenger"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/550",
+          "label": "Fight Club"
+        }
+      ]
+    },
+    {
+      "id": "M064",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Iron Man 3 whose antagonist is a supervillain?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/68721",
+          "label": "Iron Man 3"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "supervillain"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "supervillain"
+        }
+      ],
+      "candidates": 12,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/99861",
+          "label": "Avengers: Age of Ultron"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/299534",
+          "label": "Avengers: Endgame"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/299536",
+          "label": "Avengers: Infinity War"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/315635",
+          "label": "Spider-Man: Homecoming"
+        }
+      ]
+    },
+    {
+      "id": "M065",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Avengers: Endgame whose protagonist is a doctor?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/299534",
+          "label": "Avengers: Endgame"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "doctor"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "doctor"
+        }
+      ],
+      "candidates": 20,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/284052",
+          "label": "Doctor Strange"
+        }
+      ]
+    },
+    {
+      "id": "M066",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from The Wolf of Wall Street that are set in United States?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/106646",
+          "label": "The Wolf of Wall Street"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "United States"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "United States"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/68718",
+          "label": "Django Unchained"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/11324",
+          "label": "Shutter Island"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/315635",
+          "label": "Spider-Man: Homecoming"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/297761",
+          "label": "Suicide Squad"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        }
+      ]
+    },
+    {
+      "id": "M067",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Pirates of the Caribbean: The Curse of the Black Pearl that are about family?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/22",
+          "label": "Pirates of the Caribbean: The Curse of the Black Pearl"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "family"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "family"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/12",
+          "label": "Finding Nemo"
+        }
+      ]
+    },
+    {
+      "id": "M068",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Interstellar that are set in the desert?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/157336",
+          "label": "Interstellar"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "desert"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "desert"
+        }
+      ],
+      "candidates": 7,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/286217",
+          "label": "The Martian"
+        }
+      ]
+    },
+    {
+      "id": "M069",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from The Revenant whose protagonist wants to rescue someone?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "rescue"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "rescue"
+        }
+      ],
+      "candidates": 9,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/68718",
+          "label": "Django Unchained"
+        }
+      ]
+    },
+    {
+      "id": "M070",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Pirates of the Caribbean: The Curse of the Black Pearl that are set in World War II?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/22",
+          "label": "Pirates of the Caribbean: The Curse of the Black Pearl"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "World War II"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "World War II"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/205596",
+          "label": "The Imitation Game"
+        }
+      ]
+    },
+    {
+      "id": "M071",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Harry Potter and the Goblet of Fire whose plot involves a murder?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/674",
+          "label": "Harry Potter and the Goblet of Fire"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "murder"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "murder"
+        }
+      ],
+      "candidates": 7,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/671",
+          "label": "Harry Potter and the Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": "M072",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Harry Potter and the Chamber of Secrets whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/672",
+          "label": "Harry Potter and the Chamber of Secrets"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/1771",
+          "label": "Captain America: The First Avenger"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/98",
+          "label": "Gladiator"
+        }
+      ]
+    },
+    {
+      "id": "M073",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from The Avengers whose antagonist is an artificial intelligence?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/24428",
+          "label": "The Avengers"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "artificial intelligence"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "artificial intelligence"
+        }
+      ],
+      "candidates": 15,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/99861",
+          "label": "Avengers: Age of Ultron"
+        }
+      ]
+    },
+    {
+      "id": "M074",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Se7en whose protagonist is a scientist?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/807",
+          "label": "Se7en"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "scientist"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "scientist"
+        }
+      ],
+      "candidates": 9,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/1726",
+          "label": "Iron Man"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/10138",
+          "label": "Iron Man 2"
+        }
+      ]
+    },
+    {
+      "id": "M075",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Interstellar that are set in United States?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/157336",
+          "label": "Interstellar"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "United States"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "United States"
+        }
+      ],
+      "candidates": 7,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/106646",
+          "label": "The Wolf of Wall Street"
+        }
+      ]
+    },
+    {
+      "id": "M076",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Harry Potter and the Half-Blood Prince that are about family?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/767",
+          "label": "Harry Potter and the Half-Blood Prince"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "family"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "family"
+        }
+      ],
+      "candidates": 7,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/671",
+          "label": "Harry Potter and the Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": "M077",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Forrest Gump that are set in a school?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/13",
+          "label": "Forrest Gump"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "school"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "school"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/1930",
+          "label": "The Amazing Spider-Man"
+        }
+      ]
+    },
+    {
+      "id": "M078",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Get Out whose protagonist wants power?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/419430",
+          "label": "Get Out"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "power"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "power"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/284054",
+          "label": "Black Panther"
+        }
+      ]
+    },
+    {
+      "id": "M079",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Fight Club that are set in World War II?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/550",
+          "label": "Fight Club"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "World War II"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "World War II"
+        }
+      ],
+      "candidates": 6,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/16869",
+          "label": "Inglourious Basterds"
+        }
+      ]
+    },
+    {
+      "id": "M080",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Avengers: Infinity War whose plot involves a terrorist attack?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/299536",
+          "label": "Avengers: Infinity War"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "terrorist attack"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "terrorist attack"
+        }
+      ],
+      "candidates": 19,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/68721",
+          "label": "Iron Man 3"
+        }
+      ]
+    },
+    {
+      "id": "M081",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from The Dark Knight whose protagonist is a child?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/155",
+          "label": "The Dark Knight"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "child"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "child"
+        }
+      ],
+      "candidates": 8,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/673",
+          "label": "Harry Potter and the Prisoner of Azkaban"
+        }
+      ]
+    },
+    {
+      "id": "M082",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Avengers: Age of Ultron whose antagonist is a terrorist?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/99861",
+          "label": "Avengers: Age of Ultron"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "terrorist"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "terrorist"
+        }
+      ],
+      "candidates": 18,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/68721",
+          "label": "Iron Man 3"
+        }
+      ]
+    },
+    {
+      "id": "M083",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Captain America: The Winter Soldier whose protagonist is a spy?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/100402",
+          "label": "Captain America: The Winter Soldier"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "spy"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "spy"
+        }
+      ],
+      "candidates": 12,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/24428",
+          "label": "The Avengers"
+        }
+      ]
+    },
+    {
+      "id": "M084",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Star Wars: The Force Awakens that are set in United States?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/140607",
+          "label": "Star Wars: The Force Awakens"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "United States"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "United States"
+        }
+      ],
+      "candidates": 5,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        }
+      ]
+    },
+    {
+      "id": "M085",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Harry Potter and the Philosopher's Stone that are about friendship?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/671",
+          "label": "Harry Potter and the Philosopher's Stone"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "friendship"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "friendship"
+        }
+      ],
+      "candidates": 8,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/672",
+          "label": "Harry Potter and the Chamber of Secrets"
+        }
+      ]
+    },
+    {
+      "id": "M086",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Mad Max: Fury Road that are set in the countryside?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/76341",
+          "label": "Mad Max: Fury Road"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "rural"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "rural"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        }
+      ]
+    },
+    {
+      "id": "M087",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Harry Potter and the Order of the Phoenix whose protagonist wants to uncover the truth?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/675",
+          "label": "Harry Potter and the Order of the Phoenix"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "uncover the truth"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "uncover the truth"
+        }
+      ],
+      "candidates": 11,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/272",
+          "label": "Batman Begins"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/674",
+          "label": "Harry Potter and the Goblet of Fire"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/671",
+          "label": "Harry Potter and the Philosopher's Stone"
+        }
+      ]
+    },
+    {
+      "id": "M088",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Doctor Strange that are set in the near future?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/284052",
+          "label": "Doctor Strange"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "near future"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "near future"
+        }
+      ],
+      "candidates": 8,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/286217",
+          "label": "The Martian"
+        }
+      ]
+    },
+    {
+      "id": "M089",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Spider-Man whose plot involves a kidnapping?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/557",
+          "label": "Spider-Man"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "kidnapping"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "kidnapping"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/12",
+          "label": "Finding Nemo"
+        }
+      ]
+    },
+    {
+      "id": "M090",
+      "template": "film_cast_films",
+      "hops": 3,
+      "question": "Which other films starring actors from Jurassic World whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/135397",
+          "label": "Jurassic World"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        }
+      ],
+      "candidates": 5,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/118340",
+          "label": "Guardians of the Galaxy"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/77338",
+          "label": "The Intouchables"
+        }
+      ]
+    },
+    {
+      "id": "M091",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Jon Favreau starred in a film that is set in the present day?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/15277",
+          "label": "Jon Favreau"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "present day"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "present day",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 17,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/2231",
+          "label": "Samuel L. Jackson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1245",
+          "label": "Scarlett Johansson"
+        }
+      ]
+    },
+    {
+      "id": "M092",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Ryan Coogler starred in a film that is set in a fantasy world?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1056121",
+          "label": "Ryan Coogler"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "fantasy world"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "fantasy world",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/7060",
+          "label": "Martin Freeman"
+        }
+      ]
+    },
+    {
+      "id": "M093",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Brad Bird starred in a film that is about ambition?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7087",
+          "label": "Brad Bird"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "ambition"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "ambition",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 19,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/18",
+          "label": "Brad Garrett"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6197",
+          "label": "Brian Dennehy"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/65",
+          "label": "Ian Holm"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/21197",
+          "label": "Janeane Garofalo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/32536",
+          "label": "Julius Callahan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7962",
+          "label": "Lou Romano"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/10872",
+          "label": "Patton Oswalt"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11390",
+          "label": "Peter O'Toole"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/21198",
+          "label": "Peter Sohn"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/21200",
+          "label": "Will Arnett"
+        }
+      ]
+    },
+    {
+      "id": "M094",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Anthony Russo starred in a film whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/19271",
+          "label": "Anthony Russo"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 22,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/71580",
+          "label": "Benedict Cumberbatch"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/172069",
+          "label": "Chadwick Boseman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/16828",
+          "label": "Chris Evans"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/74568",
+          "label": "Chris Hemsworth"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/71189",
+          "label": "Cobie Smulders"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1896",
+          "label": "Don Cheadle"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/17604",
+          "label": "Jeremy Renner"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/16851",
+          "label": "Josh Brolin"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/103",
+          "label": "Mark Ruffalo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/3223",
+          "label": "Robert Downey Jr."
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/2231",
+          "label": "Samuel L. Jackson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1245",
+          "label": "Scarlett Johansson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/60898",
+          "label": "Sebastian Stan"
+        }
+      ]
+    },
+    {
+      "id": "M095",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Frank Darabont starred in a film whose protagonist wants justice?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4027",
+          "label": "Frank Darabont"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "justice"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "justice",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 20,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/5149",
+          "label": "Bonnie Hunt"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/192",
+          "label": "Morgan Freeman"
+        }
+      ]
+    },
+    {
+      "id": "M096",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Alejandro G. Iñárritu starred in a film that is set in New York City?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/223",
+          "label": "Alejandro G. Iñárritu"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "New York City"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "New York City",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/6193",
+          "label": "Leonardo DiCaprio"
+        }
+      ]
+    },
+    {
+      "id": "M097",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with James Cameron starred in a film whose antagonist is a supervillain?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/2710",
+          "label": "James Cameron"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "supervillain"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "supervillain",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 20,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1369",
+          "label": "Bernard Hill"
+        }
+      ]
+    },
+    {
+      "id": "M098",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Andrew Stanton starred in a film whose plot involves a competition?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7",
+          "label": "Andrew Stanton"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "competition"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "competition",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 20,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/7907",
+          "label": "John Ratzenberger"
+        }
+      ]
+    },
+    {
+      "id": "M099",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Kenneth Branagh starred in a film whose protagonist is a scientist?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/11181",
+          "label": "Kenneth Branagh"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "scientist"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "scientist",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/9048",
+          "label": "Clark Gregg"
+        }
+      ]
+    },
+    {
+      "id": "M100",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with James Gunn starred in a film that is set in the near future?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/15218",
+          "label": "James Gunn"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "near future"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "near future",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 13,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/8691",
+          "label": "Zoe Saldaña"
+        }
+      ]
+    },
+    {
+      "id": "M101",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Joe Russo starred in a film that is set in outer space?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/19272",
+          "label": "Joe Russo"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "outer space"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "outer space",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 22,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/71580",
+          "label": "Benedict Cumberbatch"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/172069",
+          "label": "Chadwick Boseman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/16828",
+          "label": "Chris Evans"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/74568",
+          "label": "Chris Hemsworth"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1896",
+          "label": "Don Cheadle"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/17604",
+          "label": "Jeremy Renner"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/16851",
+          "label": "Josh Brolin"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/103",
+          "label": "Mark Ruffalo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/22226",
+          "label": "Paul Rudd"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/3223",
+          "label": "Robert Downey Jr."
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1245",
+          "label": "Scarlett Johansson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/60898",
+          "label": "Sebastian Stan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1136406",
+          "label": "Tom Holland"
+        }
+      ]
+    },
+    {
+      "id": "M102",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Scott Derrickson starred in a film that is about sacrifice?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/55499",
+          "label": "Scott Derrickson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "sacrifice"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "sacrifice",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/71580",
+          "label": "Benedict Cumberbatch"
+        }
+      ]
+    },
+    {
+      "id": "M103",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Jon Favreau starred in a film whose protagonist is a teenager?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/15277",
+          "label": "Jon Favreau"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "teenager"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "teenager",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 17,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/12052",
+          "label": "Gwyneth Paltrow"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/3223",
+          "label": "Robert Downey Jr."
+        }
+      ]
+    },
+    {
+      "id": "M104",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with James Cameron starred in a film whose protagonist wants to return home?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/2710",
+          "label": "James Cameron"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "return home"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "return home",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 20,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/6193",
+          "label": "Leonardo DiCaprio"
+        }
+      ]
+    },
+    {
+      "id": "M105",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Taika Waititi starred in a film that is set in United Kingdom?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/55934",
+          "label": "Taika Waititi"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "United Kingdom"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "United Kingdom",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/71580",
+          "label": "Benedict Cumberbatch"
+        }
+      ]
+    },
+    {
+      "id": "M106",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Kenneth Branagh starred in a film whose antagonist is an alien?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/11181",
+          "label": "Kenneth Branagh"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "alien"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "alien",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/4173",
+          "label": "Anthony Hopkins"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/74568",
+          "label": "Chris Hemsworth"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/17605",
+          "label": "Idris Elba"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/524",
+          "label": "Natalie Portman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/56614",
+          "label": "Ray Stevenson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/91606",
+          "label": "Tom Hiddleston"
+        }
+      ]
+    },
+    {
+      "id": "M107",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Peyton Reed starred in a film whose plot involves a betrayal?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/59026",
+          "label": "Peyton Reed"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "betrayal"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "betrayal",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/53650",
+          "label": "Anthony Mackie"
+        }
+      ]
+    },
+    {
+      "id": "M108",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Gary Ross starred in a film whose protagonist is a soldier?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/23964",
+          "label": "Gary Ross"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "soldier"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "soldier",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/2283",
+          "label": "Stanley Tucci"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/13014",
+          "label": "Toby Jones"
+        }
+      ]
+    },
+    {
+      "id": "M109",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Joss Whedon starred in a film that is set in World War II?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/12891",
+          "label": "Joss Whedon"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "World War II"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "World War II",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 14,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/16828",
+          "label": "Chris Evans"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/2231",
+          "label": "Samuel L. Jackson"
+        }
+      ]
+    },
+    {
+      "id": "M110",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Scott Derrickson starred in a film that is set in outer space?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/55499",
+          "label": "Scott Derrickson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "outer space"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "outer space",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/71580",
+          "label": "Benedict Cumberbatch"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/5294",
+          "label": "Chiwetel Ejiofor"
+        }
+      ]
+    },
+    {
+      "id": "M111",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Gore Verbinski starred in a film that is about family?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1704",
+          "label": "Gore Verbinski"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "family"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "family",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/118",
+          "label": "Geoffrey Rush"
+        }
+      ]
+    },
+    {
+      "id": "M112",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Colin Trevorrow starred in a film whose protagonist is a young adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/930707",
+          "label": "Colin Trevorrow"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "young adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "young adult",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/78423",
+          "label": "Omar Sy"
+        }
+      ]
+    },
+    {
+      "id": "M113",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Alejandro G. Iñárritu starred in a film whose protagonist wants to uncover the truth?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/223",
+          "label": "Alejandro G. Iñárritu"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "uncover the truth"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "uncover the truth",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/6193",
+          "label": "Leonardo DiCaprio"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/93491",
+          "label": "Will Poulter"
+        }
+      ]
+    },
+    {
+      "id": "M114",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Quentin Tarantino starred in a film that is set in United States?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/138",
+          "label": "Quentin Tarantino"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "United States"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "United States",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 37,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/27319",
+          "label": "Christoph Waltz"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1133063",
+          "label": "Dana Gourrier"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1067187",
+          "label": "David Steen"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/27770",
+          "label": "Dennis Christopher"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1736",
+          "label": "James Remar"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/134",
+          "label": "Jamie Foxx"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11703",
+          "label": "Kerry Washington"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6193",
+          "label": "Leonardo DiCaprio"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/2231",
+          "label": "Samuel L. Jackson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/27740",
+          "label": "Walton Goggins"
+        }
+      ]
+    },
+    {
+      "id": "M115",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Todd Phillips starred in a film whose antagonist is a supervillain?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/57130",
+          "label": "Todd Phillips"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "supervillain"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "supervillain",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 20,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1545693",
+          "label": "Zazie Beetz"
+        }
+      ]
+    },
+    {
+      "id": "M116",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with James Gunn starred in a film whose plot involves a competition?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/15218",
+          "label": "James Gunn"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "competition"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "competition",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 13,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/938",
+          "label": "Djimon Hounsou"
+        }
+      ]
+    },
+    {
+      "id": "M117",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with George Miller starred in a film whose protagonist is a spy?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/20629",
+          "label": "George Miller"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "spy"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "spy",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 10,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/2524",
+          "label": "Tom Hardy"
+        }
+      ]
+    },
+    {
+      "id": "M118",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Chris Columbus starred in a film that is set in the near future?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/10965",
+          "label": "Chris Columbus"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "near future"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "near future",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 13,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/13014",
+          "label": "Toby Jones"
+        }
+      ]
+    },
+    {
+      "id": "M119",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with David Yates starred in a film that is set in a school?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/11343",
+          "label": "David Yates"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "school"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "school",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 32,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/4566",
+          "label": "Alan Rickman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/10991",
+          "label": "Bonnie Wright"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/10980",
+          "label": "Daniel Radcliffe"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/10990",
+          "label": "Emma Watson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/140367",
+          "label": "Evanna Lynch"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/64",
+          "label": "Gary Oldman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1283",
+          "label": "Helena Bonham Carter"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11356",
+          "label": "Imelda Staunton"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/234924",
+          "label": "Jessie Cave"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/388",
+          "label": "Jim Broadbent"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/5658",
+          "label": "Michael Gambon"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/5469",
+          "label": "Ralph Fiennes"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7026",
+          "label": "Rhys Ifans"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1923",
+          "label": "Robbie Coltrane"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/10989",
+          "label": "Rupert Grint"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/13014",
+          "label": "Toby Jones"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/10993",
+          "label": "Tom Felton"
+        }
+      ]
+    },
+    {
+      "id": "M120",
+      "template": "dir_actors",
+      "hops": 3,
+      "question": "Which actors who worked with Peter Jackson starred in a film that is about coming of age?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/108",
+          "label": "Peter Jackson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "coming of age"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "directed"
+        },
+        {
+          "op": "follow",
+          "relation": "cast"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "coming of age",
+          "via": "starred_in"
+        }
+      ],
+      "candidates": 26,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/65",
+          "label": "Ian Holm"
+        }
+      ]
+    },
+    {
+      "id": "M121",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Keanu Reeves whose protagonist wants to save the world?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/6384",
+          "label": "Keanu Reeves"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "save the world"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "save the world"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/9340",
+          "label": "Lana Wachowski"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/9339",
+          "label": "Lilly Wachowski"
+        }
+      ]
+    },
+    {
+      "id": "M122",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Hugo Weaving that is set in the far future?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1331",
+          "label": "Hugo Weaving"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "far future"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "far future"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/9340",
+          "label": "Lana Wachowski"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/9339",
+          "label": "Lilly Wachowski"
+        }
+      ]
+    },
+    {
+      "id": "M123",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Anthony Hopkins that is set in United States?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4173",
+          "label": "Anthony Hopkins"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "United States"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "United States"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/16294",
+          "label": "Jonathan Demme"
+        }
+      ]
+    },
+    {
+      "id": "M124",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Morgan Freeman whose plot involves a trial?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/192",
+          "label": "Morgan Freeman"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "trial"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "trial"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/4027",
+          "label": "Frank Darabont"
+        }
+      ]
+    },
+    {
+      "id": "M125",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Joaquin Phoenix whose protagonist is a criminal?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/73421",
+          "label": "Joaquin Phoenix"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "criminal"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "criminal"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/57130",
+          "label": "Todd Phillips"
+        }
+      ]
+    },
+    {
+      "id": "M126",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Scarlett Johansson whose antagonist is a criminal organisation?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1245",
+          "label": "Scarlett Johansson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "criminal organisation"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "criminal organisation"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/19271",
+          "label": "Anthony Russo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/19272",
+          "label": "Joe Russo"
+        }
+      ]
+    },
+    {
+      "id": "M127",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Brad Pitt that is set in a city?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/287",
+          "label": "Brad Pitt"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "urban"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "urban"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/138",
+          "label": "Quentin Tarantino"
+        }
+      ]
+    },
+    {
+      "id": "M128",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Alan Rickman whose protagonist is a teenager?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4566",
+          "label": "Alan Rickman"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "teenager"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "teenager"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/11218",
+          "label": "Alfonso Cuarón"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11343",
+          "label": "David Yates"
+        }
+      ]
+    },
+    {
+      "id": "M129",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Gary Oldman that is about identity?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/64",
+          "label": "Gary Oldman"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "identity"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "identity"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/525",
+          "label": "Christopher Nolan"
+        }
+      ]
+    },
+    {
+      "id": "M130",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Amy Adams whose protagonist wants to save the world?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/9273",
+          "label": "Amy Adams"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "save the world"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "save the world"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/15217",
+          "label": "Zack Snyder"
+        }
+      ]
+    },
+    {
+      "id": "M131",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Stanley Tucci that is set in World War II?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/2283",
+          "label": "Stanley Tucci"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "World War II"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "World War II"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/4945",
+          "label": "Joe Johnston"
+        }
+      ]
+    },
+    {
+      "id": "M132",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Gwyneth Paltrow that is set in New York City?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/12052",
+          "label": "Gwyneth Paltrow"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "New York City"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "New York City"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1293994",
+          "label": "Jon Watts"
+        }
+      ]
+    },
+    {
+      "id": "M133",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Richard Harris whose plot involves the death of a loved one?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/194",
+          "label": "Richard Harris"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "death of a loved one"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "death of a loved one"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/10965",
+          "label": "Chris Columbus"
+        }
+      ]
+    },
+    {
+      "id": "M134",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Tom Hiddleston whose protagonist is a spy?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/91606",
+          "label": "Tom Hiddleston"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "spy"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "spy"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/12891",
+          "label": "Joss Whedon"
+        }
+      ]
+    },
+    {
+      "id": "M135",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Rhys Ifans whose antagonist is a criminal organisation?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7026",
+          "label": "Rhys Ifans"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "criminal organisation"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "criminal organisation"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/11343",
+          "label": "David Yates"
+        }
+      ]
+    },
+    {
+      "id": "M136",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Martin Freeman that is set in a fantasy world?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/7060",
+          "label": "Martin Freeman"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "fantasy world"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "fantasy world"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/108",
+          "label": "Peter Jackson"
+        }
+      ]
+    },
+    {
+      "id": "M137",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Scarlett Johansson whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1245",
+          "label": "Scarlett Johansson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/15277",
+          "label": "Jon Favreau"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/12891",
+          "label": "Joss Whedon"
+        }
+      ]
+    },
+    {
+      "id": "M138",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Orlando Bloom that is about corruption?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/114",
+          "label": "Orlando Bloom"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "corruption"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "corruption"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/108",
+          "label": "Peter Jackson"
+        }
+      ]
+    },
+    {
+      "id": "M139",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Michael Stuhlbarg whose protagonist wants to save the world?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/72873",
+          "label": "Michael Stuhlbarg"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "save the world"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "save the world"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/55499",
+          "label": "Scott Derrickson"
+        }
+      ]
+    },
+    {
+      "id": "M140",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Hugo Weaving that is set in the near future?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1331",
+          "label": "Hugo Weaving"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "near future"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "near future"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 3,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/9340",
+          "label": "Lana Wachowski"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/9339",
+          "label": "Lilly Wachowski"
+        }
+      ]
+    },
+    {
+      "id": "M141",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Brad Pitt that is set in France?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/287",
+          "label": "Brad Pitt"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "France"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "France"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/138",
+          "label": "Quentin Tarantino"
+        }
+      ]
+    },
+    {
+      "id": "M142",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Richard Harris whose plot involves a competition?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/194",
+          "label": "Richard Harris"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "plotEvent",
+        "value": "competition"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "plotEvent",
+          "value": "competition"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/578",
+          "label": "Ridley Scott"
+        }
+      ]
+    },
+    {
+      "id": "M143",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Keira Knightley whose protagonist is a scientist?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/116",
+          "label": "Keira Knightley"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistOccupation",
+        "value": "scientist"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistOccupation",
+          "value": "scientist"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/77965",
+          "label": "Morten Tyldum"
+        }
+      ]
+    },
+    {
+      "id": "M144",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Anthony Hopkins whose antagonist is a supernatural entity?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4173",
+          "label": "Anthony Hopkins"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "antagonistType",
+        "value": "supernatural entity"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "antagonistType",
+          "value": "supernatural entity"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/47005",
+          "label": "Alan Taylor"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11181",
+          "label": "Kenneth Branagh"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/55934",
+          "label": "Taika Waititi"
+        }
+      ]
+    },
+    {
+      "id": "M145",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Chris Hemsworth that is set in a fantasy world?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/74568",
+          "label": "Chris Hemsworth"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "settingEnvironment",
+        "value": "fantasy world"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "settingEnvironment",
+          "value": "fantasy world"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 6,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/11181",
+          "label": "Kenneth Branagh"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/55934",
+          "label": "Taika Waititi"
+        }
+      ]
+    },
+    {
+      "id": "M146",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Robin Wright whose protagonist is an adult?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/32",
+          "label": "Robin Wright"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistAgeGroup",
+        "value": "adult"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistAgeGroup",
+          "value": "adult"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/24",
+          "label": "Robert Zemeckis"
+        }
+      ]
+    },
+    {
+      "id": "M147",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Emma Watson that is about friendship?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/10990",
+          "label": "Emma Watson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "theme",
+        "value": "friendship"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "theme",
+          "value": "friendship"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/10965",
+          "label": "Chris Columbus"
+        }
+      ]
+    },
+    {
+      "id": "M148",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Emma Watson whose protagonist wants to save the world?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/10990",
+          "label": "Emma Watson"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "protagonistGoal",
+        "value": "save the world"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "protagonistGoal",
+          "value": "save the world"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 4,
+      "keyword_equivalent": false,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/11343",
+          "label": "David Yates"
+        }
+      ]
+    },
+    {
+      "id": "M149",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Benedict Cumberbatch that is set in World War II?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/71580",
+          "label": "Benedict Cumberbatch"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "timePeriod",
+        "value": "World War II"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "timePeriod",
+          "value": "World War II"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 6,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/77965",
+          "label": "Morten Tyldum"
+        }
+      ]
+    },
+    {
+      "id": "M150",
+      "template": "act_directors",
+      "hops": 3,
+      "question": "Who directed a film starring Emma Stone that is set in Los Angeles?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/54693",
+          "label": "Emma Stone"
+        }
+      ],
+      "plot_constraint": {
+        "relation": "narrativeLocation",
+        "value": "Los Angeles"
+      },
+      "gold_steps": [
+        {
+          "op": "follow",
+          "relation": "starred_in"
+        },
+        {
+          "op": "filter",
+          "relation": "narrativeLocation",
+          "value": "Los Angeles"
+        },
+        {
+          "op": "follow",
+          "relation": "directed_by"
+        }
+      ],
+      "candidates": 2,
+      "keyword_equivalent": true,
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/136495",
+          "label": "Damien Chazelle"
+        }
+      ]
+    }
+  ]
+}

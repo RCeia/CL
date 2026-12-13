@@ -1,0 +1,31 @@
+2026-12-03 16:40:40,972 INFO p10_qa.run_qa: S3_base_mixed_dev: 75 questions, 0 already done, model qwen2.5:7b
+2026-12-03 16:42:14,876 INFO p10_qa.run_qa: S3_base_mixed_dev: 10/75 (9.4 s per question)
+2026-12-03 16:43:30,956 INFO p10_qa.run_qa: S3_base_mixed_dev: 20/75 (8.5 s per question)
+2026-12-03 16:44:51,979 INFO p10_qa.run_qa: S3_base_mixed_dev: 30/75 (8.4 s per question)
+2026-12-03 16:46:40,563 INFO p10_qa.run_qa: S3_base_mixed_dev: 40/75 (9.0 s per question)
+2026-12-03 16:48:41,295 INFO p10_qa.run_qa: S3_base_mixed_dev: 50/75 (9.6 s per question)
+2026-12-03 16:50:52,852 INFO p10_qa.run_qa: S3_base_mixed_dev: 60/75 (10.2 s per question)
+2026-12-03 16:53:22,790 INFO p10_qa.run_qa: S3_base_mixed_dev: 70/75 (10.9 s per question)
+2026-12-03 16:54:34,153 INFO p10_qa.run_qa: S3_base_mixed_dev: 75/75 (11.1 s per question)
+2026-12-03 16:54:34,168 INFO p10_qa.run_qa: S3_enriched_mixed_dev: 75 questions, 0 already done, model qwen2.5:7b
+2026-12-03 16:56:03,283 INFO p10_qa.run_qa: S3_enriched_mixed_dev: 10/75 (8.9 s per question)
+2026-12-03 16:57:45,690 INFO p10_qa.run_qa: S3_enriched_mixed_dev: 20/75 (9.6 s per question)
+2026-12-03 16:59:18,309 INFO p10_qa.run_qa: S3_enriched_mixed_dev: 30/75 (9.5 s per question)
+2026-12-03 17:02:08,860 INFO p10_qa.run_qa: S3_enriched_mixed_dev: 40/75 (11.4 s per question)
+2026-12-03 17:07:28,084 INFO p10_qa.run_qa: S3_enriched_mixed_dev: 50/75 (15.5 s per question)
+2026-12-03 17:15:02,196 INFO p10_qa.run_qa: S3_enriched_mixed_dev: 60/75 (20.5 s per question)
+2026-12-03 17:23:16,076 INFO p10_qa.run_qa: S3_enriched_mixed_dev: 70/75 (24.6 s per question)
+2026-12-03 17:27:52,410 INFO p10_qa.run_qa: S3_enriched_mixed_dev: 75/75 (26.6 s per question)
+2026-12-03 17:27:52,436 INFO p10_qa.run_qa: S3_base_template_dev: 45 questions, 0 already done, model qwen2.5:7b
+2026-12-03 17:29:26,477 INFO p10_qa.run_qa: S3_base_template_dev: 10/45 (9.4 s per question)
+2026-12-03 17:32:16,422 INFO p10_qa.run_qa: S3_base_template_dev: 20/45 (13.2 s per question)
+2026-12-03 17:35:38,343 INFO p10_qa.run_qa: S3_base_template_dev: 30/45 (15.5 s per question)
+2026-12-03 17:40:24,576 INFO p10_qa.run_qa: S3_base_template_dev: 40/45 (18.8 s per question)
+2026-12-03 17:42:30,897 INFO p10_qa.run_qa: S3_base_template_dev: 45/45 (19.5 s per question)
+2026-12-03 17:42:30,919 INFO p10_qa.run_qa: S3_enriched_template_dev: 45 questions, 0 already done, model qwen2.5:7b
+2026-12-03 17:46:16,889 INFO p10_qa.run_qa: S3_enriched_template_dev: 10/45 (22.6 s per question)
+2026-12-03 17:49:03,948 INFO p10_qa.run_qa: S3_enriched_template_dev: 20/45 (19.7 s per question)
+2026-12-03 17:51:44,840 INFO p10_qa.run_qa: S3_enriched_template_dev: 30/45 (18.5 s per question)
+2026-12-03 17:53:54,055 INFO p10_qa.run_qa: S3_enriched_template_dev: 40/45 (17.1 s per question)
+2026-12-03 17:55:08,853 INFO p10_qa.run_qa: S3_enriched_template_dev: 45/45 (16.8 s per question)
+2026-12-03 17:55:08,857 INFO __main__: Matrix finished

@@ -144,9 +144,14 @@ def score(settings: Settings) -> dict[str, Any]:
         "annotators": cohen_kappa(pairs_annotators),
         "claude_vs_team": {**cohen_kappa(pairs_claude),
                            "claude_precision": round(tp / claude_yes, 4) if claude_yes else None,
-                           "claude_recall": round(tp / human_yes, 4) if human_yes else None},
+                           "claude_recall": round(tp / human_yes, 4) if human_yes else None,
+                           "claude_accepts_we_reject": sum(1 for h, c in pairs_claude if c and not h),
+                           "claude_rejects_we_accept": sum(1 for h, c in pairs_claude if h and not c)},
         "questions_checked": len(per_question),
         "questions_exact": sum(q["exact"] for q in per_question),
+        # a question whose plot filter no candidate passes under our labels has no answer at all, so every system
+        # scores 0 on it; the systems are also compared on the questions that keep an answer
+        "questions_without_answer": sum(q["human_answers"] == 0 for q in per_question),
         "mean_f1_claude_gold_vs_team_gold": round(mean(q["f1"] for q in per_question), 4) if per_question else None,
         "per_question": per_question,
         "systems": {},
@@ -156,7 +161,7 @@ def score(settings: Settings) -> dict[str, Any]:
         for name, records in sorted(load_runs(settings.path("qa_runs")).items()):
             if not name.endswith("_mixed"):
                 continue
-            claude_f1, team_f1 = [], []
+            claude_f1, team_f1, answerable = [], [], []
             for question, answers in complete:
                 record = records.get(question["id"])
                 if record is None:
@@ -164,9 +169,15 @@ def score(settings: Settings) -> dict[str, Any]:
                 claude_f1.append(question_scores(record, question, enriched)["f1"])
                 team = {**question, "answers": [{"iri": a, "label": view.label(a)} for a in answers]}
                 team_f1.append(question_scores(record, team, enriched)["f1"])
+                if answers:
+                    answerable.append((claude_f1[-1], team_f1[-1]))
             if claude_f1:
                 report["systems"][name] = {"questions": len(claude_f1), "f1_claude_gold": round(mean(claude_f1), 4),
-                                           "f1_team_gold": round(mean(team_f1), 4)}
+                                           "f1_team_gold": round(mean(team_f1), 4), "answerable": len(answerable)}
+                if answerable:
+                    report["systems"][name].update(
+                        f1_claude_gold_answerable=round(mean(c for c, _ in answerable), 4),
+                        f1_team_gold_answerable=round(mean(h for _, h in answerable), 4))
     out = settings.path("reports_benchmark")
     write_json(out / "mixed_audit.json", report)
     (out / "mixed_audit.md").write_text(markdown(report), encoding="utf-8")

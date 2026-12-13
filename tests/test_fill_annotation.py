@@ -30,32 +30,51 @@ def audit_report(status: dict[str, int], team_s3: float = 0.7) -> dict:
     }
 
 
-def test_extraction_values_and_completeness():
-    text, done = fill.extraction_text(extraction_report({"agreed": 180, "adjudicated": 20}))
+def test_precision_and_recall_are_separate_checks():
+    report = extraction_report({"agreed": 180, "adjudicated": 20})
+    text, done = fill.precision_text(report)
     assert done
-    assert "precision 0.62" in text and "recall 0.48 at $\\geq$3/5" in text and "ECE 0.21" in text
-    assert "$\\kappa$ 0.71 on the facts and 0.65 on the overview values" in text and "85\\%" in text
-    _, done = fill.extraction_text(extraction_report({"agreed": 150, "single": 50}))
+    assert "\\cite{cohen1960kappa} 0.71 between us" in text and "the judge agrees with our labels on 85\\%" in text
+    assert "precision" not in text and "ECE" not in text  # our labels are used only to check the judge
+    _, done = fill.precision_text(extraction_report({"agreed": 150, "single": 50}))
     assert not done  # one annotator only: no kappa for those rows, so the value stays red
-    assert fill.extraction_text(extraction_report({"missing": 200}, annotated=0)) is None
+    assert fill.precision_text(extraction_report({"missing": 200}, annotated=0)) is None
+
+    text, done = fill.recall_text(report, {"items": 450, "exact": 0.72}, cite=False)
+    assert done and "recall 0.48 for facts at $\\geq$3/5" in text and "$\\kappa$ 0.65 between us on the values" in text
+    assert "exactly our values in 72\\% of the 450 cells" in text and "\\cite" not in text
+    no_recall = dict(report, recall={"annotated_cells": 0})
+    assert fill.recall_text(no_recall, None, cite=True) is None
 
 
-def test_audit_text_reports_system_order():
+def test_audit_text_reports_only_the_judge_check():
     text, done = fill.audit_text(audit_report({"agreed": 187}))
-    assert done and "$\\kappa$ 0.80 between annotators" in text and "24 of 30 questions" in text
-    assert "S3 scores 70.0\\% F1 under the team's gold against 68.0\\%" in text
-    assert text.endswith("the order of the systems does not change")  # base-graph runs are left out of the order
-    text, _ = fill.audit_text(audit_report({"agreed": 187}, team_s3=0.2))
-    assert text.endswith("becomes S1, B1, S3")
+    assert done and "$\\kappa$ 0.80 between us" in text and "the judge agrees with us on" in text
+    assert "F1" not in text and "order of the systems" not in text  # our labels are used only to check the judge
     _, done = fill.audit_text(audit_report({"agreed": 180, "disagreement": 7}))
     assert not done
 
 
-def test_tex_marks_incomplete_values_red(tmp_path, monkeypatch):
+def test_tex_says_only_what_was_done(tmp_path, monkeypatch):
     monkeypatch.setattr(fill, "OUT", tmp_path / "human_values.tex")
-    lines = fill.write_tex(("precision 0.62", False), ("$\\kappa$ 0.80", True), 150)
-    tex = "\n".join(lines)
-    assert "\\renewcommand{\\HumanExtraction}{\\pending{precision 0.62}}" in tex
-    assert "\\renewcommand{\\ReliabilitySource}{\\pending{team annotation of 150 facts}}" in tex
+    # precision labelled but incomplete, recall not started, audit complete
+    judge = fill.judge_summary(extraction_report({"agreed": 100}), None, audit_report({"agreed": 187}),
+                               {"precision": False, "audit": True})
+    tex = "\n".join(fill.write_tex(("precision 0.62", False), None, ("$\\kappa$ 0.80", True), 150, judge))
+    assert "\\renewcommand{\\HumanPrecision}{\\pending{precision 0.62}}" in tex
+    assert "\\renewcommand{\\ReliabilitySource}{\\pending{our labels on 150 facts}}" in tex
+    assert fill.NOT_RECALL in tex and "\\HumanRecall}" not in tex
     assert "\\renewcommand{\\HumanAudit}{$\\kappa$ 0.80}" in tex
+    assert "\\pending{on the samples we labelled ourselves, the judge agrees with us on 85\\% of the extracted facts " \
+           "and 90\\% of the audit pairs}" in tex
+    # nothing labelled: no file content beyond the header, so the report keeps its 'not finished' sentences
+    assert fill.judge_summary(extraction_report({"missing": 200}, annotated=0), None, {"claude_vs_team": {"items": 0}}, {}) is None
     assert fill.plain("$\\kappa$ 0.80, 85\\%, $\\geq$3/5") == "κ 0.80, 85%, ≥3/5"
+
+
+def test_a_labelled_subset_counts_as_done_and_says_its_size():
+    assert fill.complete({"missing": 140, "agreed": 50, "adjudicated": 10})
+    assert not fill.complete({"missing": 140, "agreed": 50, "disagreement": 10})
+    assert not fill.complete({"missing": 200})
+    assert "without seeing the other's labels, 60 of the extracted facts (of the 200 planned; 12 per agreement level)" in fill.precision_sentence(60)
+    assert "a sample of 200" in fill.precision_sentence(200)

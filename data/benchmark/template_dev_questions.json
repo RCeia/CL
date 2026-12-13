@@ -1,0 +1,1912 @@
+{
+  "graph": "data/rdf/base.ttl",
+  "summary": {
+    "questions": 45,
+    "by_hops": {
+      "1": 15,
+      "2": 15,
+      "3": 15
+    },
+    "by_template": {
+      "actor_costar_films": 4,
+      "actor_costars": 3,
+      "actor_directors": 3,
+      "actor_films": 3,
+      "director_actor_films": 4,
+      "director_actors": 3,
+      "director_films": 3,
+      "director_genres": 2,
+      "film_actor_films": 2,
+      "film_actors": 3,
+      "film_cast_directors": 4,
+      "film_director": 2,
+      "film_director_other_actors": 3,
+      "film_genres": 2,
+      "film_same_director": 2,
+      "film_writers": 2
+    },
+    "answers_per_question_mean": 6.69,
+    "single_answer_questions": 10
+  },
+  "questions": [
+    {
+      "id": "TD001",
+      "template": "actor_films",
+      "hops": 1,
+      "question": "Which films did Ezra Miller star in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/132157",
+          "label": "Ezra Miller"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?answer schema:actor <http://example.org/kl/resource/person/132157> .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/259316",
+          "label": "Fantastic Beasts and Where to Find Them"
+        }
+      ]
+    },
+    {
+      "id": "TD002",
+      "template": "director_films",
+      "hops": 1,
+      "question": "Which films did Marc Webb direct?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/87742",
+          "label": "Marc Webb"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?answer schema:director <http://example.org/kl/resource/person/87742> .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/1930",
+          "label": "The Amazing Spider-Man"
+        }
+      ]
+    },
+    {
+      "id": "TD003",
+      "template": "film_actors",
+      "hops": 1,
+      "question": "Which actors starred in Spider-Man?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/557",
+          "label": "Spider-Man"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/557> schema:actor ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/17051",
+          "label": "James Franco"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/18998",
+          "label": "Rosemary Harris"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/18999",
+          "label": "J.K. Simmons"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/19153",
+          "label": "Cliff Robertson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/19468",
+          "label": "Gerry Becker"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/205",
+          "label": "Kirsten Dunst"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/20580",
+          "label": "Joe Manganiello"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/2219",
+          "label": "Tobey Maguire"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/5293",
+          "label": "Willem Dafoe"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/5502",
+          "label": "Bill Nunn"
+        }
+      ]
+    },
+    {
+      "id": "TD004",
+      "template": "film_director",
+      "hops": 1,
+      "question": "Who directed Avengers: Endgame?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/299534",
+          "label": "Avengers: Endgame"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/299534> schema:director ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/19271",
+          "label": "Anthony Russo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/19272",
+          "label": "Joe Russo"
+        }
+      ]
+    },
+    {
+      "id": "TD005",
+      "template": "film_genres",
+      "hops": 1,
+      "question": "Which genres does Deadpool belong to?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/293660",
+          "label": "Deadpool"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/293660> schema:genre ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/genre/12",
+          "label": "Adventure"
+        },
+        {
+          "iri": "http://example.org/kl/resource/genre/28",
+          "label": "Action"
+        },
+        {
+          "iri": "http://example.org/kl/resource/genre/35",
+          "label": "Comedy"
+        }
+      ]
+    },
+    {
+      "id": "TD006",
+      "template": "film_writers",
+      "hops": 1,
+      "question": "Who wrote The Hangover?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/18785",
+          "label": "The Hangover"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/18785> kl:writer ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/52114",
+          "label": "Jon Lucas"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/52115",
+          "label": "Scott Moore"
+        }
+      ]
+    },
+    {
+      "id": "TD007",
+      "template": "actor_films",
+      "hops": 1,
+      "question": "Which films did Crispin Glover star in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1064",
+          "label": "Crispin Glover"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?answer schema:actor <http://example.org/kl/resource/person/1064> .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/105",
+          "label": "Back to the Future"
+        }
+      ]
+    },
+    {
+      "id": "TD008",
+      "template": "director_films",
+      "hops": 1,
+      "question": "Which films did Mike Newell direct?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/10723",
+          "label": "Mike Newell"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?answer schema:director <http://example.org/kl/resource/person/10723> .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/674",
+          "label": "Harry Potter and the Goblet of Fire"
+        }
+      ]
+    },
+    {
+      "id": "TD009",
+      "template": "film_actors",
+      "hops": 1,
+      "question": "Which actors starred in WALL·E?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/10681",
+          "label": "WALL·E"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/10681> schema:actor ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/10205",
+          "label": "Sigourney Weaver"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11074",
+          "label": "Kathy Najimy"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/167295",
+          "label": "John Cygan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/20753",
+          "label": "Fred Willard"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/24358",
+          "label": "Lori Alan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/60074",
+          "label": "Jeff Garlin"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/670",
+          "label": "Ben Burtt"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/72754",
+          "label": "Elissa Knight"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/78317",
+          "label": "Bob Bergen"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7907",
+          "label": "John Ratzenberger"
+        }
+      ]
+    },
+    {
+      "id": "TD010",
+      "template": "film_director",
+      "hops": 1,
+      "question": "Who directed Harry Potter and the Deathly Hallows: Part 2?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/12445",
+          "label": "Harry Potter and the Deathly Hallows: Part 2"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/12445> schema:director ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/11343",
+          "label": "David Yates"
+        }
+      ]
+    },
+    {
+      "id": "TD011",
+      "template": "film_genres",
+      "hops": 1,
+      "question": "Which genres does Parasite belong to?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/496243",
+          "label": "Parasite"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/496243> schema:genre ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/genre/18",
+          "label": "Drama"
+        },
+        {
+          "iri": "http://example.org/kl/resource/genre/35",
+          "label": "Comedy"
+        },
+        {
+          "iri": "http://example.org/kl/resource/genre/53",
+          "label": "Thriller"
+        }
+      ]
+    },
+    {
+      "id": "TD012",
+      "template": "film_writers",
+      "hops": 1,
+      "question": "Who wrote Split?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/381288",
+          "label": "Split"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/381288> kl:writer ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/11614",
+          "label": "M. Night Shyamalan"
+        }
+      ]
+    },
+    {
+      "id": "TD013",
+      "template": "actor_films",
+      "hops": 1,
+      "question": "Which films did Ed Harris star in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/228",
+          "label": "Ed Harris"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?answer schema:actor <http://example.org/kl/resource/person/228> .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/37165",
+          "label": "The Truman Show"
+        }
+      ]
+    },
+    {
+      "id": "TD014",
+      "template": "director_films",
+      "hops": 1,
+      "question": "Which films did Vicky Jenson direct?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/12058",
+          "label": "Vicky Jenson"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?answer schema:director <http://example.org/kl/resource/person/12058> .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/808",
+          "label": "Shrek"
+        }
+      ]
+    },
+    {
+      "id": "TD015",
+      "template": "film_actors",
+      "hops": 1,
+      "question": "Which actors starred in Pirates of the Caribbean: The Curse of the Black Pearl?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/22",
+          "label": "Pirates of the Caribbean: The Curse of the Black Pearl"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/22> schema:actor ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/114",
+          "label": "Orlando Bloom"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/116",
+          "label": "Keira Knightley"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/118",
+          "label": "Geoffrey Rush"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1709",
+          "label": "Jack Davenport"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1710",
+          "label": "Lee Arenberg"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1711",
+          "label": "Mackenzie Crook"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1712",
+          "label": "Damian O'Hare"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1713",
+          "label": "Giles New"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/378",
+          "label": "Jonathan Pryce"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/85",
+          "label": "Johnny Depp"
+        }
+      ]
+    },
+    {
+      "id": "TD016",
+      "template": "actor_costars",
+      "hops": 2,
+      "question": "Which actors starred alongside James Northcote?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1362119",
+          "label": "James Northcote"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/1362119> , ?answer . FILTER (?answer != <http://example.org/kl/resource/person/1362119>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/116",
+          "label": "Keira Knightley"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1247",
+          "label": "Matthew Goode"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/139549",
+          "label": "Rory Kinnear"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/213394",
+          "label": "Matthew Beard"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/2983",
+          "label": "Mark Strong"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/43034",
+          "label": "Tom Goodman-Hill"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/4391",
+          "label": "Charles Dance"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/71580",
+          "label": "Benedict Cumberbatch"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/85718",
+          "label": "Allen Leech"
+        }
+      ]
+    },
+    {
+      "id": "TD017",
+      "template": "actor_directors",
+      "hops": 2,
+      "question": "Who directed the films that Gabriel Iglesias starred in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/86498",
+          "label": "Gabriel Iglesias"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/86498> ; schema:director ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1684652",
+          "label": "Adrian Molina"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/8",
+          "label": "Lee Unkrich"
+        }
+      ]
+    },
+    {
+      "id": "TD018",
+      "template": "director_actors",
+      "hops": 2,
+      "question": "Which actors starred in films directed by Ryan Coogler?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1056121",
+          "label": "Ryan Coogler"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:director <http://example.org/kl/resource/person/1056121> ; schema:actor ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1083010",
+          "label": "Letitia Wright"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1225953",
+          "label": "Sterling K. Brown"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1267329",
+          "label": "Lupita Nyong'o"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/135651",
+          "label": "Michael B. Jordan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1447932",
+          "label": "Winston Duke"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/172069",
+          "label": "Chadwick Boseman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/206919",
+          "label": "Daniel Kaluuya"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7060",
+          "label": "Martin Freeman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/82104",
+          "label": "Danai Gurira"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/9780",
+          "label": "Angela Bassett"
+        }
+      ]
+    },
+    {
+      "id": "TD019",
+      "template": "director_genres",
+      "hops": 2,
+      "question": "Which genres appear in films directed by Scott Derrickson?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/55499",
+          "label": "Scott Derrickson"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:director <http://example.org/kl/resource/person/55499> ; schema:genre ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/genre/12",
+          "label": "Adventure"
+        },
+        {
+          "iri": "http://example.org/kl/resource/genre/14",
+          "label": "Fantasy"
+        },
+        {
+          "iri": "http://example.org/kl/resource/genre/28",
+          "label": "Action"
+        }
+      ]
+    },
+    {
+      "id": "TD020",
+      "template": "film_actor_films",
+      "hops": 2,
+      "question": "In which other films did the cast of Star Wars: The Force Awakens star?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/140607",
+          "label": "Star Wars: The Force Awakens"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/140607> schema:actor ?actor . ?answer schema:actor ?actor . FILTER (?answer != <http://example.org/kl/resource/film/140607>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/121",
+          "label": "The Lord of the Rings: The Two Towers"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/122",
+          "label": "The Lord of the Rings: The Return of the King"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/1891",
+          "label": "The Empire Strikes Back"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/284054",
+          "label": "Black Panther"
+        }
+      ]
+    },
+    {
+      "id": "TD021",
+      "template": "film_same_director",
+      "hops": 2,
+      "question": "Which other films were directed by the director of Iron Man?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/1726",
+          "label": "Iron Man"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/1726> schema:director ?director . ?answer schema:director ?director . FILTER (?answer != <http://example.org/kl/resource/film/1726>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/10138",
+          "label": "Iron Man 2"
+        }
+      ]
+    },
+    {
+      "id": "TD022",
+      "template": "actor_costars",
+      "hops": 2,
+      "question": "Which actors starred alongside Elizabeth Olsen?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/550843",
+          "label": "Elizabeth Olsen"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/550843> , ?answer . FILTER (?answer != <http://example.org/kl/resource/person/550843>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1245",
+          "label": "Scarlett Johansson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/16828",
+          "label": "Chris Evans"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/172069",
+          "label": "Chadwick Boseman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/17604",
+          "label": "Jeremy Renner"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1896",
+          "label": "Don Cheadle"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/3223",
+          "label": "Robert Downey Jr."
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/53650",
+          "label": "Anthony Mackie"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/60898",
+          "label": "Sebastian Stan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6162",
+          "label": "Paul Bettany"
+        }
+      ]
+    },
+    {
+      "id": "TD023",
+      "template": "actor_directors",
+      "hops": 2,
+      "question": "Who directed the films that Jaime Camil starred in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/545087",
+          "label": "Jaime Camil"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/545087> ; schema:director ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1684652",
+          "label": "Adrian Molina"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/8",
+          "label": "Lee Unkrich"
+        }
+      ]
+    },
+    {
+      "id": "TD024",
+      "template": "director_actors",
+      "hops": 2,
+      "question": "Which actors starred in films directed by Frank Darabont?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4027",
+          "label": "Frank Darabont"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:director <http://example.org/kl/resource/person/4027> ; schema:actor ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/12645",
+          "label": "Jeffrey DeMunn"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/12834",
+          "label": "Barry Pepper"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/192",
+          "label": "Morgan Freeman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/2169",
+          "label": "Michael Jeter"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/2505",
+          "label": "James Cromwell"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/31",
+          "label": "Tom Hanks"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/4029",
+          "label": "Bob Gunton"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/504",
+          "label": "Tim Robbins"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/5149",
+          "label": "Bonnie Hunt"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/52",
+          "label": "David Morse"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/61981",
+          "label": "Michael Clarke Duncan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6573",
+          "label": "William Sadler"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6574",
+          "label": "Clancy Brown"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6575",
+          "label": "Gil Bellows"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6576",
+          "label": "Mark Rolston"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6577",
+          "label": "James Whitmore"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6804",
+          "label": "Graham Greene"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6806",
+          "label": "Doug Hutchison"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6807",
+          "label": "Sam Rockwell"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/92119",
+          "label": "Larry Brandenburg"
+        }
+      ]
+    },
+    {
+      "id": "TD025",
+      "template": "director_genres",
+      "hops": 2,
+      "question": "Which genres appear in films directed by David Ayer?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/19769",
+          "label": "David Ayer"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:director <http://example.org/kl/resource/person/19769> ; schema:genre ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/genre/12",
+          "label": "Adventure"
+        },
+        {
+          "iri": "http://example.org/kl/resource/genre/14",
+          "label": "Fantasy"
+        },
+        {
+          "iri": "http://example.org/kl/resource/genre/28",
+          "label": "Action"
+        }
+      ]
+    },
+    {
+      "id": "TD026",
+      "template": "film_actor_films",
+      "hops": 2,
+      "question": "In which other films did the cast of Harry Potter and the Order of the Phoenix star?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/675",
+          "label": "Harry Potter and the Order of the Phoenix"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/675> schema:actor ?actor . ?answer schema:actor ?actor . FILTER (?answer != <http://example.org/kl/resource/film/675>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/12444",
+          "label": "Harry Potter and the Deathly Hallows: Part 1"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/12445",
+          "label": "Harry Potter and the Deathly Hallows: Part 2"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/155",
+          "label": "The Dark Knight"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/272",
+          "label": "Batman Begins"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/49026",
+          "label": "The Dark Knight Rises"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/550",
+          "label": "Fight Club"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/671",
+          "label": "Harry Potter and the Philosopher's Stone"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/672",
+          "label": "Harry Potter and the Chamber of Secrets"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/673",
+          "label": "Harry Potter and the Prisoner of Azkaban"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/674",
+          "label": "Harry Potter and the Goblet of Fire"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/767",
+          "label": "Harry Potter and the Half-Blood Prince"
+        }
+      ]
+    },
+    {
+      "id": "TD027",
+      "template": "film_same_director",
+      "hops": 2,
+      "question": "Which other films were directed by the director of Fight Club?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/550",
+          "label": "Fight Club"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/550> schema:director ?director . ?answer schema:director ?director . FILTER (?answer != <http://example.org/kl/resource/film/550>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/210577",
+          "label": "Gone Girl"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/807",
+          "label": "Se7en"
+        }
+      ]
+    },
+    {
+      "id": "TD028",
+      "template": "actor_costars",
+      "hops": 2,
+      "question": "Which actors starred alongside Carrie Coon?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1308445",
+          "label": "Carrie Coon"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/1308445> , ?answer . FILTER (?answer != <http://example.org/kl/resource/person/1308445>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/10882",
+          "label": "Rosamund Pike"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11663",
+          "label": "Patrick Fugit"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1294",
+          "label": "Missi Pyle"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/15412",
+          "label": "David Clennon"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/21165",
+          "label": "Kim Dickens"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/41686",
+          "label": "Neil Patrick Harris"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/52878",
+          "label": "Lisa Banes"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/80602",
+          "label": "Tyler Perry"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/880",
+          "label": "Ben Affleck"
+        }
+      ]
+    },
+    {
+      "id": "TD029",
+      "template": "actor_directors",
+      "hops": 2,
+      "question": "Who directed the films that Til Schweiger starred in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1844",
+          "label": "Til Schweiger"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/1844> ; schema:director ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/138",
+          "label": "Quentin Tarantino"
+        }
+      ]
+    },
+    {
+      "id": "TD030",
+      "template": "director_actors",
+      "hops": 2,
+      "question": "Which actors starred in films directed by Robert Zemeckis?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/24",
+          "label": "Robert Zemeckis"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:director <http://example.org/kl/resource/person/24> ; schema:actor ?answer .\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1062",
+          "label": "Christopher Lloyd"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1063",
+          "label": "Lea Thompson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1064",
+          "label": "Crispin Glover"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1065",
+          "label": "Thomas F. Wilson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1066",
+          "label": "Claudia Wells"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1067",
+          "label": "Marc McClure"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1068",
+          "label": "Wendie Jo Sperber"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1069",
+          "label": "George DiCenzo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1070",
+          "label": "Frances Lee McCain"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/204997",
+          "label": "Hanna Hall"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/31",
+          "label": "Tom Hanks"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/32",
+          "label": "Robin Wright"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/33",
+          "label": "Gary Sinise"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/34",
+          "label": "Mykelti Williamson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/35",
+          "label": "Sally Field"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/37821",
+          "label": "Michael Conner Humphreys"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/3817610",
+          "label": "Rebecca Williams"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/521",
+          "label": "Michael J. Fox"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6751",
+          "label": "Siobhan Fallon Hogan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/9640",
+          "label": "Haley Joel Osment"
+        }
+      ]
+    },
+    {
+      "id": "TD031",
+      "template": "actor_costar_films",
+      "hops": 3,
+      "question": "Which films without Eli Roth star actors who starred alongside Eli Roth?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/16847",
+          "label": "Eli Roth"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/16847> , ?costar . FILTER (?costar != <http://example.org/kl/resource/person/16847>) ?answer schema:actor ?costar . FILTER NOT EXISTS { ?answer schema:actor <http://example.org/kl/resource/person/16847> }\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/550",
+          "label": "Fight Club"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/68718",
+          "label": "Django Unchained"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/807",
+          "label": "Se7en"
+        }
+      ]
+    },
+    {
+      "id": "TD032",
+      "template": "director_actor_films",
+      "hops": 3,
+      "question": "Which films not directed by Peyton Reed star actors from films directed by Peyton Reed?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/59026",
+          "label": "Peyton Reed"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?own schema:director <http://example.org/kl/resource/person/59026> ; schema:actor ?actor . ?answer schema:actor ?actor . FILTER NOT EXISTS { ?answer schema:director <http://example.org/kl/resource/person/59026> }\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/100402",
+          "label": "Captain America: The Winter Soldier"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/135397",
+          "label": "Jurassic World"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/271110",
+          "label": "Captain America: Civil War"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/286217",
+          "label": "The Martian"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/299534",
+          "label": "Avengers: Endgame"
+        }
+      ]
+    },
+    {
+      "id": "TD033",
+      "template": "film_cast_directors",
+      "hops": 3,
+      "question": "Who directed the other films that the cast of Wonder Woman starred in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/297762",
+          "label": "Wonder Woman"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/297762> schema:actor ?actor . ?film schema:actor ?actor ; schema:director ?answer . FILTER (?film != <http://example.org/kl/resource/film/297762>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/11218",
+          "label": "Alfonso Cuarón"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/15217",
+          "label": "Zack Snyder"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/24",
+          "label": "Robert Zemeckis"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/578",
+          "label": "Ridley Scott"
+        }
+      ]
+    },
+    {
+      "id": "TD034",
+      "template": "film_director_other_actors",
+      "hops": 3,
+      "question": "Which actors starred in the other films by the director of Captain America: Civil War?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/271110",
+          "label": "Captain America: Civil War"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/271110> schema:director ?director . ?film schema:director ?director ; schema:actor ?answer . FILTER (?film != <http://example.org/kl/resource/film/271110>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1018947",
+          "label": "Maximiliano Hernández"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/103",
+          "label": "Mark Ruffalo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1136406",
+          "label": "Tom Holland"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1245",
+          "label": "Scarlett Johansson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/16828",
+          "label": "Chris Evans"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/16851",
+          "label": "Josh Brolin"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/172069",
+          "label": "Chadwick Boseman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/17604",
+          "label": "Jeremy Renner"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1896",
+          "label": "Don Cheadle"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/22226",
+          "label": "Paul Rudd"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/2231",
+          "label": "Samuel L. Jackson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/3223",
+          "label": "Robert Downey Jr."
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/4135",
+          "label": "Robert Redford"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/53650",
+          "label": "Anthony Mackie"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/60898",
+          "label": "Sebastian Stan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/71189",
+          "label": "Cobie Smulders"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/71580",
+          "label": "Benedict Cumberbatch"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/74568",
+          "label": "Chris Hemsworth"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/81685",
+          "label": "Frank Grillo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/84247",
+          "label": "Emily VanCamp"
+        }
+      ]
+    },
+    {
+      "id": "TD035",
+      "template": "actor_costar_films",
+      "hops": 3,
+      "question": "Which films without Tomas Arana star actors who starred alongside Tomas Arana?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/941",
+          "label": "Tomas Arana"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/941> , ?costar . FILTER (?costar != <http://example.org/kl/resource/person/941>) ?answer schema:actor ?costar . FILTER NOT EXISTS { ?answer schema:actor <http://example.org/kl/resource/person/941> }\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/118340",
+          "label": "Guardians of the Galaxy"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/297762",
+          "label": "Wonder Woman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/475557",
+          "label": "Joker"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/671",
+          "label": "Harry Potter and the Philosopher's Stone"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/672",
+          "label": "Harry Potter and the Chamber of Secrets"
+        }
+      ]
+    },
+    {
+      "id": "TD036",
+      "template": "director_actor_films",
+      "hops": 3,
+      "question": "Which films not directed by Quentin Tarantino star actors from films directed by Quentin Tarantino?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/138",
+          "label": "Quentin Tarantino"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?own schema:director <http://example.org/kl/resource/person/138> ; schema:actor ?actor . ?answer schema:actor ?actor . FILTER NOT EXISTS { ?answer schema:director <http://example.org/kl/resource/person/138> }\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/100402",
+          "label": "Captain America: The Winter Soldier"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/10138",
+          "label": "Iron Man 2"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/106646",
+          "label": "The Wolf of Wall Street"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/11324",
+          "label": "Shutter Island"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/1771",
+          "label": "Captain America: The First Avenger"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/27205",
+          "label": "Inception"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/550",
+          "label": "Fight Club"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/597",
+          "label": "Titanic"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/634649",
+          "label": "Spider-Man: No Way Home"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/807",
+          "label": "Se7en"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/9806",
+          "label": "The Incredibles"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/99861",
+          "label": "Avengers: Age of Ultron"
+        }
+      ]
+    },
+    {
+      "id": "TD037",
+      "template": "film_cast_directors",
+      "hops": 3,
+      "question": "Who directed the other films that the cast of Mad Max: Fury Road starred in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/76341",
+          "label": "Mad Max: Fury Road"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/76341> schema:actor ?actor . ?film schema:actor ?actor ; schema:director ?answer . FILTER (?film != <http://example.org/kl/resource/film/76341>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/223",
+          "label": "Alejandro G. Iñárritu"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/525",
+          "label": "Christopher Nolan"
+        }
+      ]
+    },
+    {
+      "id": "TD038",
+      "template": "film_director_other_actors",
+      "hops": 3,
+      "question": "Which actors starred in the other films by the director of Gladiator?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/98",
+          "label": "Gladiator"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/98> schema:director ?director . ?film schema:director ?director ; schema:actor ?answer . FILTER (?film != <http://example.org/kl/resource/film/98>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1892",
+          "label": "Matt Damon"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/41091",
+          "label": "Kristen Wiig"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/454",
+          "label": "Michael Peña"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/48",
+          "label": "Sean Bean"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/51072",
+          "label": "Kate Mara"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/5294",
+          "label": "Chiwetel Ejiofor"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/60898",
+          "label": "Sebastian Stan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/76547",
+          "label": "Aksel Hennie"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/83002",
+          "label": "Jessica Chastain"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/8447",
+          "label": "Jeff Daniels"
+        }
+      ]
+    },
+    {
+      "id": "TD039",
+      "template": "actor_costar_films",
+      "hops": 3,
+      "question": "Which films without Elie Docter star actors who starred alongside Elie Docter?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/84491",
+          "label": "Elie Docter"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/84491> , ?costar . FILTER (?costar != <http://example.org/kl/resource/person/84491>) ?answer schema:actor ?costar . FILTER NOT EXISTS { ?answer schema:actor <http://example.org/kl/resource/person/84491> }\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/10681",
+          "label": "WALL·E"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/585",
+          "label": "Monsters, Inc."
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/862",
+          "label": "Toy Story"
+        }
+      ]
+    },
+    {
+      "id": "TD040",
+      "template": "director_actor_films",
+      "hops": 3,
+      "question": "Which films not directed by Joe Johnston star actors from films directed by Joe Johnston?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/4945",
+          "label": "Joe Johnston"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?own schema:director <http://example.org/kl/resource/person/4945> ; schema:actor ?actor . ?answer schema:actor ?actor . FILTER NOT EXISTS { ?answer schema:director <http://example.org/kl/resource/person/4945> }\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/100402",
+          "label": "Captain America: The Winter Soldier"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/101299",
+          "label": "The Hunger Games: Catching Fire"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/10138",
+          "label": "Iron Man 2"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/12444",
+          "label": "Harry Potter and the Deathly Hallows: Part 1"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/24428",
+          "label": "The Avengers"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/271110",
+          "label": "Captain America: Civil War"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/286217",
+          "label": "The Martian"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/299534",
+          "label": "Avengers: Endgame"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/299536",
+          "label": "Avengers: Infinity War"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/49051",
+          "label": "The Hobbit: An Unexpected Journey"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/603",
+          "label": "The Matrix"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/672",
+          "label": "Harry Potter and the Chamber of Secrets"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/680",
+          "label": "Pulp Fiction"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/68718",
+          "label": "Django Unchained"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/70160",
+          "label": "The Hunger Games"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/9806",
+          "label": "The Incredibles"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/99861",
+          "label": "Avengers: Age of Ultron"
+        }
+      ]
+    },
+    {
+      "id": "TD041",
+      "template": "film_cast_directors",
+      "hops": 3,
+      "question": "Who directed the other films that the cast of Iron Man 2 starred in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/10138",
+          "label": "Iron Man 2"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/10138> schema:actor ?actor . ?film schema:actor ?actor ; schema:director ?answer . FILTER (?film != <http://example.org/kl/resource/film/10138>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/1108",
+          "label": "Shane Black"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11181",
+          "label": "Kenneth Branagh"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/12891",
+          "label": "Joss Whedon"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1293994",
+          "label": "Jon Watts"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/138",
+          "label": "Quentin Tarantino"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/15277",
+          "label": "Jon Favreau"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/19271",
+          "label": "Anthony Russo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/19272",
+          "label": "Joe Russo"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/4027",
+          "label": "Frank Darabont"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/4945",
+          "label": "Joe Johnston"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7087",
+          "label": "Brad Bird"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7467",
+          "label": "David Fincher"
+        }
+      ]
+    },
+    {
+      "id": "TD042",
+      "template": "film_director_other_actors",
+      "hops": 3,
+      "question": "Which actors starred in the other films by the director of Up?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/14160",
+          "label": "Up"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/14160> schema:director ?director . ?film schema:director ?director ; schema:actor ?answer . FILTER (?film != <http://example.org/kl/resource/film/14160>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/10",
+          "label": "Bob Peterson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1230",
+          "label": "John Goodman"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/125167",
+          "label": "Mindy Kaling"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/1371894",
+          "label": "Kaitlyn Dias"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/169200",
+          "label": "Phyllis Smith"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/19278",
+          "label": "Bill Hader"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/196502",
+          "label": "Paula Poundstone"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/21125",
+          "label": "Richard Kind"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/2882",
+          "label": "Diane Lane"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/5563",
+          "label": "James Coburn"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/56322",
+          "label": "Amy Poehler"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/59258",
+          "label": "Lewis Black"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/6677",
+          "label": "Kyle MacLachlan"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7884",
+          "label": "Daniel Gerson"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7904",
+          "label": "Billy Crystal"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7905",
+          "label": "Mary Gibbs"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7906",
+          "label": "Jennifer Tilly"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7907",
+          "label": "John Ratzenberger"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/7908",
+          "label": "Frank Oz"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/884",
+          "label": "Steve Buscemi"
+        }
+      ]
+    },
+    {
+      "id": "TD043",
+      "template": "actor_costar_films",
+      "hops": 3,
+      "question": "Which films without Anne Hathaway star actors who starred alongside Anne Hathaway?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1813",
+          "label": "Anne Hathaway"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?film schema:actor <http://example.org/kl/resource/person/1813> , ?costar . FILTER (?costar != <http://example.org/kl/resource/person/1813>) ?answer schema:actor ?costar . FILTER NOT EXISTS { ?answer schema:actor <http://example.org/kl/resource/person/1813> }\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/106646",
+          "label": "The Wolf of Wall Street"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/155",
+          "label": "The Dark Knight"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/272",
+          "label": "Batman Begins"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/27205",
+          "label": "Inception"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/278",
+          "label": "The Shawshank Redemption"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/286217",
+          "label": "The Martian"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/673",
+          "label": "Harry Potter and the Prisoner of Azkaban"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/675",
+          "label": "Harry Potter and the Order of the Phoenix"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/70160",
+          "label": "The Hunger Games"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/76341",
+          "label": "Mad Max: Fury Road"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/807",
+          "label": "Se7en"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/808",
+          "label": "Shrek"
+        }
+      ]
+    },
+    {
+      "id": "TD044",
+      "template": "director_actor_films",
+      "hops": 3,
+      "question": "Which films not directed by Martin Scorsese star actors from films directed by Martin Scorsese?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/person/1032",
+          "label": "Martin Scorsese"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  ?own schema:director <http://example.org/kl/resource/person/1032> ; schema:actor ?actor . ?answer schema:actor ?actor . FILTER NOT EXISTS { ?answer schema:director <http://example.org/kl/resource/person/1032> }\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/film/157336",
+          "label": "Interstellar"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/198663",
+          "label": "The Maze Runner"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/24428",
+          "label": "The Avengers"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/27205",
+          "label": "Inception"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/274",
+          "label": "The Silence of the Lambs"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/281957",
+          "label": "The Revenant"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/284053",
+          "label": "Thor: Ragnarok"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/297761",
+          "label": "Suicide Squad"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/299534",
+          "label": "Avengers: Endgame"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/299536",
+          "label": "Avengers: Infinity War"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/315635",
+          "label": "Spider-Man: Homecoming"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/597",
+          "label": "Titanic"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/634649",
+          "label": "Spider-Man: No Way Home"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/68718",
+          "label": "Django Unchained"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/68721",
+          "label": "Iron Man 3"
+        },
+        {
+          "iri": "http://example.org/kl/resource/film/99861",
+          "label": "Avengers: Age of Ultron"
+        }
+      ]
+    },
+    {
+      "id": "TD045",
+      "template": "film_cast_directors",
+      "hops": 3,
+      "question": "Who directed the other films that the cast of Harry Potter and the Goblet of Fire starred in?",
+      "topic_entities": [
+        {
+          "iri": "http://example.org/kl/resource/film/674",
+          "label": "Harry Potter and the Goblet of Fire"
+        }
+      ],
+      "sparql": "PREFIX schema: <http://schema.org/>\nPREFIX kl: <http://example.org/kl/ontology#>\nSELECT DISTINCT ?answer WHERE {\n  <http://example.org/kl/resource/film/674> schema:actor ?actor . ?film schema:actor ?actor ; schema:director ?answer . FILTER (?film != <http://example.org/kl/resource/film/674>)\n}",
+      "answers": [
+        {
+          "iri": "http://example.org/kl/resource/person/10965",
+          "label": "Chris Columbus"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11218",
+          "label": "Alfonso Cuarón"
+        },
+        {
+          "iri": "http://example.org/kl/resource/person/11343",
+          "label": "David Yates"
+        }
+      ]
+    }
+  ]
+}

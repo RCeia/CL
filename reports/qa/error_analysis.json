@@ -1,0 +1,529 @@
+{
+  "question_set": "mixed",
+  "oracle": {
+    "all": {
+      "f1": 0.5862,
+      "questions_perfect": 62,
+      "questions_missing_answers": 58,
+      "questions_extra_answers": 48
+    },
+    "by_relation": {
+      "antagonistType": 0.6348,
+      "narrativeLocation": 0.6094,
+      "plotEvent": 0.4688,
+      "protagonistAgeGroup": 0.5121,
+      "protagonistGoal": 0.4242,
+      "protagonistOccupation": 0.7556,
+      "settingEnvironment": 0.7141,
+      "theme": 0.5756,
+      "timePeriod": 0.597
+    }
+  },
+  "systems": {
+    "S1_enriched_mixed": {
+      "questions": 150,
+      "causes": {
+        "correct": 39,
+        "extraction": 33,
+        "no plot filter": 2,
+        "wrong plot relation": 12,
+        "wrong plot value": 1,
+        "wrong metadata path": 63
+      },
+      "gold_walk_rank": {
+        "1": 72
+      },
+      "by_group": {
+        "relation=antagonistType": {
+          "correct": 4,
+          "extraction": 4,
+          "wrong metadata path": 8
+        },
+        "relation=narrativeLocation": {
+          "wrong plot relation": 12,
+          "correct": 4
+        },
+        "relation=plotEvent": {
+          "extraction": 5,
+          "correct": 4,
+          "wrong metadata path": 7
+        },
+        "relation=protagonistAgeGroup": {
+          "extraction": 8,
+          "correct": 2,
+          "wrong metadata path": 7
+        },
+        "relation=protagonistGoal": {
+          "extraction": 5,
+          "correct": 2,
+          "no plot filter": 1,
+          "wrong metadata path": 9
+        },
+        "relation=protagonistOccupation": {
+          "wrong metadata path": 8,
+          "correct": 5,
+          "extraction": 1,
+          "no plot filter": 1
+        },
+        "relation=settingEnvironment": {
+          "extraction": 2,
+          "correct": 7,
+          "wrong metadata path": 7,
+          "wrong plot value": 1
+        },
+        "relation=theme": {
+          "extraction": 4,
+          "correct": 4,
+          "wrong metadata path": 9
+        },
+        "relation=timePeriod": {
+          "extraction": 4,
+          "correct": 7,
+          "wrong metadata path": 8
+        },
+        "template=act_directors": {
+          "wrong metadata path": 11,
+          "wrong plot relation": 2,
+          "correct": 10,
+          "wrong plot value": 1,
+          "extraction": 6
+        },
+        "template=act_films": {
+          "wrong metadata path": 11,
+          "correct": 13,
+          "extraction": 3,
+          "wrong plot relation": 2,
+          "no plot filter": 1
+        },
+        "template=dir_actors": {
+          "wrong metadata path": 22,
+          "correct": 3,
+          "wrong plot relation": 3,
+          "extraction": 1,
+          "no plot filter": 1
+        },
+        "template=dir_films": {
+          "extraction": 15,
+          "wrong metadata path": 3,
+          "wrong plot relation": 2,
+          "correct": 10
+        },
+        "template=film_cast_films": {
+          "wrong metadata path": 16,
+          "extraction": 8,
+          "wrong plot relation": 3,
+          "correct": 3
+        }
+      },
+      "examples": {
+        "extraction": [
+          "M001: Which films directed by Christopher Nolan whose protagonist wants success? | gold: follow directed > filter protagonistGoal = success | system: follow directed > filter protagonistGoal = success",
+          "M002: Which films directed by Frank Darabont that are set in the early 20th century? | gold: follow directed > filter timePeriod = early 20th century | system: follow directed > filter timePeriod = early 20th century",
+          "M003: Which films directed by Peter Jackson whose protagonist is a young adult? | gold: follow directed > filter protagonistAgeGroup = young adult | system: follow directed > filter protagonistAgeGroup = young adult via starred_in",
+          "M006: Which films directed by Anthony Russo that are about friendship? | gold: follow directed > filter theme = friendship | system: follow directed > filter theme = friendship"
+        ],
+        "wrong metadata path": [
+          "M004: Which films directed by Quentin Tarantino whose protagonist is an assassin? | gold: follow directed > filter protagonistOccupation = assassin | system: follow directed > follow cast > filter protagonistOccupation = assassin via starred_in",
+          "M013: Which films directed by David Fincher whose protagonist is a businessperson? | gold: follow directed > filter protagonistOccupation = businessperson | system: follow directed > follow cast > filter protagonistOccupation = businessperson via starred_in",
+          "M022: Which films directed by Ridley Scott whose protagonist is a soldier? | gold: follow directed > filter protagonistOccupation = soldier | system: follow directed > follow cast > filter protagonistOccupation = soldier via starred_in",
+          "M031: Which films starring Ian Holm that are set in the mountains? | gold: follow starred_in > filter settingEnvironment = mountains | system: follow starred_in > filter settingEnvironment = mountains > filter cast =  via directed"
+        ],
+        "wrong plot relation": [
+          "M005: Which films directed by Quentin Tarantino that are set in United States? | gold: follow directed > filter narrativeLocation = United States | system: follow directed > filter settingEnvironment = United States",
+          "M014: Which films directed by Jon Watts that are set in United States? | gold: follow directed > filter narrativeLocation = United States | system: follow directed > filter settingEnvironment = United States",
+          "M036: Which films starring Robert Downey Jr. that are set in New York City? | gold: follow starred_in > filter narrativeLocation = New York City | system: follow starred_in > filter settingEnvironment = New York City > filter settingEnvironment =  via cast",
+          "M054: Which films starring Tom Holland that are set in United States? | gold: follow starred_in > filter narrativeLocation = United States | system: follow starred_in > filter settingEnvironment = United States > filter settingEnvironment = United States"
+        ],
+        "no plot filter": [
+          "M038: Which films starring Joseph Gordon-Levitt whose protagonist wants to protect someone? | gold: follow starred_in > filter protagonistGoal = protect someone | system: follow starred_in",
+          "M117: Which actors who worked with George Miller starred in a film whose protagonist is a spy? | gold: follow directed > follow cast > filter protagonistOccupation = spy via starred_in | system: follow starred_in"
+        ],
+        "wrong plot value": [
+          "M127: Who directed a film starring Brad Pitt that is set in a city? | gold: follow starred_in > filter settingEnvironment = urban > follow directed_by | system: follow starred_in > filter settingEnvironment = city > follow directed_by"
+        ]
+      }
+    },
+    "S2_enriched_mixed": {
+      "questions": 150,
+      "causes": {
+        "correct": 27,
+        "extraction": 16,
+        "no plot filter": 67,
+        "wrong plot relation": 3,
+        "wrong plot value": 1,
+        "wrong metadata path": 36
+      },
+      "gold_walk_rank": {
+        "1": 43
+      },
+      "by_group": {
+        "relation=antagonistType": {
+          "correct": 5,
+          "extraction": 2,
+          "no plot filter": 6,
+          "wrong metadata path": 3
+        },
+        "relation=narrativeLocation": {
+          "wrong metadata path": 1,
+          "correct": 1,
+          "no plot filter": 13,
+          "extraction": 1
+        },
+        "relation=plotEvent": {
+          "correct": 2,
+          "extraction": 2,
+          "wrong metadata path": 6,
+          "no plot filter": 6
+        },
+        "relation=protagonistAgeGroup": {
+          "extraction": 3,
+          "correct": 3,
+          "wrong metadata path": 8,
+          "no plot filter": 3
+        },
+        "relation=protagonistGoal": {
+          "extraction": 2,
+          "no plot filter": 9,
+          "correct": 2,
+          "wrong metadata path": 3,
+          "wrong plot value": 1
+        },
+        "relation=protagonistOccupation": {
+          "extraction": 1,
+          "no plot filter": 6,
+          "correct": 5,
+          "wrong metadata path": 3
+        },
+        "relation=settingEnvironment": {
+          "extraction": 2,
+          "no plot filter": 7,
+          "correct": 3,
+          "wrong metadata path": 4,
+          "wrong plot relation": 1
+        },
+        "relation=theme": {
+          "no plot filter": 7,
+          "correct": 1,
+          "extraction": 3,
+          "wrong plot relation": 1,
+          "wrong metadata path": 5
+        },
+        "relation=timePeriod": {
+          "no plot filter": 10,
+          "correct": 5,
+          "wrong metadata path": 3,
+          "wrong plot relation": 1
+        },
+        "template=act_directors": {
+          "no plot filter": 15,
+          "extraction": 1,
+          "correct": 7,
+          "wrong metadata path": 6,
+          "wrong plot relation": 1
+        },
+        "template=act_films": {
+          "no plot filter": 13,
+          "correct": 6,
+          "extraction": 2,
+          "wrong metadata path": 8,
+          "wrong plot relation": 1
+        },
+        "template=dir_actors": {
+          "no plot filter": 16,
+          "wrong plot relation": 1,
+          "wrong metadata path": 8,
+          "extraction": 5
+        },
+        "template=dir_films": {
+          "extraction": 8,
+          "no plot filter": 7,
+          "wrong metadata path": 1,
+          "correct": 14
+        },
+        "template=film_cast_films": {
+          "wrong metadata path": 13,
+          "no plot filter": 16,
+          "wrong plot value": 1
+        }
+      },
+      "examples": {
+        "extraction": [
+          "M001: Which films directed by Christopher Nolan whose protagonist wants success? | gold: follow directed > filter protagonistGoal = success | system: follow directed > filter protagonistGoal = success via cast",
+          "M003: Which films directed by Peter Jackson whose protagonist is a young adult? | gold: follow directed > filter protagonistAgeGroup = young adult | system: follow directed > filter protagonistAgeGroup = young adult",
+          "M004: Which films directed by Quentin Tarantino whose protagonist is an assassin? | gold: follow directed > filter protagonistOccupation = assassin | system: follow directed > filter protagonistOccupation = assassin via cast",
+          "M009: Which films directed by Joe Russo that are set in outer space? | gold: follow directed > filter settingEnvironment = outer space | system: follow directed > filter settingEnvironment = outer space via directed_by"
+        ],
+        "no plot filter": [
+          "M002: Which films directed by Frank Darabont that are set in the early 20th century? | gold: follow directed > filter timePeriod = early 20th century | system: follow directed",
+          "M006: Which films directed by Anthony Russo that are about friendship? | gold: follow directed > filter theme = friendship | system: follow directed",
+          "M010: Which films directed by Frank Darabont whose protagonist wants to rescue someone? | gold: follow directed > filter protagonistGoal = rescue | system: follow directed",
+          "M013: Which films directed by David Fincher whose protagonist is a businessperson? | gold: follow directed > filter protagonistOccupation = businessperson | system: follow directed"
+        ],
+        "wrong metadata path": [
+          "M005: Which films directed by Quentin Tarantino that are set in United States? | gold: follow directed > filter narrativeLocation = United States | system: follow directed > filter narrativeLocation = United States > follow genre",
+          "M039: Which films starring Ben Kingsley whose plot involves a terrorist attack? | gold: follow starred_in > filter plotEvent = terrorist attack | system: follow starred_in > filter plotEvent = terrorist attack > follow cast > follow starred_in",
+          "M040: Which films starring Samuel L. Jackson that are set in the suburbs? | gold: follow starred_in > filter settingEnvironment = suburban | system: follow starred_in > filter settingEnvironment = suburban > follow cast > follow starred_in > follow cast > follow starred_in",
+          "M044: Which films starring Domhnall Gleeson whose protagonist is an adult? | gold: follow starred_in > filter protagonistAgeGroup = adult | system: follow starred_in > follow cast > follow starred_in > filter protagonistAgeGroup = adult via starred_in > follow cast"
+        ],
+        "wrong plot relation": [
+          "M059: Which films starring Tom Holland that are about coming of age? | gold: follow starred_in > filter theme = coming of age | system: follow starred_in > filter protagonistAgeGroup = young adult via starred_in",
+          "M092: Which actors who worked with Ryan Coogler starred in a film that is set in a fantasy world? | gold: follow directed > follow cast > filter settingEnvironment = fantasy world via starred_in | system: follow directed > follow cast > filter theme = good versus evil via starred_in > follow starred_in",
+          "M140: Who directed a film starring Hugo Weaving that is set in the near future? | gold: follow starred_in > filter timePeriod = near future > follow directed_by | system: follow starred_in > filter settingEnvironment = urban via genre > follow cast > follow starred_in > follow cast"
+        ],
+        "wrong plot value": [
+          "M069: Which other films starring actors from The Revenant whose protagonist wants to rescue someone? | gold: follow cast > follow starred_in > filter protagonistGoal = rescue | system: follow cast > follow starred_in > follow cast > follow starred_in > filter protagonistGoal = protect someone"
+        ]
+      }
+    },
+    "S3F_enriched_mixed": {
+      "questions": 150,
+      "causes": {
+        "correct": 70,
+        "extraction": 54,
+        "no plot filter": 1,
+        "wrong plot relation": 1,
+        "wrong plot value": 24
+      },
+      "gold_walk_rank": {
+        "1": 124
+      },
+      "by_group": {
+        "relation=antagonistType": {
+          "correct": 8,
+          "extraction": 6,
+          "wrong plot value": 2
+        },
+        "relation=narrativeLocation": {
+          "correct": 8,
+          "wrong plot value": 2,
+          "extraction": 6
+        },
+        "relation=plotEvent": {
+          "extraction": 6,
+          "correct": 5,
+          "wrong plot value": 5
+        },
+        "relation=protagonistAgeGroup": {
+          "extraction": 13,
+          "correct": 3,
+          "wrong plot value": 1
+        },
+        "relation=protagonistGoal": {
+          "extraction": 6,
+          "wrong plot value": 3,
+          "correct": 7,
+          "wrong plot relation": 1
+        },
+        "relation=protagonistOccupation": {
+          "extraction": 2,
+          "wrong plot value": 3,
+          "correct": 10
+        },
+        "relation=settingEnvironment": {
+          "extraction": 5,
+          "wrong plot value": 3,
+          "correct": 9
+        },
+        "relation=theme": {
+          "wrong plot value": 3,
+          "correct": 7,
+          "extraction": 7
+        },
+        "relation=timePeriod": {
+          "correct": 13,
+          "wrong plot value": 2,
+          "extraction": 3,
+          "no plot filter": 1
+        },
+        "template=act_directors": {
+          "correct": 17,
+          "extraction": 6,
+          "wrong plot value": 6,
+          "wrong plot relation": 1
+        },
+        "template=act_films": {
+          "wrong plot value": 5,
+          "correct": 19,
+          "extraction": 6
+        },
+        "template=dir_actors": {
+          "extraction": 16,
+          "correct": 10,
+          "wrong plot value": 3,
+          "no plot filter": 1
+        },
+        "template=dir_films": {
+          "extraction": 10,
+          "correct": 13,
+          "wrong plot value": 7
+        },
+        "template=film_cast_films": {
+          "extraction": 16,
+          "wrong plot value": 3,
+          "correct": 11
+        }
+      },
+      "examples": {
+        "extraction": [
+          "M001: Which films directed by Christopher Nolan whose protagonist wants success? | gold: follow directed > filter protagonistGoal = success | system: follow directed > filter protagonistGoal = success",
+          "M003: Which films directed by Peter Jackson whose protagonist is a young adult? | gold: follow directed > filter protagonistAgeGroup = young adult | system: follow directed > filter protagonistAgeGroup = young adult",
+          "M004: Which films directed by Quentin Tarantino whose protagonist is an assassin? | gold: follow directed > filter protagonistOccupation = assassin | system: follow directed > filter protagonistOccupation = assassin",
+          "M008: Which films directed by David Fincher whose plot involves a murder? | gold: follow directed > filter plotEvent = murder | system: follow directed > filter plotEvent = murder"
+        ],
+        "wrong plot value": [
+          "M006: Which films directed by Anthony Russo that are about friendship? | gold: follow directed > filter theme = friendship | system: follow directed > filter theme = loyalty",
+          "M010: Which films directed by Frank Darabont whose protagonist wants to rescue someone? | gold: follow directed > filter protagonistGoal = rescue | system: follow directed > filter protagonistGoal = escape",
+          "M013: Which films directed by David Fincher whose protagonist is a businessperson? | gold: follow directed > filter protagonistOccupation = businessperson | system: follow directed > filter protagonistOccupation = lawyer",
+          "M014: Which films directed by Jon Watts that are set in United States? | gold: follow directed > filter narrativeLocation = United States | system: follow directed > filter narrativeLocation = New York City"
+        ],
+        "no plot filter": [
+          "M118: Which actors who worked with Chris Columbus starred in a film that is set in the near future? | gold: follow directed > follow cast > filter timePeriod = near future via starred_in | system: follow directed > follow cast"
+        ],
+        "wrong plot relation": [
+          "M139: Who directed a film starring Michael Stuhlbarg whose protagonist wants to save the world? | gold: follow starred_in > filter protagonistGoal = save the world > follow directed_by | system: follow starred_in > filter protagonistAgeGroup = adult > follow directed_by"
+        ]
+      }
+    },
+    "S3_enriched_mixed": {
+      "questions": 150,
+      "causes": {
+        "correct": 69,
+        "extraction": 46,
+        "selection": 3,
+        "keyword instead of plot": 1,
+        "wrong plot relation": 7,
+        "wrong plot value": 14,
+        "wrong metadata path": 10
+      },
+      "gold_walk_rank": {
+        "1": 111,
+        "2": 7
+      },
+      "by_group": {
+        "relation=antagonistType": {
+          "correct": 8,
+          "extraction": 6,
+          "wrong plot value": 1,
+          "wrong metadata path": 1
+        },
+        "relation=narrativeLocation": {
+          "selection": 2,
+          "correct": 6,
+          "extraction": 4,
+          "wrong plot relation": 2,
+          "wrong metadata path": 2
+        },
+        "relation=plotEvent": {
+          "extraction": 5,
+          "correct": 6,
+          "wrong plot value": 4,
+          "wrong metadata path": 1
+        },
+        "relation=protagonistAgeGroup": {
+          "extraction": 11,
+          "correct": 3,
+          "wrong metadata path": 3
+        },
+        "relation=protagonistGoal": {
+          "extraction": 6,
+          "correct": 9,
+          "wrong plot value": 2
+        },
+        "relation=protagonistOccupation": {
+          "extraction": 2,
+          "wrong plot value": 2,
+          "correct": 9,
+          "selection": 1,
+          "wrong plot relation": 1
+        },
+        "relation=settingEnvironment": {
+          "extraction": 4,
+          "wrong plot value": 2,
+          "correct": 9,
+          "wrong metadata path": 1,
+          "keyword instead of plot": 1
+        },
+        "relation=theme": {
+          "wrong plot value": 2,
+          "correct": 8,
+          "extraction": 6,
+          "wrong metadata path": 1
+        },
+        "relation=timePeriod": {
+          "correct": 11,
+          "wrong plot value": 1,
+          "wrong plot relation": 4,
+          "extraction": 2,
+          "wrong metadata path": 1
+        },
+        "template=act_directors": {
+          "correct": 17,
+          "wrong metadata path": 8,
+          "wrong plot relation": 3,
+          "wrong plot value": 1,
+          "keyword instead of plot": 1
+        },
+        "template=act_films": {
+          "wrong plot value": 4,
+          "correct": 19,
+          "extraction": 6,
+          "wrong plot relation": 1
+        },
+        "template=dir_actors": {
+          "wrong metadata path": 2,
+          "correct": 8,
+          "extraction": 15,
+          "wrong plot value": 2,
+          "selection": 2,
+          "wrong plot relation": 1
+        },
+        "template=dir_films": {
+          "extraction": 10,
+          "correct": 14,
+          "selection": 1,
+          "wrong plot value": 5
+        },
+        "template=film_cast_films": {
+          "extraction": 15,
+          "wrong plot value": 2,
+          "correct": 11,
+          "wrong plot relation": 2
+        }
+      },
+      "examples": {
+        "extraction": [
+          "M001: Which films directed by Christopher Nolan whose protagonist wants success? | gold: follow directed > filter protagonistGoal = success | system: follow directed > filter protagonistGoal = success",
+          "M003: Which films directed by Peter Jackson whose protagonist is a young adult? | gold: follow directed > filter protagonistAgeGroup = young adult | system: follow directed > filter protagonistAgeGroup = young adult",
+          "M004: Which films directed by Quentin Tarantino whose protagonist is an assassin? | gold: follow directed > filter protagonistOccupation = assassin | system: follow directed > filter protagonistOccupation = assassin",
+          "M008: Which films directed by David Fincher whose plot involves a murder? | gold: follow directed > filter plotEvent = murder | system: follow directed > filter plotEvent = murder"
+        ],
+        "selection": [
+          "M005: Which films directed by Quentin Tarantino that are set in United States? | gold: follow directed > filter narrativeLocation = United States | system: follow directed > filter settingEnvironment = urban",
+          "M096: Which actors who worked with Alejandro G. Iñárritu starred in a film that is set in New York City? | gold: follow directed > follow cast > filter narrativeLocation = New York City via starred_in | system: follow directed > follow cast > filter settingEnvironment = urban via starred_in",
+          "M099: Which actors who worked with Kenneth Branagh starred in a film whose protagonist is a scientist? | gold: follow directed > follow cast > filter protagonistOccupation = scientist via starred_in | system: follow starred_in > follow cast > filter protagonistOccupation = soldier via starred_in"
+        ],
+        "wrong plot value": [
+          "M006: Which films directed by Anthony Russo that are about friendship? | gold: follow directed > filter theme = friendship | system: follow directed > filter theme = loyalty",
+          "M013: Which films directed by David Fincher whose protagonist is a businessperson? | gold: follow directed > filter protagonistOccupation = businessperson | system: follow directed > filter protagonistOccupation = lawyer",
+          "M018: Which films directed by Martin Scorsese that are set in a prison? | gold: follow directed > filter settingEnvironment = prison | system: follow directed > filter settingEnvironment = urban",
+          "M020: Which films directed by Andrew Stanton that are set in the far future? | gold: follow directed > filter timePeriod = far future | system: follow directed > filter timePeriod = present day"
+        ],
+        "wrong plot relation": [
+          "M046: Which films starring Hugo Weaving that are set in the near future? | gold: follow starred_in > filter timePeriod = near future | system: follow starred_in > filter settingEnvironment = urban",
+          "M084: Which other films starring actors from Star Wars: The Force Awakens that are set in United States? | gold: follow cast > follow starred_in > filter narrativeLocation = United States | system: follow cast > follow starred_in > filter settingEnvironment = fantasy world",
+          "M088: Which other films starring actors from Doctor Strange that are set in the near future? | gold: follow cast > follow starred_in > filter timePeriod = near future | system: follow cast > follow starred_in > filter settingEnvironment = urban",
+          "M118: Which actors who worked with Chris Columbus starred in a film that is set in the near future? | gold: follow directed > follow cast > filter timePeriod = near future via starred_in | system: follow directed > follow cast > filter settingEnvironment = urban via starred_in"
+        ],
+        "wrong metadata path": [
+          "M091: Which actors who worked with Jon Favreau starred in a film that is set in the present day? | gold: follow directed > follow cast > filter timePeriod = present day via starred_in | system: follow starred_in > follow cast > filter timePeriod = present day via starred_in",
+          "M103: Which actors who worked with Jon Favreau starred in a film whose protagonist is a teenager? | gold: follow directed > follow cast > filter protagonistAgeGroup = teenager via starred_in | system: follow starred_in > follow cast > filter protagonistAgeGroup = teenager via starred_in",
+          "M123: Who directed a film starring Anthony Hopkins that is set in United States? | gold: follow starred_in > filter narrativeLocation = United States > follow directed_by | system: follow starred_in > follow directed_by > filter narrativeLocation = United States via directed",
+          "M126: Who directed a film starring Scarlett Johansson whose antagonist is a criminal organisation? | gold: follow starred_in > filter antagonistType = criminal organisation > follow directed_by | system: follow starred_in > follow directed_by > filter antagonistType = criminal organisation via starred_in"
+        ],
+        "keyword instead of plot": [
+          "M145: Who directed a film starring Chris Hemsworth that is set in a fantasy world? | gold: follow starred_in > filter settingEnvironment = fantasy world > follow directed_by | system: follow starred_in > follow directed_by > filter keyword = magic via starred_in"
+        ]
+      }
+    }
+  }
+}

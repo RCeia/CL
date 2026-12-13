@@ -1,0 +1,2483 @@
+﻿annotator;movie_id;title;relation;value;support;confidence;label_claude
+claude;157336;Interstellar;narrativeLocation;United States;4;0.8;0
+claude;157336;Interstellar;plotEvent;invasion;2;0.4;0
+claude;157336;Interstellar;plotEvent;journey;2;0.4;1
+claude;157336;Interstellar;plotEvent;time travel;2;0.4;0
+claude;157336;Interstellar;plotEvent;death of a loved one;1;0.2;0
+claude;157336;Interstellar;plotEvent;natural disaster;1;0.2;0
+claude;157336;Interstellar;protagonistAgeGroup;adult;4;0.8;1
+claude;157336;Interstellar;protagonistAgeGroup;young adult;1;0.2;0
+claude;157336;Interstellar;protagonistGoal;save the world;4;0.8;0
+claude;157336;Interstellar;protagonistGoal;survival;1;0.2;0
+claude;157336;Interstellar;protagonistOccupation;astronaut;4;0.8;1
+claude;157336;Interstellar;settingEnvironment;outer space;3;0.6;1
+claude;157336;Interstellar;theme;good versus evil;4;0.8;0
+claude;157336;Interstellar;theme;ambition;1;0.2;1
+claude;157336;Interstellar;theme;love;1;0.2;0
+claude;157336;Interstellar;theme;redemption;1;0.2;0
+claude;157336;Interstellar;theme;sacrifice;1;0.2;0
+claude;157336;Interstellar;timePeriod;far future;3;0.6;0
+claude;157336;Interstellar;timePeriod;present day;1;0.2;0
+claude;27205;Inception;narrativeLocation;United States;3;0.6;0
+claude;27205;Inception;narrativeLocation;Los Angeles;1;0.2;0
+claude;27205;Inception;plotEvent;invasion;5;1.0;0
+claude;27205;Inception;plotEvent;time travel;2;0.4;0
+claude;27205;Inception;plotEvent;investigation;1;0.2;0
+claude;27205;Inception;protagonistAgeGroup;adult;4;0.8;1
+claude;27205;Inception;protagonistGoal;return home;3;0.6;1
+claude;27205;Inception;protagonistGoal;escape;2;0.4;0
+claude;27205;Inception;protagonistGoal;success;2;0.4;1
+claude;27205;Inception;protagonistGoal;revenge;1;0.2;0
+claude;27205;Inception;protagonistGoal;save the world;1;0.2;0
+claude;27205;Inception;protagonistOccupation;assassin;5;1.0;0
+claude;27205;Inception;protagonistOccupation;spy;2;0.4;1
+claude;27205;Inception;settingEnvironment;urban;4;0.8;0
+claude;27205;Inception;theme;good versus evil;5;1.0;0
+claude;27205;Inception;theme;identity;1;0.2;0
+claude;27205;Inception;theme;love;1;0.2;0
+claude;27205;Inception;theme;sacrifice;1;0.2;0
+claude;27205;Inception;timePeriod;present day;1;0.2;0
+claude;24428;The Avengers;antagonistType;supervillain;3;0.6;0
+claude;24428;The Avengers;narrativeLocation;United States;5;1.0;0
+claude;24428;The Avengers;plotEvent;invasion;5;1.0;0
+claude;24428;The Avengers;plotEvent;terrorist attack;1;0.2;0
+claude;24428;The Avengers;plotEvent;war;1;0.2;0
+claude;24428;The Avengers;protagonistAgeGroup;adult;4;0.8;1
+claude;24428;The Avengers;protagonistGoal;save the world;4;0.8;1
+claude;24428;The Avengers;protagonistGoal;success;1;0.2;0
+claude;24428;The Avengers;protagonistOccupation;spy;4;0.8;1
+claude;24428;The Avengers;protagonistOccupation;police officer;1;0.2;0
+claude;24428;The Avengers;settingEnvironment;urban;5;1.0;0
+claude;24428;The Avengers;theme;good versus evil;5;1.0;1
+claude;24428;The Avengers;timePeriod;late 20th century;3;0.6;0
+claude;155;The Dark Knight;antagonistType;supervillain;5;1.0;1
+claude;155;The Dark Knight;antagonistType;serial killer;3;0.6;0
+claude;155;The Dark Knight;antagonistType;criminal organisation;2;0.4;1
+claude;155;The Dark Knight;narrativeLocation;Germany;5;1.0;0
+claude;155;The Dark Knight;narrativeLocation;United States;3;0.6;0
+claude;155;The Dark Knight;narrativeLocation;United Kingdom;1;0.2;0
+claude;155;The Dark Knight;plotEvent;invasion;5;1.0;0
+claude;155;The Dark Knight;plotEvent;terrorist attack;4;0.8;0
+claude;155;The Dark Knight;plotEvent;war;2;0.4;0
+claude;155;The Dark Knight;protagonistAgeGroup;adult;4;0.8;1
+claude;155;The Dark Knight;protagonistGoal;justice;5;1.0;1
+claude;155;The Dark Knight;protagonistGoal;revenge;2;0.4;0
+claude;155;The Dark Knight;protagonistGoal;protect someone;1;0.2;1
+claude;155;The Dark Knight;protagonistGoal;rescue;1;0.2;0
+claude;155;The Dark Knight;protagonistOccupation;detective;4;0.8;0
+claude;155;The Dark Knight;protagonistOccupation;police officer;3;0.6;0
+claude;155;The Dark Knight;protagonistOccupation;businessperson;1;0.2;0
+claude;155;The Dark Knight;protagonistOccupation;lawyer;1;0.2;0
+claude;155;The Dark Knight;settingEnvironment;urban;5;1.0;1
+claude;155;The Dark Knight;settingEnvironment;suburban;2;0.4;0
+claude;155;The Dark Knight;theme;good versus evil;5;1.0;1
+claude;155;The Dark Knight;theme;corruption;3;0.6;0
+claude;155;The Dark Knight;timePeriod;present day;2;0.4;0
+claude;155;The Dark Knight;timePeriod;early 20th century;1;0.2;0
+claude;155;The Dark Knight;timePeriod;late 20th century;1;0.2;0
+claude;19995;Avatar;narrativeLocation;Paris;4;0.8;0
+claude;19995;Avatar;plotEvent;death of a loved one;2;0.4;0
+claude;19995;Avatar;plotEvent;betrayal;1;0.2;0
+claude;19995;Avatar;plotEvent;invasion;1;0.2;0
+claude;19995;Avatar;plotEvent;investigation;1;0.2;0
+claude;19995;Avatar;plotEvent;murder;1;0.2;0
+claude;19995;Avatar;protagonistAgeGroup;adult;3;0.6;1
+claude;19995;Avatar;protagonistGoal;protect someone;4;0.8;1
+claude;19995;Avatar;protagonistGoal;rescue;1;0.2;0
+claude;19995;Avatar;protagonistOccupation;astronaut;2;0.4;0
+claude;19995;Avatar;protagonistOccupation;assassin;1;0.2;0
+claude;19995;Avatar;protagonistOccupation;detective;1;0.2;0
+claude;19995;Avatar;protagonistOccupation;doctor;1;0.2;0
+claude;19995;Avatar;protagonistOccupation;police officer;1;0.2;0
+claude;19995;Avatar;settingEnvironment;outer space;2;0.4;1
+claude;19995;Avatar;settingEnvironment;fantasy world;1;0.2;0
+claude;19995;Avatar;settingEnvironment;jungle;1;0.2;0
+claude;19995;Avatar;settingEnvironment;urban;1;0.2;0
+claude;19995;Avatar;theme;good versus evil;5;1.0;0
+claude;19995;Avatar;theme;faith;1;0.2;0
+claude;19995;Avatar;theme;love;1;0.2;0
+claude;19995;Avatar;theme;redemption;1;0.2;0
+claude;19995;Avatar;timePeriod;far future;1;0.2;1
+claude;293660;Deadpool;antagonistType;serial killer;4;0.8;0
+claude;293660;Deadpool;antagonistType;corrupt official;2;0.4;0
+claude;293660;Deadpool;antagonistType;criminal organisation;1;0.2;0
+claude;293660;Deadpool;antagonistType;government;1;0.2;0
+claude;293660;Deadpool;narrativeLocation;United States;5;1.0;0
+claude;293660;Deadpool;plotEvent;heist;4;0.8;0
+claude;293660;Deadpool;plotEvent;invasion;3;0.6;0
+claude;293660;Deadpool;plotEvent;investigation;1;0.2;0
+claude;293660;Deadpool;plotEvent;murder;1;0.2;0
+claude;293660;Deadpool;protagonistAgeGroup;young adult;3;0.6;0
+claude;293660;Deadpool;protagonistAgeGroup;adult;2;0.4;1
+claude;293660;Deadpool;protagonistGoal;revenge;4;0.8;1
+claude;293660;Deadpool;protagonistGoal;rescue;2;0.4;0
+claude;293660;Deadpool;protagonistGoal;save the world;1;0.2;0
+claude;293660;Deadpool;protagonistGoal;survival;1;0.2;0
+claude;293660;Deadpool;protagonistOccupation;assassin;5;1.0;1
+claude;293660;Deadpool;protagonistOccupation;soldier;2;0.4;1
+claude;293660;Deadpool;protagonistOccupation;musician;1;0.2;0
+claude;293660;Deadpool;protagonistOccupation;politician;1;0.2;0
+claude;293660;Deadpool;settingEnvironment;urban;5;1.0;0
+claude;293660;Deadpool;theme;good versus evil;5;1.0;0
+claude;293660;Deadpool;theme;redemption;2;0.4;0
+claude;293660;Deadpool;theme;grief;1;0.2;0
+claude;293660;Deadpool;timePeriod;late 20th century;3;0.6;0
+claude;293660;Deadpool;timePeriod;present day;1;0.2;0
+claude;299536;Avengers: Infinity War;antagonistType;supervillain;5;1.0;1
+claude;299536;Avengers: Infinity War;antagonistType;corrupt official;3;0.6;0
+claude;299536;Avengers: Infinity War;antagonistType;alien;2;0.4;1
+claude;299536;Avengers: Infinity War;narrativeLocation;United States;5;1.0;0
+claude;299536;Avengers: Infinity War;plotEvent;invasion;5;1.0;0
+claude;299536;Avengers: Infinity War;plotEvent;war;5;1.0;0
+claude;299536;Avengers: Infinity War;protagonistAgeGroup;adult;5;1.0;0
+claude;299536;Avengers: Infinity War;protagonistGoal;save the world;5;1.0;1
+claude;299536;Avengers: Infinity War;protagonistGoal;justice;4;0.8;0
+claude;299536;Avengers: Infinity War;protagonistGoal;success;1;0.2;0
+claude;299536;Avengers: Infinity War;protagonistOccupation;soldier;5;1.0;0
+claude;299536;Avengers: Infinity War;protagonistOccupation;spy;2;0.4;0
+claude;299536;Avengers: Infinity War;protagonistOccupation;police officer;1;0.2;0
+claude;299536;Avengers: Infinity War;settingEnvironment;urban;5;1.0;0
+claude;299536;Avengers: Infinity War;theme;good versus evil;5;1.0;1
+claude;299536;Avengers: Infinity War;theme;ambition;2;0.4;0
+claude;299536;Avengers: Infinity War;theme;freedom;1;0.2;0
+claude;299536;Avengers: Infinity War;theme;redemption;1;0.2;0
+claude;299536;Avengers: Infinity War;theme;sacrifice;1;0.2;0
+claude;299536;Avengers: Infinity War;timePeriod;late 20th century;5;1.0;0
+claude;550;Fight Club;antagonistType;supervillain;4;0.8;0
+claude;550;Fight Club;antagonistType;corrupt official;2;0.4;0
+claude;550;Fight Club;narrativeLocation;United States;5;1.0;0
+claude;550;Fight Club;plotEvent;invasion;4;0.8;0
+claude;550;Fight Club;plotEvent;war;2;0.4;0
+claude;550;Fight Club;plotEvent;betrayal;1;0.2;0
+claude;550;Fight Club;plotEvent;prison escape;1;0.2;0
+claude;550;Fight Club;plotEvent;terrorist attack;1;0.2;0
+claude;550;Fight Club;plotEvent;time travel;1;0.2;0
+claude;550;Fight Club;protagonistAgeGroup;adult;3;0.6;1
+claude;550;Fight Club;protagonistGoal;revenge;5;1.0;0
+claude;550;Fight Club;protagonistGoal;escape;1;0.2;0
+claude;550;Fight Club;protagonistGoal;save the world;1;0.2;0
+claude;550;Fight Club;protagonistGoal;survival;1;0.2;0
+claude;550;Fight Club;protagonistGoal;uncover the truth;1;0.2;0
+claude;550;Fight Club;protagonistOccupation;businessperson;4;0.8;1
+claude;550;Fight Club;protagonistOccupation;soldier;2;0.4;0
+claude;550;Fight Club;protagonistOccupation;journalist;1;0.2;0
+claude;550;Fight Club;protagonistOccupation;writer;1;0.2;0
+claude;550;Fight Club;settingEnvironment;urban;5;1.0;0
+claude;550;Fight Club;theme;good versus evil;5;1.0;0
+claude;550;Fight Club;theme;ambition;1;0.2;0
+claude;550;Fight Club;theme;redemption;1;0.2;0
+claude;550;Fight Club;theme;sacrifice;1;0.2;0
+claude;550;Fight Club;timePeriod;late 20th century;2;0.4;0
+claude;550;Fight Club;timePeriod;present day;1;0.2;0
+claude;278;The Shawshank Redemption;narrativeLocation;United States;5;1.0;0
+claude;278;The Shawshank Redemption;plotEvent;death of a loved one;4;0.8;1
+claude;278;The Shawshank Redemption;plotEvent;betrayal;3;0.6;0
+claude;278;The Shawshank Redemption;plotEvent;murder;2;0.4;1
+claude;278;The Shawshank Redemption;plotEvent;prison escape;1;0.2;0
+claude;278;The Shawshank Redemption;protagonistAgeGroup;adult;5;1.0;1
+claude;278;The Shawshank Redemption;protagonistGoal;escape;4;0.8;0
+claude;278;The Shawshank Redemption;protagonistGoal;revenge;4;0.8;0
+claude;278;The Shawshank Redemption;protagonistGoal;justice;2;0.4;0
+claude;278;The Shawshank Redemption;protagonistGoal;survival;2;0.4;0
+claude;278;The Shawshank Redemption;protagonistOccupation;lawyer;5;1.0;0
+claude;278;The Shawshank Redemption;protagonistOccupation;businessperson;3;0.6;1
+claude;278;The Shawshank Redemption;protagonistOccupation;musician;1;0.2;0
+claude;278;The Shawshank Redemption;settingEnvironment;prison;5;1.0;1
+claude;278;The Shawshank Redemption;theme;good versus evil;5;1.0;0
+claude;278;The Shawshank Redemption;theme;redemption;3;0.6;1
+claude;278;The Shawshank Redemption;theme;grief;2;0.4;0
+claude;278;The Shawshank Redemption;theme;sacrifice;1;0.2;0
+claude;278;The Shawshank Redemption;timePeriod;19th century;3;0.6;0
+claude;278;The Shawshank Redemption;timePeriod;early 20th century;2;0.4;1
+claude;278;The Shawshank Redemption;timePeriod;late 20th century;2;0.4;0
+claude;278;The Shawshank Redemption;timePeriod;World War II;1;0.2;0
+claude;680;Pulp Fiction;narrativeLocation;Los Angeles;2;0.4;0
+claude;680;Pulp Fiction;narrativeLocation;United States;2;0.4;0
+claude;680;Pulp Fiction;narrativeLocation;New York City;1;0.2;0
+claude;680;Pulp Fiction;plotEvent;heist;5;1.0;0
+claude;680;Pulp Fiction;plotEvent;murder;5;1.0;0
+claude;680;Pulp Fiction;plotEvent;death of a loved one;1;0.2;0
+claude;680;Pulp Fiction;protagonistAgeGroup;adult;3;0.6;1
+claude;680;Pulp Fiction;protagonistGoal;escape;5;1.0;0
+claude;680;Pulp Fiction;protagonistGoal;revenge;3;0.6;0
+claude;680;Pulp Fiction;protagonistGoal;success;3;0.6;0
+claude;680;Pulp Fiction;protagonistGoal;justice;2;0.4;0
+claude;680;Pulp Fiction;protagonistGoal;rescue;1;0.2;0
+claude;680;Pulp Fiction;protagonistGoal;save the world;1;0.2;0
+claude;680;Pulp Fiction;protagonistOccupation;assassin;5;1.0;1
+claude;680;Pulp Fiction;protagonistOccupation;musician;4;0.8;0
+claude;680;Pulp Fiction;protagonistOccupation;writer;3;0.6;0
+claude;680;Pulp Fiction;protagonistOccupation;businessperson;2;0.4;0
+claude;680;Pulp Fiction;protagonistOccupation;soldier;1;0.2;0
+claude;680;Pulp Fiction;settingEnvironment;urban;3;0.6;0
+claude;680;Pulp Fiction;settingEnvironment;suburban;1;0.2;0
+claude;680;Pulp Fiction;theme;good versus evil;5;1.0;0
+claude;680;Pulp Fiction;theme;love;3;0.6;0
+claude;680;Pulp Fiction;theme;redemption;3;0.6;0
+claude;680;Pulp Fiction;theme;freedom;1;0.2;0
+claude;13;Forrest Gump;narrativeLocation;United States;2;0.4;0
+claude;13;Forrest Gump;plotEvent;death of a loved one;3;0.6;0
+claude;13;Forrest Gump;plotEvent;betrayal;1;0.2;0
+claude;13;Forrest Gump;plotEvent;time travel;1;0.2;0
+claude;13;Forrest Gump;protagonistAgeGroup;adult;3;0.6;1
+claude;13;Forrest Gump;protagonistGoal;love;4;0.8;1
+claude;13;Forrest Gump;protagonistGoal;return home;2;0.4;0
+claude;13;Forrest Gump;protagonistGoal;survival;1;0.2;0
+claude;13;Forrest Gump;protagonistOccupation;soldier;3;0.6;0
+claude;13;Forrest Gump;protagonistOccupation;businessperson;2;0.4;0
+claude;13;Forrest Gump;protagonistOccupation;student;1;0.2;0
+claude;13;Forrest Gump;protagonistOccupation;writer;1;0.2;0
+claude;13;Forrest Gump;settingEnvironment;rural;2;0.4;0
+claude;13;Forrest Gump;settingEnvironment;small town;1;0.2;0
+claude;13;Forrest Gump;settingEnvironment;suburban;1;0.2;0
+claude;13;Forrest Gump;settingEnvironment;urban;1;0.2;0
+claude;13;Forrest Gump;theme;good versus evil;2;0.4;0
+claude;13;Forrest Gump;theme;grief;2;0.4;0
+claude;13;Forrest Gump;theme;love;2;0.4;1
+claude;13;Forrest Gump;theme;family;1;0.2;0
+claude;13;Forrest Gump;theme;redemption;1;0.2;0
+claude;13;Forrest Gump;timePeriod;late 20th century;1;0.2;0
+claude;13;Forrest Gump;timePeriod;present day;1;0.2;0
+claude;118340;Guardians of the Galaxy;antagonistType;supervillain;5;1.0;0
+claude;118340;Guardians of the Galaxy;antagonistType;alien;1;0.2;0
+claude;118340;Guardians of the Galaxy;antagonistType;serial killer;1;0.2;0
+claude;118340;Guardians of the Galaxy;narrativeLocation;United States;5;1.0;0
+claude;118340;Guardians of the Galaxy;narrativeLocation;Los Angeles;1;0.2;0
+claude;118340;Guardians of the Galaxy;plotEvent;heist;4;0.8;0
+claude;118340;Guardians of the Galaxy;plotEvent;invasion;3;0.6;0
+claude;118340;Guardians of the Galaxy;plotEvent;investigation;1;0.2;0
+claude;118340;Guardians of the Galaxy;plotEvent;kidnapping;1;0.2;1
+claude;118340;Guardians of the Galaxy;plotEvent;murder;1;0.2;0
+claude;118340;Guardians of the Galaxy;protagonistAgeGroup;young adult;3;0.6;0
+claude;118340;Guardians of the Galaxy;protagonistAgeGroup;adult;1;0.2;1
+claude;118340;Guardians of the Galaxy;protagonistGoal;rescue;3;0.6;0
+claude;118340;Guardians of the Galaxy;protagonistGoal;escape;2;0.4;1
+claude;118340;Guardians of the Galaxy;protagonistGoal;protect someone;1;0.2;0
+claude;118340;Guardians of the Galaxy;protagonistGoal;revenge;1;0.2;0
+claude;118340;Guardians of the Galaxy;protagonistGoal;save the world;1;0.2;0
+claude;118340;Guardians of the Galaxy;protagonistOccupation;astronaut;4;0.8;0
+claude;118340;Guardians of the Galaxy;protagonistOccupation;musician;2;0.4;0
+claude;118340;Guardians of the Galaxy;protagonistOccupation;spy;1;0.2;0
+claude;118340;Guardians of the Galaxy;settingEnvironment;at sea;5;1.0;0
+claude;118340;Guardians of the Galaxy;settingEnvironment;outer space;1;0.2;1
+claude;118340;Guardians of the Galaxy;theme;good versus evil;5;1.0;0
+claude;118340;Guardians of the Galaxy;theme;love;1;0.2;0
+claude;118340;Guardians of the Galaxy;timePeriod;late 20th century;1;0.2;0
+claude;671;Harry Potter and the Philosopher's Stone;antagonistType;supernatural entity;4;0.8;0
+claude;671;Harry Potter and the Philosopher's Stone;antagonistType;corrupt official;1;0.2;0
+claude;671;Harry Potter and the Philosopher's Stone;antagonistType;serial killer;1;0.2;0
+claude;671;Harry Potter and the Philosopher's Stone;antagonistType;supervillain;1;0.2;1
+claude;671;Harry Potter and the Philosopher's Stone;narrativeLocation;United Kingdom;5;1.0;0
+claude;671;Harry Potter and the Philosopher's Stone;plotEvent;betrayal;3;0.6;0
+claude;671;Harry Potter and the Philosopher's Stone;plotEvent;invasion;3;0.6;0
+claude;671;Harry Potter and the Philosopher's Stone;plotEvent;murder;2;0.4;1
+claude;671;Harry Potter and the Philosopher's Stone;plotEvent;death of a loved one;1;0.2;1
+claude;671;Harry Potter and the Philosopher's Stone;plotEvent;epidemic;1;0.2;0
+claude;671;Harry Potter and the Philosopher's Stone;protagonistAgeGroup;teenager;3;0.6;0
+claude;671;Harry Potter and the Philosopher's Stone;protagonistAgeGroup;young adult;2;0.4;0
+claude;671;Harry Potter and the Philosopher's Stone;protagonistGoal;rescue;3;0.6;0
+claude;671;Harry Potter and the Philosopher's Stone;protagonistGoal;justice;2;0.4;0
+claude;671;Harry Potter and the Philosopher's Stone;protagonistGoal;love;2;0.4;0
+claude;671;Harry Potter and the Philosopher's Stone;protagonistGoal;revenge;2;0.4;0
+claude;671;Harry Potter and the Philosopher's Stone;protagonistGoal;return home;1;0.2;0
+claude;671;Harry Potter and the Philosopher's Stone;protagonistGoal;save the world;1;0.2;0
+claude;671;Harry Potter and the Philosopher's Stone;protagonistOccupation;student;5;1.0;1
+claude;671;Harry Potter and the Philosopher's Stone;settingEnvironment;school;3;0.6;1
+claude;671;Harry Potter and the Philosopher's Stone;settingEnvironment;fantasy world;1;0.2;1
+claude;671;Harry Potter and the Philosopher's Stone;settingEnvironment;urban;1;0.2;0
+claude;671;Harry Potter and the Philosopher's Stone;theme;good versus evil;5;1.0;1
+claude;671;Harry Potter and the Philosopher's Stone;theme;grief;3;0.6;0
+claude;671;Harry Potter and the Philosopher's Stone;theme;faith;1;0.2;0
+claude;671;Harry Potter and the Philosopher's Stone;timePeriod;present day;2;0.4;0
+claude;671;Harry Potter and the Philosopher's Stone;timePeriod;early 20th century;1;0.2;0
+claude;299534;Avengers: Endgame;antagonistType;supervillain;5;1.0;1
+claude;299534;Avengers: Endgame;antagonistType;corrupt official;1;0.2;0
+claude;299534;Avengers: Endgame;antagonistType;monster;1;0.2;0
+claude;299534;Avengers: Endgame;narrativeLocation;United States;5;1.0;0
+claude;299534;Avengers: Endgame;narrativeLocation;United Kingdom;1;0.2;0
+claude;299534;Avengers: Endgame;plotEvent;invasion;4;0.8;0
+claude;299534;Avengers: Endgame;plotEvent;war;4;0.8;0
+claude;299534;Avengers: Endgame;plotEvent;time travel;2;0.4;0
+claude;299534;Avengers: Endgame;plotEvent;con;1;0.2;0
+claude;299534;Avengers: Endgame;plotEvent;death of a loved one;1;0.2;0
+claude;299534;Avengers: Endgame;protagonistAgeGroup;adult;5;1.0;0
+claude;299534;Avengers: Endgame;protagonistGoal;save the world;5;1.0;1
+claude;299534;Avengers: Endgame;protagonistGoal;justice;3;0.6;0
+claude;299534;Avengers: Endgame;protagonistGoal;revenge;2;0.4;0
+claude;299534;Avengers: Endgame;protagonistGoal;protect someone;1;0.2;0
+claude;299534;Avengers: Endgame;protagonistOccupation;soldier;5;1.0;0
+claude;299534;Avengers: Endgame;protagonistOccupation;spy;2;0.4;0
+claude;299534;Avengers: Endgame;protagonistOccupation;lawyer;1;0.2;0
+claude;299534;Avengers: Endgame;settingEnvironment;urban;5;1.0;0
+claude;299534;Avengers: Endgame;settingEnvironment;outer space;1;0.2;1
+claude;299534;Avengers: Endgame;theme;good versus evil;5;1.0;1
+claude;299534;Avengers: Endgame;theme;freedom;1;0.2;0
+claude;299534;Avengers: Endgame;theme;redemption;1;0.2;0
+claude;299534;Avengers: Endgame;theme;sacrifice;1;0.2;1
+claude;299534;Avengers: Endgame;timePeriod;late 20th century;4;0.8;0
+claude;299534;Avengers: Endgame;timePeriod;far future;1;0.2;0
+claude;603;The Matrix;antagonistType;corrupt official;2;0.4;0
+claude;603;The Matrix;antagonistType;supernatural entity;2;0.4;0
+claude;603;The Matrix;antagonistType;artificial intelligence;1;0.2;1
+claude;603;The Matrix;narrativeLocation;United States;5;1.0;0
+claude;603;The Matrix;plotEvent;invasion;5;1.0;0
+claude;603;The Matrix;plotEvent;time travel;4;0.8;0
+claude;603;The Matrix;plotEvent;kidnapping;1;0.2;0
+claude;603;The Matrix;protagonistAgeGroup;adult;4;0.8;0
+claude;603;The Matrix;protagonistAgeGroup;young adult;2;0.4;0
+claude;603;The Matrix;protagonistGoal;escape;4;0.8;0
+claude;603;The Matrix;protagonistGoal;rescue;4;0.8;0
+claude;603;The Matrix;protagonistGoal;freedom;1;0.2;1
+claude;603;The Matrix;protagonistGoal;revenge;1;0.2;0
+claude;603;The Matrix;protagonistGoal;save the world;1;0.2;1
+claude;603;The Matrix;protagonistOccupation;detective;2;0.4;0
+claude;603;The Matrix;protagonistOccupation;spy;2;0.4;0
+claude;603;The Matrix;protagonistOccupation;astronaut;1;0.2;0
+claude;603;The Matrix;protagonistOccupation;scientist;1;0.2;0
+claude;603;The Matrix;settingEnvironment;urban;4;0.8;0
+claude;603;The Matrix;settingEnvironment;outer space;1;0.2;0
+claude;603;The Matrix;theme;good versus evil;5;1.0;0
+claude;603;The Matrix;theme;freedom;1;0.2;1
+claude;603;The Matrix;theme;redemption;1;0.2;0
+claude;603;The Matrix;theme;sacrifice;1;0.2;0
+claude;603;The Matrix;timePeriod;far future;5;1.0;1
+claude;1726;Iron Man;narrativeLocation;United States;2;0.4;0
+claude;1726;Iron Man;plotEvent;invasion;3;0.6;0
+claude;1726;Iron Man;plotEvent;betrayal;2;0.4;0
+claude;1726;Iron Man;plotEvent;death of a loved one;2;0.4;0
+claude;1726;Iron Man;plotEvent;heist;2;0.4;0
+claude;1726;Iron Man;plotEvent;kidnapping;1;0.2;1
+claude;1726;Iron Man;protagonistAgeGroup;adult;3;0.6;1
+claude;1726;Iron Man;protagonistGoal;success;4;0.8;0
+claude;1726;Iron Man;protagonistGoal;power;3;0.6;0
+claude;1726;Iron Man;protagonistGoal;escape;2;0.4;1
+claude;1726;Iron Man;protagonistOccupation;businessperson;5;1.0;1
+claude;1726;Iron Man;protagonistOccupation;scientist;2;0.4;1
+claude;1726;Iron Man;protagonistOccupation;detective;1;0.2;0
+claude;1726;Iron Man;settingEnvironment;urban;3;0.6;0
+claude;1726;Iron Man;theme;good versus evil;3;0.6;1
+claude;1726;Iron Man;theme;ambition;2;0.4;0
+claude;1726;Iron Man;theme;love;1;0.2;0
+claude;1726;Iron Man;timePeriod;early 20th century;2;0.4;0
+claude;68718;Django Unchained;antagonistType;corrupt official;5;1.0;0
+claude;68718;Django Unchained;antagonistType;supervillain;4;0.8;0
+claude;68718;Django Unchained;narrativeLocation;United States;4;0.8;1
+claude;68718;Django Unchained;narrativeLocation;Japan;2;0.4;0
+claude;68718;Django Unchained;narrativeLocation;France;1;0.2;0
+claude;68718;Django Unchained;narrativeLocation;Italy;1;0.2;0
+claude;68718;Django Unchained;narrativeLocation;New York City;1;0.2;0
+claude;68718;Django Unchained;plotEvent;kidnapping;5;1.0;0
+claude;68718;Django Unchained;plotEvent;murder;3;0.6;0
+claude;68718;Django Unchained;plotEvent;heist;2;0.4;0
+claude;68718;Django Unchained;plotEvent;invasion;2;0.4;0
+claude;68718;Django Unchained;protagonistAgeGroup;adult;4;0.8;1
+claude;68718;Django Unchained;protagonistAgeGroup;young adult;1;0.2;0
+claude;68718;Django Unchained;protagonistGoal;rescue;5;1.0;1
+claude;68718;Django Unchained;protagonistGoal;revenge;4;0.8;0
+claude;68718;Django Unchained;protagonistGoal;freedom;1;0.2;0
+claude;68718;Django Unchained;protagonistGoal;love;1;0.2;1
+claude;68718;Django Unchained;protagonistGoal;save the world;1;0.2;0
+claude;68718;Django Unchained;protagonistOccupation;businessperson;4;0.8;0
+claude;68718;Django Unchained;protagonistOccupation;soldier;4;0.8;0
+claude;68718;Django Unchained;protagonistOccupation;spy;1;0.2;0
+claude;68718;Django Unchained;settingEnvironment;rural;2;0.4;1
+claude;68718;Django Unchained;settingEnvironment;suburban;2;0.4;0
+claude;68718;Django Unchained;settingEnvironment;urban;2;0.4;0
+claude;68718;Django Unchained;theme;good versus evil;5;1.0;0
+claude;68718;Django Unchained;theme;freedom;3;0.6;1
+claude;68718;Django Unchained;theme;faith;1;0.2;0
+claude;68718;Django Unchained;theme;redemption;1;0.2;0
+claude;68718;Django Unchained;theme;sacrifice;1;0.2;0
+claude;68718;Django Unchained;timePeriod;late 20th century;3;0.6;0
+claude;68718;Django Unchained;timePeriod;early 20th century;2;0.4;0
+claude;68718;Django Unchained;timePeriod;19th century;1;0.2;1
+claude;120;The Lord of the Rings: The Fellowship of the Ring;antagonistType;corrupt official;5;1.0;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;antagonistType;supernatural entity;4;0.8;1
+claude;120;The Lord of the Rings: The Fellowship of the Ring;antagonistType;supervillain;2;0.4;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;antagonistType;serial killer;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;narrativeLocation;United States;4;0.8;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;narrativeLocation;New York City;3;0.6;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;narrativeLocation;United Kingdom;3;0.6;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;narrativeLocation;Los Angeles;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;plotEvent;invasion;5;1.0;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;plotEvent;betrayal;2;0.4;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;plotEvent;investigation;2;0.4;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;plotEvent;kidnapping;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;plotEvent;murder;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;plotEvent;time travel;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistAgeGroup;young adult;3;0.6;1
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistAgeGroup;adult;2;0.4;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistGoal;rescue;5;1.0;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistGoal;protect someone;4;0.8;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistGoal;escape;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistGoal;return home;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistGoal;success;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistGoal;uncover the truth;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistOccupation;detective;4;0.8;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistOccupation;soldier;4;0.8;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistOccupation;spy;2;0.4;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistOccupation;scientist;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;protagonistOccupation;writer;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;settingEnvironment;urban;5;1.0;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;settingEnvironment;rural;3;0.6;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;settingEnvironment;small town;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;theme;good versus evil;5;1.0;1
+claude;120;The Lord of the Rings: The Fellowship of the Ring;theme;sacrifice;4;0.8;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;theme;freedom;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;theme;redemption;1;0.2;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;timePeriod;early 20th century;2;0.4;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;timePeriod;late 20th century;2;0.4;0
+claude;120;The Lord of the Rings: The Fellowship of the Ring;timePeriod;present day;2;0.4;0
+claude;475557;Joker;antagonistType;supervillain;5;1.0;0
+claude;475557;Joker;antagonistType;serial killer;2;0.4;0
+claude;475557;Joker;antagonistType;corrupt official;1;0.2;0
+claude;475557;Joker;antagonistType;monster;1;0.2;0
+claude;475557;Joker;narrativeLocation;Germany;5;1.0;0
+claude;475557;Joker;narrativeLocation;United States;1;0.2;0
+claude;475557;Joker;plotEvent;death of a loved one;4;0.8;0
+claude;475557;Joker;plotEvent;betrayal;2;0.4;0
+claude;475557;Joker;plotEvent;heist;2;0.4;0
+claude;475557;Joker;plotEvent;murder;2;0.4;0
+claude;475557;Joker;plotEvent;competition;1;0.2;0
+claude;475557;Joker;plotEvent;time travel;1;0.2;0
+claude;475557;Joker;protagonistAgeGroup;adult;3;0.6;1
+claude;475557;Joker;protagonistAgeGroup;young adult;2;0.4;0
+claude;475557;Joker;protagonistGoal;revenge;5;1.0;0
+claude;475557;Joker;protagonistGoal;escape;1;0.2;0
+claude;475557;Joker;protagonistGoal;power;1;0.2;0
+claude;475557;Joker;protagonistGoal;success;1;0.2;0
+claude;475557;Joker;protagonistOccupation;criminal;4;0.8;1
+claude;475557;Joker;protagonistOccupation;musician;2;0.4;0
+claude;475557;Joker;protagonistOccupation;businessperson;1;0.2;0
+claude;475557;Joker;settingEnvironment;urban;5;1.0;1
+claude;475557;Joker;theme;ambition;3;0.6;0
+claude;475557;Joker;theme;good versus evil;3;0.6;0
+claude;475557;Joker;theme;corruption;2;0.4;0
+claude;475557;Joker;theme;faith;2;0.4;0
+claude;475557;Joker;theme;identity;1;0.2;1
+claude;475557;Joker;theme;sacrifice;1;0.2;0
+claude;475557;Joker;timePeriod;19th century;2;0.4;0
+claude;475557;Joker;timePeriod;late 20th century;2;0.4;1
+claude;475557;Joker;timePeriod;early 20th century;1;0.2;0
+claude;475557;Joker;timePeriod;present day;1;0.2;0
+claude;597;Titanic;narrativeLocation;United Kingdom;4;0.8;0
+claude;597;Titanic;narrativeLocation;Australia;2;0.4;0
+claude;597;Titanic;narrativeLocation;United States;2;0.4;0
+claude;597;Titanic;narrativeLocation;France;1;0.2;0
+claude;597;Titanic;narrativeLocation;Germany;1;0.2;0
+claude;597;Titanic;plotEvent;death of a loved one;5;1.0;0
+claude;597;Titanic;plotEvent;invasion;2;0.4;0
+claude;597;Titanic;plotEvent;natural disaster;1;0.2;0
+claude;597;Titanic;plotEvent;war;1;0.2;0
+claude;597;Titanic;protagonistAgeGroup;adult;3;0.6;0
+claude;597;Titanic;protagonistAgeGroup;child;1;0.2;0
+claude;597;Titanic;protagonistAgeGroup;elderly;1;0.2;1
+claude;597;Titanic;protagonistAgeGroup;teenager;1;0.2;0
+claude;597;Titanic;protagonistAgeGroup;young adult;1;0.2;1
+claude;597;Titanic;protagonistGoal;love;3;0.6;0
+claude;597;Titanic;protagonistGoal;rescue;2;0.4;0
+claude;597;Titanic;protagonistGoal;survival;2;0.4;0
+claude;597;Titanic;protagonistGoal;protect someone;1;0.2;0
+claude;597;Titanic;protagonistGoal;return home;1;0.2;0
+claude;597;Titanic;protagonistGoal;revenge;1;0.2;0
+claude;597;Titanic;protagonistOccupation;musician;3;0.6;0
+claude;597;Titanic;protagonistOccupation;astronaut;2;0.4;0
+claude;597;Titanic;protagonistOccupation;businessperson;2;0.4;0
+claude;597;Titanic;protagonistOccupation;criminal;2;0.4;0
+claude;597;Titanic;protagonistOccupation;assassin;1;0.2;0
+claude;597;Titanic;protagonistOccupation;police officer;1;0.2;0
+claude;597;Titanic;protagonistOccupation;spy;1;0.2;0
+claude;597;Titanic;settingEnvironment;at sea;4;0.8;1
+claude;597;Titanic;settingEnvironment;urban;3;0.6;0
+claude;597;Titanic;settingEnvironment;suburban;2;0.4;0
+claude;597;Titanic;theme;sacrifice;4;0.8;0
+claude;597;Titanic;theme;good versus evil;3;0.6;0
+claude;597;Titanic;theme;love;2;0.4;0
+claude;597;Titanic;theme;ambition;1;0.2;0
+claude;597;Titanic;theme;faith;1;0.2;0
+claude;597;Titanic;theme;grief;1;0.2;0
+claude;597;Titanic;timePeriod;early 20th century;5;1.0;1
+claude;122;The Lord of the Rings: The Return of the King;antagonistType;corrupt official;4;0.8;0
+claude;122;The Lord of the Rings: The Return of the King;antagonistType;supernatural entity;4;0.8;1
+claude;122;The Lord of the Rings: The Return of the King;antagonistType;criminal organisation;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;narrativeLocation;United States;4;0.8;0
+claude;122;The Lord of the Rings: The Return of the King;narrativeLocation;France;2;0.4;0
+claude;122;The Lord of the Rings: The Return of the King;narrativeLocation;Germany;2;0.4;0
+claude;122;The Lord of the Rings: The Return of the King;narrativeLocation;New York City;2;0.4;0
+claude;122;The Lord of the Rings: The Return of the King;narrativeLocation;United Kingdom;2;0.4;0
+claude;122;The Lord of the Rings: The Return of the King;narrativeLocation;Tokyo;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;plotEvent;death of a loved one;5;1.0;0
+claude;122;The Lord of the Rings: The Return of the King;plotEvent;invasion;4;0.8;0
+claude;122;The Lord of the Rings: The Return of the King;plotEvent;war;2;0.4;1
+claude;122;The Lord of the Rings: The Return of the King;plotEvent;betrayal;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;plotEvent;investigation;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;plotEvent;kidnapping;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistAgeGroup;adult;5;1.0;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistAgeGroup;young adult;2;0.4;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistAgeGroup;teenager;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistGoal;rescue;5;1.0;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistGoal;return home;3;0.6;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistGoal;protect someone;2;0.4;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistGoal;love;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistGoal;revenge;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistGoal;success;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistGoal;survival;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistOccupation;soldier;3;0.6;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistOccupation;businessperson;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistOccupation;detective;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistOccupation;doctor;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistOccupation;journalist;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistOccupation;musician;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistOccupation;politician;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;protagonistOccupation;spy;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;settingEnvironment;urban;4;0.8;0
+claude;122;The Lord of the Rings: The Return of the King;settingEnvironment;rural;2;0.4;0
+claude;122;The Lord of the Rings: The Return of the King;settingEnvironment;at sea;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;settingEnvironment;desert;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;settingEnvironment;fantasy world;1;0.2;1
+claude;122;The Lord of the Rings: The Return of the King;settingEnvironment;mountains;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;theme;good versus evil;5;1.0;1
+claude;122;The Lord of the Rings: The Return of the King;theme;freedom;3;0.6;0
+claude;122;The Lord of the Rings: The Return of the King;theme;redemption;2;0.4;0
+claude;122;The Lord of the Rings: The Return of the King;theme;grief;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;theme;love;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;theme;sacrifice;1;0.2;0
+claude;122;The Lord of the Rings: The Return of the King;timePeriod;present day;3;0.6;0
+claude;122;The Lord of the Rings: The Return of the King;timePeriod;late 20th century;2;0.4;0
+claude;122;The Lord of the Rings: The Return of the King;timePeriod;early 20th century;1;0.2;0
+claude;106646;The Wolf of Wall Street;antagonistType;corrupt official;5;1.0;0
+claude;106646;The Wolf of Wall Street;antagonistType;supervillain;2;0.4;0
+claude;106646;The Wolf of Wall Street;antagonistType;criminal organisation;1;0.2;1
+claude;106646;The Wolf of Wall Street;antagonistType;government;1;0.2;0
+claude;106646;The Wolf of Wall Street;antagonistType;serial killer;1;0.2;0
+claude;106646;The Wolf of Wall Street;narrativeLocation;New York City;5;1.0;1
+claude;106646;The Wolf of Wall Street;plotEvent;investigation;5;1.0;1
+claude;106646;The Wolf of Wall Street;plotEvent;murder;3;0.6;0
+claude;106646;The Wolf of Wall Street;plotEvent;terrorist attack;3;0.6;0
+claude;106646;The Wolf of Wall Street;plotEvent;heist;1;0.2;0
+claude;106646;The Wolf of Wall Street;plotEvent;invasion;1;0.2;0
+claude;106646;The Wolf of Wall Street;plotEvent;war;1;0.2;0
+claude;106646;The Wolf of Wall Street;protagonistAgeGroup;adult;4;0.8;1
+claude;106646;The Wolf of Wall Street;protagonistGoal;power;5;1.0;0
+claude;106646;The Wolf of Wall Street;protagonistGoal;revenge;4;0.8;0
+claude;106646;The Wolf of Wall Street;protagonistGoal;justice;1;0.2;0
+claude;106646;The Wolf of Wall Street;protagonistGoal;success;1;0.2;0
+claude;106646;The Wolf of Wall Street;protagonistGoal;wealth;1;0.2;0
+claude;106646;The Wolf of Wall Street;protagonistOccupation;businessperson;5;1.0;1
+claude;106646;The Wolf of Wall Street;protagonistOccupation;lawyer;4;0.8;0
+claude;106646;The Wolf of Wall Street;protagonistOccupation;police officer;2;0.4;0
+claude;106646;The Wolf of Wall Street;protagonistOccupation;politician;1;0.2;0
+claude;106646;The Wolf of Wall Street;protagonistOccupation;spy;1;0.2;0
+claude;106646;The Wolf of Wall Street;settingEnvironment;urban;5;1.0;1
+claude;106646;The Wolf of Wall Street;theme;corruption;5;1.0;1
+claude;106646;The Wolf of Wall Street;theme;freedom;3;0.6;0
+claude;106646;The Wolf of Wall Street;theme;ambition;2;0.4;0
+claude;106646;The Wolf of Wall Street;theme;good versus evil;2;0.4;0
+claude;106646;The Wolf of Wall Street;theme;sacrifice;1;0.2;0
+claude;106646;The Wolf of Wall Street;timePeriod;late 20th century;4;0.8;0
+claude;106646;The Wolf of Wall Street;timePeriod;early 20th century;1;0.2;0
+claude;11324;Shutter Island;narrativeLocation;United States;5;1.0;1
+claude;11324;Shutter Island;plotEvent;investigation;5;1.0;1
+claude;11324;Shutter Island;plotEvent;murder;5;1.0;0
+claude;11324;Shutter Island;protagonistAgeGroup;adult;4;0.8;1
+claude;11324;Shutter Island;protagonistGoal;justice;5;1.0;0
+claude;11324;Shutter Island;protagonistGoal;rescue;2;0.4;0
+claude;11324;Shutter Island;protagonistGoal;revenge;1;0.2;0
+claude;11324;Shutter Island;protagonistGoal;uncover the truth;1;0.2;1
+claude;11324;Shutter Island;protagonistOccupation;soldier;4;0.8;1
+claude;11324;Shutter Island;protagonistOccupation;detective;3;0.6;1
+claude;11324;Shutter Island;protagonistOccupation;police officer;3;0.6;1
+claude;11324;Shutter Island;protagonistOccupation;lawyer;2;0.4;0
+claude;11324;Shutter Island;protagonistOccupation;musician;1;0.2;0
+claude;11324;Shutter Island;settingEnvironment;urban;4;0.8;0
+claude;11324;Shutter Island;settingEnvironment;prison;2;0.4;1
+claude;11324;Shutter Island;settingEnvironment;rural;1;0.2;0
+claude;11324;Shutter Island;theme;good versus evil;5;1.0;0
+claude;11324;Shutter Island;theme;corruption;3;0.6;0
+claude;11324;Shutter Island;theme;sacrifice;2;0.4;0
+claude;11324;Shutter Island;theme;faith;1;0.2;0
+claude;11324;Shutter Island;theme;redemption;1;0.2;0
+claude;11324;Shutter Island;timePeriod;World War II;2;0.4;0
+claude;11324;Shutter Island;timePeriod;late 20th century;1;0.2;0
+claude;99861;Avengers: Age of Ultron;antagonistType;supervillain;4;0.8;1
+claude;99861;Avengers: Age of Ultron;antagonistType;artificial intelligence;2;0.4;1
+claude;99861;Avengers: Age of Ultron;antagonistType;serial killer;2;0.4;0
+claude;99861;Avengers: Age of Ultron;antagonistType;corrupt official;1;0.2;0
+claude;99861;Avengers: Age of Ultron;narrativeLocation;United States;5;1.0;0
+claude;99861;Avengers: Age of Ultron;narrativeLocation;United Kingdom;1;0.2;0
+claude;99861;Avengers: Age of Ultron;plotEvent;invasion;5;1.0;0
+claude;99861;Avengers: Age of Ultron;plotEvent;heist;4;0.8;0
+claude;99861;Avengers: Age of Ultron;plotEvent;competition;1;0.2;0
+claude;99861;Avengers: Age of Ultron;plotEvent;investigation;1;0.2;0
+claude;99861;Avengers: Age of Ultron;plotEvent;war;1;0.2;0
+claude;99861;Avengers: Age of Ultron;protagonistAgeGroup;adult;5;1.0;0
+claude;99861;Avengers: Age of Ultron;protagonistAgeGroup;teenager;1;0.2;0
+claude;99861;Avengers: Age of Ultron;protagonistAgeGroup;young adult;1;0.2;0
+claude;99861;Avengers: Age of Ultron;protagonistGoal;justice;4;0.8;0
+claude;99861;Avengers: Age of Ultron;protagonistGoal;save the world;4;0.8;1
+claude;99861;Avengers: Age of Ultron;protagonistGoal;protect someone;2;0.4;1
+claude;99861;Avengers: Age of Ultron;protagonistGoal;success;1;0.2;0
+claude;99861;Avengers: Age of Ultron;protagonistOccupation;businessperson;3;0.6;0
+claude;99861;Avengers: Age of Ultron;protagonistOccupation;scientist;3;0.6;0
+claude;99861;Avengers: Age of Ultron;protagonistOccupation;lawyer;2;0.4;0
+claude;99861;Avengers: Age of Ultron;protagonistOccupation;spy;2;0.4;0
+claude;99861;Avengers: Age of Ultron;protagonistOccupation;soldier;1;0.2;0
+claude;99861;Avengers: Age of Ultron;settingEnvironment;urban;5;1.0;0
+claude;99861;Avengers: Age of Ultron;theme;good versus evil;5;1.0;1
+claude;99861;Avengers: Age of Ultron;theme;ambition;2;0.4;0
+claude;99861;Avengers: Age of Ultron;theme;freedom;1;0.2;0
+claude;99861;Avengers: Age of Ultron;theme;sacrifice;1;0.2;0
+claude;99861;Avengers: Age of Ultron;timePeriod;late 20th century;5;1.0;0
+claude;49026;The Dark Knight Rises;antagonistType;corrupt official;5;1.0;0
+claude;49026;The Dark Knight Rises;antagonistType;supervillain;5;1.0;1
+claude;49026;The Dark Knight Rises;antagonistType;terrorist;1;0.2;1
+claude;49026;The Dark Knight Rises;narrativeLocation;Germany;5;1.0;0
+claude;49026;The Dark Knight Rises;narrativeLocation;United States;1;0.2;0
+claude;49026;The Dark Knight Rises;plotEvent;invasion;5;1.0;0
+claude;49026;The Dark Knight Rises;plotEvent;heist;1;0.2;0
+claude;49026;The Dark Knight Rises;plotEvent;terrorist attack;1;0.2;1
+claude;49026;The Dark Knight Rises;protagonistAgeGroup;adult;4;0.8;0
+claude;49026;The Dark Knight Rises;protagonistGoal;protect someone;5;1.0;1
+claude;49026;The Dark Knight Rises;protagonistGoal;justice;4;0.8;0
+claude;49026;The Dark Knight Rises;protagonistGoal;return home;1;0.2;0
+claude;49026;The Dark Knight Rises;protagonistGoal;save the world;1;0.2;0
+claude;49026;The Dark Knight Rises;protagonistOccupation;businessperson;2;0.4;0
+claude;49026;The Dark Knight Rises;protagonistOccupation;detective;2;0.4;0
+claude;49026;The Dark Knight Rises;protagonistOccupation;police officer;2;0.4;0
+claude;49026;The Dark Knight Rises;protagonistOccupation;athlete;1;0.2;0
+claude;49026;The Dark Knight Rises;protagonistOccupation;lawyer;1;0.2;0
+claude;49026;The Dark Knight Rises;protagonistOccupation;musician;1;0.2;0
+claude;49026;The Dark Knight Rises;protagonistOccupation;soldier;1;0.2;0
+claude;49026;The Dark Knight Rises;settingEnvironment;urban;4;0.8;1
+claude;49026;The Dark Knight Rises;theme;good versus evil;5;1.0;0
+claude;49026;The Dark Knight Rises;theme;freedom;2;0.4;0
+claude;49026;The Dark Knight Rises;theme;corruption;1;0.2;0
+claude;49026;The Dark Knight Rises;timePeriod;late 20th century;3;0.6;0
+claude;16869;Inglourious Basterds;antagonistType;corrupt official;4;0.8;0
+claude;16869;Inglourious Basterds;antagonistType;supervillain;4;0.8;0
+claude;16869;Inglourious Basterds;antagonistType;government;3;0.6;1
+claude;16869;Inglourious Basterds;narrativeLocation;France;5;1.0;1
+claude;16869;Inglourious Basterds;narrativeLocation;Paris;1;0.2;1
+claude;16869;Inglourious Basterds;plotEvent;invasion;5;1.0;0
+claude;16869;Inglourious Basterds;plotEvent;terrorist attack;4;0.8;0
+claude;16869;Inglourious Basterds;plotEvent;war;3;0.6;1
+claude;16869;Inglourious Basterds;plotEvent;murder;1;0.2;1
+claude;16869;Inglourious Basterds;protagonistAgeGroup;adult;3;0.6;1
+claude;16869;Inglourious Basterds;protagonistAgeGroup;teenager;1;0.2;1
+claude;16869;Inglourious Basterds;protagonistGoal;revenge;5;1.0;1
+claude;16869;Inglourious Basterds;protagonistGoal;rescue;2;0.4;0
+claude;16869;Inglourious Basterds;protagonistGoal;success;2;0.4;0
+claude;16869;Inglourious Basterds;protagonistGoal;survival;2;0.4;0
+claude;16869;Inglourious Basterds;protagonistGoal;justice;1;0.2;0
+claude;16869;Inglourious Basterds;protagonistGoal;love;1;0.2;0
+claude;16869;Inglourious Basterds;protagonistOccupation;soldier;5;1.0;1
+claude;16869;Inglourious Basterds;protagonistOccupation;spy;3;0.6;0
+claude;16869;Inglourious Basterds;protagonistOccupation;police officer;1;0.2;0
+claude;16869;Inglourious Basterds;settingEnvironment;urban;5;1.0;1
+claude;16869;Inglourious Basterds;settingEnvironment;rural;1;0.2;0
+claude;16869;Inglourious Basterds;theme;good versus evil;5;1.0;1
+claude;16869;Inglourious Basterds;theme;redemption;3;0.6;0
+claude;16869;Inglourious Basterds;theme;freedom;2;0.4;0
+claude;16869;Inglourious Basterds;timePeriod;World War II;5;1.0;1
+claude;121;The Lord of the Rings: The Two Towers;antagonistType;corrupt official;5;1.0;0
+claude;121;The Lord of the Rings: The Two Towers;antagonistType;supervillain;4;0.8;1
+claude;121;The Lord of the Rings: The Two Towers;antagonistType;serial killer;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;antagonistType;supernatural entity;1;0.2;1
+claude;121;The Lord of the Rings: The Two Towers;narrativeLocation;France;4;0.8;0
+claude;121;The Lord of the Rings: The Two Towers;narrativeLocation;United Kingdom;4;0.8;0
+claude;121;The Lord of the Rings: The Two Towers;narrativeLocation;United States;2;0.4;0
+claude;121;The Lord of the Rings: The Two Towers;narrativeLocation;Germany;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;narrativeLocation;Italy;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;narrativeLocation;New York City;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;plotEvent;invasion;4;0.8;0
+claude;121;The Lord of the Rings: The Two Towers;plotEvent;investigation;3;0.6;0
+claude;121;The Lord of the Rings: The Two Towers;plotEvent;war;2;0.4;0
+claude;121;The Lord of the Rings: The Two Towers;plotEvent;betrayal;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;plotEvent;death of a loved one;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;protagonistAgeGroup;adult;5;1.0;0
+claude;121;The Lord of the Rings: The Two Towers;protagonistAgeGroup;teenager;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;protagonistGoal;rescue;4;0.8;0
+claude;121;The Lord of the Rings: The Two Towers;protagonistGoal;save the world;3;0.6;1
+claude;121;The Lord of the Rings: The Two Towers;protagonistGoal;justice;2;0.4;0
+claude;121;The Lord of the Rings: The Two Towers;protagonistGoal;protect someone;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;protagonistOccupation;detective;3;0.6;0
+claude;121;The Lord of the Rings: The Two Towers;protagonistOccupation;spy;3;0.6;0
+claude;121;The Lord of the Rings: The Two Towers;protagonistOccupation;musician;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;protagonistOccupation;soldier;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;settingEnvironment;fantasy world;3;0.6;1
+claude;121;The Lord of the Rings: The Two Towers;settingEnvironment;urban;3;0.6;0
+claude;121;The Lord of the Rings: The Two Towers;settingEnvironment;mountains;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;theme;good versus evil;5;1.0;1
+claude;121;The Lord of the Rings: The Two Towers;theme;sacrifice;4;0.8;0
+claude;121;The Lord of the Rings: The Two Towers;theme;freedom;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;timePeriod;early 20th century;2;0.4;0
+claude;121;The Lord of the Rings: The Two Towers;timePeriod;far future;2;0.4;0
+claude;121;The Lord of the Rings: The Two Towers;timePeriod;World War II;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;timePeriod;late 20th century;1;0.2;0
+claude;121;The Lord of the Rings: The Two Towers;timePeriod;present day;1;0.2;0
+claude;76341;Mad Max: Fury Road;antagonistType;corrupt official;4;0.8;0
+claude;76341;Mad Max: Fury Road;antagonistType;government;2;0.4;0
+claude;76341;Mad Max: Fury Road;antagonistType;supervillain;2;0.4;0
+claude;76341;Mad Max: Fury Road;antagonistType;criminal organisation;1;0.2;0
+claude;76341;Mad Max: Fury Road;narrativeLocation;Australia;5;1.0;0
+claude;76341;Mad Max: Fury Road;narrativeLocation;United States;2;0.4;0
+claude;76341;Mad Max: Fury Road;plotEvent;invasion;5;1.0;0
+claude;76341;Mad Max: Fury Road;plotEvent;war;3;0.6;0
+claude;76341;Mad Max: Fury Road;plotEvent;terrorist attack;1;0.2;0
+claude;76341;Mad Max: Fury Road;protagonistAgeGroup;adult;3;0.6;0
+claude;76341;Mad Max: Fury Road;protagonistAgeGroup;young adult;2;0.4;0
+claude;76341;Mad Max: Fury Road;protagonistGoal;rescue;3;0.6;0
+claude;76341;Mad Max: Fury Road;protagonistGoal;escape;2;0.4;1
+claude;76341;Mad Max: Fury Road;protagonistGoal;return home;2;0.4;0
+claude;76341;Mad Max: Fury Road;protagonistGoal;revenge;2;0.4;0
+claude;76341;Mad Max: Fury Road;protagonistGoal;freedom;1;0.2;1
+claude;76341;Mad Max: Fury Road;protagonistGoal;justice;1;0.2;0
+claude;76341;Mad Max: Fury Road;protagonistGoal;save the world;1;0.2;1
+claude;76341;Mad Max: Fury Road;protagonistGoal;survival;1;0.2;1
+claude;76341;Mad Max: Fury Road;protagonistOccupation;soldier;4;0.8;0
+claude;76341;Mad Max: Fury Road;protagonistOccupation;spy;2;0.4;0
+claude;76341;Mad Max: Fury Road;protagonistOccupation;police officer;1;0.2;0
+claude;76341;Mad Max: Fury Road;settingEnvironment;desert;5;1.0;1
+claude;76341;Mad Max: Fury Road;settingEnvironment;urban;1;0.2;0
+claude;76341;Mad Max: Fury Road;theme;good versus evil;5;1.0;0
+claude;76341;Mad Max: Fury Road;theme;freedom;4;0.8;1
+claude;76341;Mad Max: Fury Road;timePeriod;late 20th century;2;0.4;0
+claude;76341;Mad Max: Fury Road;timePeriod;far future;1;0.2;1
+claude;271110;Captain America: Civil War;antagonistType;supervillain;5;1.0;0
+claude;271110;Captain America: Civil War;antagonistType;government;3;0.6;1
+claude;271110;Captain America: Civil War;antagonistType;serial killer;1;0.2;0
+claude;271110;Captain America: Civil War;narrativeLocation;United States;5;1.0;0
+claude;271110;Captain America: Civil War;narrativeLocation;United Kingdom;1;0.2;0
+claude;271110;Captain America: Civil War;plotEvent;war;5;1.0;1
+claude;271110;Captain America: Civil War;plotEvent;epidemic;3;0.6;0
+claude;271110;Captain America: Civil War;plotEvent;betrayal;2;0.4;1
+claude;271110;Captain America: Civil War;protagonistAgeGroup;adult;5;1.0;0
+claude;271110;Captain America: Civil War;protagonistAgeGroup;teenager;1;0.2;0
+claude;271110;Captain America: Civil War;protagonistGoal;justice;5;1.0;0
+claude;271110;Captain America: Civil War;protagonistGoal;protect someone;3;0.6;0
+claude;271110;Captain America: Civil War;protagonistGoal;return home;2;0.4;0
+claude;271110;Captain America: Civil War;protagonistGoal;rescue;1;0.2;0
+claude;271110;Captain America: Civil War;protagonistGoal;revenge;1;0.2;0
+claude;271110;Captain America: Civil War;protagonistGoal;uncover the truth;1;0.2;0
+claude;271110;Captain America: Civil War;protagonistOccupation;soldier;5;1.0;0
+claude;271110;Captain America: Civil War;protagonistOccupation;lawyer;3;0.6;0
+claude;271110;Captain America: Civil War;protagonistOccupation;police officer;2;0.4;0
+claude;271110;Captain America: Civil War;settingEnvironment;urban;5;1.0;0
+claude;271110;Captain America: Civil War;theme;good versus evil;5;1.0;0
+claude;271110;Captain America: Civil War;theme;freedom;4;0.8;1
+claude;271110;Captain America: Civil War;timePeriod;late 20th century;4;0.8;0
+claude;271110;Captain America: Civil War;timePeriod;present day;1;0.2;0
+claude;672;Harry Potter and the Chamber of Secrets;narrativeLocation;United Kingdom;5;1.0;0
+claude;672;Harry Potter and the Chamber of Secrets;plotEvent;invasion;4;0.8;0
+claude;672;Harry Potter and the Chamber of Secrets;plotEvent;murder;3;0.6;0
+claude;672;Harry Potter and the Chamber of Secrets;plotEvent;betrayal;2;0.4;0
+claude;672;Harry Potter and the Chamber of Secrets;protagonistAgeGroup;teenager;4;0.8;0
+claude;672;Harry Potter and the Chamber of Secrets;protagonistAgeGroup;young adult;1;0.2;0
+claude;672;Harry Potter and the Chamber of Secrets;protagonistGoal;save the world;4;0.8;0
+claude;672;Harry Potter and the Chamber of Secrets;protagonistGoal;protect someone;3;0.6;1
+claude;672;Harry Potter and the Chamber of Secrets;protagonistGoal;rescue;1;0.2;0
+claude;672;Harry Potter and the Chamber of Secrets;protagonistOccupation;student;5;1.0;1
+claude;672;Harry Potter and the Chamber of Secrets;protagonistOccupation;writer;1;0.2;0
+claude;672;Harry Potter and the Chamber of Secrets;settingEnvironment;fantasy world;3;0.6;1
+claude;672;Harry Potter and the Chamber of Secrets;settingEnvironment;school;2;0.4;1
+claude;672;Harry Potter and the Chamber of Secrets;theme;good versus evil;5;1.0;0
+claude;672;Harry Potter and the Chamber of Secrets;theme;family;1;0.2;0
+claude;672;Harry Potter and the Chamber of Secrets;theme;friendship;1;0.2;1
+claude;672;Harry Potter and the Chamber of Secrets;theme;grief;1;0.2;0
+claude;672;Harry Potter and the Chamber of Secrets;theme;sacrifice;1;0.2;0
+claude;315635;Spider-Man: Homecoming;antagonistType;supervillain;5;1.0;1
+claude;315635;Spider-Man: Homecoming;antagonistType;corrupt official;2;0.4;0
+claude;315635;Spider-Man: Homecoming;antagonistType;criminal organisation;2;0.4;0
+claude;315635;Spider-Man: Homecoming;narrativeLocation;New York City;5;1.0;1
+claude;315635;Spider-Man: Homecoming;plotEvent;invasion;5;1.0;0
+claude;315635;Spider-Man: Homecoming;plotEvent;terrorist attack;4;0.8;0
+claude;315635;Spider-Man: Homecoming;plotEvent;heist;3;0.6;0
+claude;315635;Spider-Man: Homecoming;plotEvent;murder;1;0.2;0
+claude;315635;Spider-Man: Homecoming;protagonistAgeGroup;teenager;5;1.0;1
+claude;315635;Spider-Man: Homecoming;protagonistGoal;rescue;4;0.8;0
+claude;315635;Spider-Man: Homecoming;protagonistGoal;protect someone;3;0.6;1
+claude;315635;Spider-Man: Homecoming;protagonistGoal;save the world;3;0.6;0
+claude;315635;Spider-Man: Homecoming;protagonistGoal;justice;1;0.2;1
+claude;315635;Spider-Man: Homecoming;protagonistGoal;success;1;0.2;0
+claude;315635;Spider-Man: Homecoming;protagonistOccupation;spy;5;1.0;0
+claude;315635;Spider-Man: Homecoming;protagonistOccupation;student;4;0.8;1
+claude;315635;Spider-Man: Homecoming;settingEnvironment;urban;4;0.8;1
+claude;315635;Spider-Man: Homecoming;settingEnvironment;suburban;1;0.2;0
+claude;315635;Spider-Man: Homecoming;theme;good versus evil;5;1.0;0
+claude;315635;Spider-Man: Homecoming;theme;ambition;1;0.2;0
+claude;315635;Spider-Man: Homecoming;theme;friendship;1;0.2;0
+claude;315635;Spider-Man: Homecoming;theme;sacrifice;1;0.2;0
+claude;315635;Spider-Man: Homecoming;timePeriod;late 20th century;4;0.8;0
+claude;284054;Black Panther;antagonistType;government;1;0.2;0
+claude;284054;Black Panther;narrativeLocation;United States;5;1.0;0
+claude;284054;Black Panther;narrativeLocation;Australia;1;0.2;0
+claude;284054;Black Panther;narrativeLocation;United Kingdom;1;0.2;0
+claude;284054;Black Panther;plotEvent;war;3;0.6;0
+claude;284054;Black Panther;plotEvent;competition;1;0.2;1
+claude;284054;Black Panther;plotEvent;time travel;1;0.2;0
+claude;284054;Black Panther;protagonistAgeGroup;adult;5;1.0;1
+claude;284054;Black Panther;protagonistGoal;justice;4;0.8;0
+claude;284054;Black Panther;protagonistGoal;protect someone;4;0.8;1
+claude;284054;Black Panther;protagonistGoal;save the world;3;0.6;0
+claude;284054;Black Panther;protagonistOccupation;politician;2;0.4;1
+claude;284054;Black Panther;protagonistOccupation;soldier;2;0.4;0
+claude;284054;Black Panther;protagonistOccupation;businessperson;1;0.2;0
+claude;284054;Black Panther;protagonistOccupation;detective;1;0.2;0
+claude;284054;Black Panther;protagonistOccupation;police officer;1;0.2;0
+claude;284054;Black Panther;protagonistOccupation;spy;1;0.2;0
+claude;284054;Black Panther;settingEnvironment;urban;3;0.6;0
+claude;284054;Black Panther;theme;good versus evil;5;1.0;0
+claude;284054;Black Panther;theme;social class;3;0.6;0
+claude;284054;Black Panther;theme;freedom;2;0.4;0
+claude;284054;Black Panther;theme;family;1;0.2;1
+claude;807;Se7en;antagonistType;serial killer;4;0.8;1
+claude;807;Se7en;antagonistType;supervillain;4;0.8;0
+claude;807;Se7en;antagonistType;supernatural entity;1;0.2;0
+claude;807;Se7en;narrativeLocation;United States;4;0.8;0
+claude;807;Se7en;narrativeLocation;Los Angeles;3;0.6;0
+claude;807;Se7en;plotEvent;murder;5;1.0;1
+claude;807;Se7en;plotEvent;investigation;4;0.8;1
+claude;807;Se7en;plotEvent;invasion;2;0.4;0
+claude;807;Se7en;plotEvent;heist;1;0.2;0
+claude;807;Se7en;plotEvent;kidnapping;1;0.2;0
+claude;807;Se7en;plotEvent;terrorist attack;1;0.2;0
+claude;807;Se7en;protagonistAgeGroup;adult;5;1.0;1
+claude;807;Se7en;protagonistAgeGroup;young adult;2;0.4;0
+claude;807;Se7en;protagonistGoal;justice;5;1.0;1
+claude;807;Se7en;protagonistGoal;uncover the truth;3;0.6;1
+claude;807;Se7en;protagonistGoal;rescue;2;0.4;0
+claude;807;Se7en;protagonistOccupation;detective;5;1.0;1
+claude;807;Se7en;settingEnvironment;urban;5;1.0;0
+claude;807;Se7en;theme;good versus evil;5;1.0;1
+claude;807;Se7en;theme;corruption;3;0.6;0
+claude;807;Se7en;theme;freedom;1;0.2;0
+claude;807;Se7en;timePeriod;late 20th century;5;1.0;0
+claude;284052;Doctor Strange;narrativeLocation;United States;4;0.8;0
+claude;284052;Doctor Strange;plotEvent;invasion;2;0.4;0
+claude;284052;Doctor Strange;plotEvent;death of a loved one;1;0.2;0
+claude;284052;Doctor Strange;plotEvent;war;1;0.2;0
+claude;284052;Doctor Strange;protagonistAgeGroup;adult;4;0.8;1
+claude;284052;Doctor Strange;protagonistGoal;success;4;0.8;0
+claude;284052;Doctor Strange;protagonistGoal;protect someone;2;0.4;0
+claude;284052;Doctor Strange;protagonistGoal;power;1;0.2;0
+claude;284052;Doctor Strange;protagonistGoal;survival;1;0.2;0
+claude;284052;Doctor Strange;protagonistOccupation;doctor;2;0.4;1
+claude;284052;Doctor Strange;protagonistOccupation;scientist;2;0.4;0
+claude;284052;Doctor Strange;protagonistOccupation;spy;2;0.4;0
+claude;284052;Doctor Strange;settingEnvironment;urban;4;0.8;0
+claude;284052;Doctor Strange;theme;good versus evil;4;0.8;1
+claude;284052;Doctor Strange;theme;redemption;1;0.2;1
+claude;284052;Doctor Strange;timePeriod;late 20th century;1;0.2;0
+claude;150540;Inside Out;narrativeLocation;United States;4;0.8;0
+claude;150540;Inside Out;plotEvent;betrayal;3;0.6;0
+claude;150540;Inside Out;plotEvent;journey;2;0.4;1
+claude;150540;Inside Out;plotEvent;kidnapping;1;0.2;0
+claude;150540;Inside Out;plotEvent;murder;1;0.2;0
+claude;150540;Inside Out;protagonistAgeGroup;child;5;1.0;1
+claude;150540;Inside Out;protagonistAgeGroup;teenager;1;0.2;0
+claude;150540;Inside Out;protagonistGoal;return home;5;1.0;1
+claude;150540;Inside Out;protagonistGoal;rescue;1;0.2;0
+claude;150540;Inside Out;protagonistGoal;uncover the truth;1;0.2;0
+claude;150540;Inside Out;protagonistOccupation;student;4;0.8;0
+claude;150540;Inside Out;settingEnvironment;small town;3;0.6;0
+claude;150540;Inside Out;settingEnvironment;urban;1;0.2;1
+claude;150540;Inside Out;theme;coming of age;5;1.0;1
+claude;150540;Inside Out;theme;grief;1;0.2;0
+claude;150540;Inside Out;theme;identity;1;0.2;0
+claude;68721;Iron Man 3;antagonistType;supervillain;5;1.0;0
+claude;68721;Iron Man 3;antagonistType;terrorist;3;0.6;1
+claude;68721;Iron Man 3;narrativeLocation;United States;5;1.0;0
+claude;68721;Iron Man 3;plotEvent;invasion;5;1.0;0
+claude;68721;Iron Man 3;plotEvent;terrorist attack;4;0.8;1
+claude;68721;Iron Man 3;plotEvent;heist;1;0.2;0
+claude;68721;Iron Man 3;protagonistAgeGroup;adult;5;1.0;0
+claude;68721;Iron Man 3;protagonistGoal;revenge;5;1.0;1
+claude;68721;Iron Man 3;protagonistOccupation;businessperson;5;1.0;0
+claude;68721;Iron Man 3;settingEnvironment;urban;5;1.0;0
+claude;68721;Iron Man 3;theme;good versus evil;5;1.0;0
+claude;68721;Iron Man 3;theme;redemption;2;0.4;0
+claude;68721;Iron Man 3;timePeriod;late 20th century;3;0.6;0
+claude;68721;Iron Man 3;timePeriod;present day;2;0.4;0
+claude;70160;The Hunger Games;antagonistType;corrupt official;5;1.0;1
+claude;70160;The Hunger Games;antagonistType;government;3;0.6;1
+claude;70160;The Hunger Games;antagonistType;supervillain;3;0.6;0
+claude;70160;The Hunger Games;narrativeLocation;United States;5;1.0;0
+claude;70160;The Hunger Games;plotEvent;competition;3;0.6;1
+claude;70160;The Hunger Games;plotEvent;invasion;3;0.6;0
+claude;70160;The Hunger Games;plotEvent;murder;2;0.4;0
+claude;70160;The Hunger Games;plotEvent;death of a loved one;1;0.2;0
+claude;70160;The Hunger Games;plotEvent;epidemic;1;0.2;0
+claude;70160;The Hunger Games;plotEvent;heist;1;0.2;0
+claude;70160;The Hunger Games;plotEvent;journey;1;0.2;0
+claude;70160;The Hunger Games;plotEvent;war;1;0.2;0
+claude;70160;The Hunger Games;protagonistAgeGroup;adult;3;0.6;0
+claude;70160;The Hunger Games;protagonistAgeGroup;teenager;2;0.4;1
+claude;70160;The Hunger Games;protagonistAgeGroup;young adult;2;0.4;1
+claude;70160;The Hunger Games;protagonistGoal;survival;4;0.8;1
+claude;70160;The Hunger Games;protagonistGoal;revenge;3;0.6;0
+claude;70160;The Hunger Games;protagonistGoal;escape;1;0.2;0
+claude;70160;The Hunger Games;protagonistGoal;freedom;1;0.2;1
+claude;70160;The Hunger Games;protagonistGoal;rescue;1;0.2;0
+claude;70160;The Hunger Games;protagonistGoal;success;1;0.2;0
+claude;70160;The Hunger Games;protagonistGoal;uncover the truth;1;0.2;0
+claude;70160;The Hunger Games;protagonistOccupation;student;5;1.0;0
+claude;70160;The Hunger Games;protagonistOccupation;police officer;2;0.4;0
+claude;70160;The Hunger Games;protagonistOccupation;businessperson;1;0.2;0
+claude;70160;The Hunger Games;settingEnvironment;urban;5;1.0;0
+claude;70160;The Hunger Games;theme;good versus evil;4;0.8;0
+claude;70160;The Hunger Games;theme;redemption;2;0.4;0
+claude;70160;The Hunger Games;theme;social class;2;0.4;1
+claude;70160;The Hunger Games;theme;corruption;1;0.2;0
+claude;70160;The Hunger Games;theme;freedom;1;0.2;1
+claude;70160;The Hunger Games;theme;grief;1;0.2;0
+claude;70160;The Hunger Games;timePeriod;late 20th century;3;0.6;0
+claude;70160;The Hunger Games;timePeriod;present day;1;0.2;0
+claude;673;Harry Potter and the Prisoner of Azkaban;antagonistType;supernatural entity;5;1.0;1
+claude;673;Harry Potter and the Prisoner of Azkaban;antagonistType;corrupt official;4;0.8;0
+claude;673;Harry Potter and the Prisoner of Azkaban;antagonistType;serial killer;1;0.2;0
+claude;673;Harry Potter and the Prisoner of Azkaban;narrativeLocation;United Kingdom;5;1.0;0
+claude;673;Harry Potter and the Prisoner of Azkaban;narrativeLocation;United States;1;0.2;0
+claude;673;Harry Potter and the Prisoner of Azkaban;plotEvent;invasion;5;1.0;0
+claude;673;Harry Potter and the Prisoner of Azkaban;plotEvent;murder;4;0.8;0
+claude;673;Harry Potter and the Prisoner of Azkaban;plotEvent;kidnapping;3;0.6;0
+claude;673;Harry Potter and the Prisoner of Azkaban;plotEvent;betrayal;1;0.2;0
+claude;673;Harry Potter and the Prisoner of Azkaban;protagonistAgeGroup;young adult;3;0.6;0
+claude;673;Harry Potter and the Prisoner of Azkaban;protagonistAgeGroup;teenager;2;0.4;1
+claude;673;Harry Potter and the Prisoner of Azkaban;protagonistGoal;justice;4;0.8;0
+claude;673;Harry Potter and the Prisoner of Azkaban;protagonistGoal;rescue;3;0.6;0
+claude;673;Harry Potter and the Prisoner of Azkaban;protagonistGoal;return home;3;0.6;0
+claude;673;Harry Potter and the Prisoner of Azkaban;protagonistGoal;revenge;2;0.4;0
+claude;673;Harry Potter and the Prisoner of Azkaban;protagonistGoal;protect someone;1;0.2;0
+claude;673;Harry Potter and the Prisoner of Azkaban;protagonistOccupation;student;5;1.0;1
+claude;673;Harry Potter and the Prisoner of Azkaban;protagonistOccupation;detective;1;0.2;0
+claude;673;Harry Potter and the Prisoner of Azkaban;settingEnvironment;prison;3;0.6;0
+claude;673;Harry Potter and the Prisoner of Azkaban;settingEnvironment;fantasy world;2;0.4;1
+claude;673;Harry Potter and the Prisoner of Azkaban;settingEnvironment;school;2;0.4;1
+claude;673;Harry Potter and the Prisoner of Azkaban;settingEnvironment;urban;1;0.2;0
+claude;673;Harry Potter and the Prisoner of Azkaban;theme;good versus evil;5;1.0;0
+claude;673;Harry Potter and the Prisoner of Azkaban;theme;sacrifice;3;0.6;0
+claude;673;Harry Potter and the Prisoner of Azkaban;theme;family;1;0.2;0
+claude;673;Harry Potter and the Prisoner of Azkaban;timePeriod;late 20th century;2;0.4;0
+claude;673;Harry Potter and the Prisoner of Azkaban;timePeriod;present day;1;0.2;0
+claude;283995;Guardians of the Galaxy Vol. 2;antagonistType;supervillain;1;0.2;0
+claude;283995;Guardians of the Galaxy Vol. 2;narrativeLocation;United States;4;0.8;0
+claude;283995;Guardians of the Galaxy Vol. 2;narrativeLocation;United Kingdom;1;0.2;0
+claude;283995;Guardians of the Galaxy Vol. 2;plotEvent;investigation;3;0.6;0
+claude;283995;Guardians of the Galaxy Vol. 2;plotEvent;invasion;2;0.4;0
+claude;283995;Guardians of the Galaxy Vol. 2;plotEvent;murder;2;0.4;0
+claude;283995;Guardians of the Galaxy Vol. 2;protagonistAgeGroup;adult;4;0.8;0
+claude;283995;Guardians of the Galaxy Vol. 2;protagonistGoal;protect someone;2;0.4;1
+claude;283995;Guardians of the Galaxy Vol. 2;protagonistGoal;revenge;1;0.2;0
+claude;283995;Guardians of the Galaxy Vol. 2;protagonistGoal;save the world;1;0.2;0
+claude;283995;Guardians of the Galaxy Vol. 2;protagonistGoal;success;1;0.2;0
+claude;283995;Guardians of the Galaxy Vol. 2;protagonistOccupation;astronaut;2;0.4;0
+claude;283995;Guardians of the Galaxy Vol. 2;protagonistOccupation;musician;1;0.2;0
+claude;283995;Guardians of the Galaxy Vol. 2;protagonistOccupation;police officer;1;0.2;0
+claude;283995;Guardians of the Galaxy Vol. 2;protagonistOccupation;spy;1;0.2;0
+claude;283995;Guardians of the Galaxy Vol. 2;settingEnvironment;at sea;2;0.4;0
+claude;283995;Guardians of the Galaxy Vol. 2;settingEnvironment;outer space;2;0.4;0
+claude;283995;Guardians of the Galaxy Vol. 2;theme;good versus evil;5;1.0;0
+claude;283995;Guardians of the Galaxy Vol. 2;theme;family;2;0.4;1
+claude;634649;Spider-Man: No Way Home;narrativeLocation;United States;4;0.8;0
+claude;634649;Spider-Man: No Way Home;narrativeLocation;New York City;1;0.2;0
+claude;634649;Spider-Man: No Way Home;plotEvent;betrayal;4;0.8;0
+claude;634649;Spider-Man: No Way Home;plotEvent;invasion;2;0.4;0
+claude;634649;Spider-Man: No Way Home;plotEvent;death of a loved one;1;0.2;0
+claude;634649;Spider-Man: No Way Home;plotEvent;heist;1;0.2;0
+claude;634649;Spider-Man: No Way Home;plotEvent;investigation;1;0.2;0
+claude;634649;Spider-Man: No Way Home;plotEvent;time travel;1;0.2;0
+claude;634649;Spider-Man: No Way Home;protagonistAgeGroup;adult;3;0.6;0
+claude;634649;Spider-Man: No Way Home;protagonistGoal;justice;4;0.8;0
+claude;634649;Spider-Man: No Way Home;protagonistGoal;freedom;2;0.4;0
+claude;634649;Spider-Man: No Way Home;protagonistGoal;rescue;2;0.4;0
+claude;634649;Spider-Man: No Way Home;protagonistGoal;return home;2;0.4;0
+claude;634649;Spider-Man: No Way Home;protagonistGoal;escape;1;0.2;0
+claude;634649;Spider-Man: No Way Home;protagonistGoal;protect someone;1;0.2;0
+claude;634649;Spider-Man: No Way Home;protagonistGoal;survival;1;0.2;0
+claude;634649;Spider-Man: No Way Home;protagonistOccupation;spy;4;0.8;0
+claude;634649;Spider-Man: No Way Home;protagonistOccupation;businessperson;2;0.4;0
+claude;634649;Spider-Man: No Way Home;protagonistOccupation;scientist;2;0.4;0
+claude;634649;Spider-Man: No Way Home;protagonistOccupation;teacher;2;0.4;0
+claude;634649;Spider-Man: No Way Home;settingEnvironment;urban;4;0.8;0
+claude;634649;Spider-Man: No Way Home;settingEnvironment;small town;1;0.2;0
+claude;634649;Spider-Man: No Way Home;theme;good versus evil;5;1.0;0
+claude;634649;Spider-Man: No Way Home;theme;redemption;3;0.6;0
+claude;634649;Spider-Man: No Way Home;theme;ambition;1;0.2;0
+claude;634649;Spider-Man: No Way Home;theme;loyalty;1;0.2;0
+claude;634649;Spider-Man: No Way Home;timePeriod;late 20th century;2;0.4;0
+claude;634649;Spider-Man: No Way Home;timePeriod;present day;1;0.2;0
+claude;272;Batman Begins;antagonistType;corrupt official;3;0.6;1
+claude;272;Batman Begins;antagonistType;supervillain;3;0.6;0
+claude;272;Batman Begins;narrativeLocation;Germany;4;0.8;0
+claude;272;Batman Begins;narrativeLocation;United States;3;0.6;0
+claude;272;Batman Begins;plotEvent;invasion;4;0.8;0
+claude;272;Batman Begins;plotEvent;death of a loved one;1;0.2;0
+claude;272;Batman Begins;plotEvent;investigation;1;0.2;0
+claude;272;Batman Begins;plotEvent;trial;1;0.2;0
+claude;272;Batman Begins;protagonistAgeGroup;adult;4;0.8;1
+claude;272;Batman Begins;protagonistGoal;justice;4;0.8;1
+claude;272;Batman Begins;protagonistGoal;protect someone;3;0.6;0
+claude;272;Batman Begins;protagonistGoal;return home;2;0.4;0
+claude;272;Batman Begins;protagonistGoal;power;1;0.2;0
+claude;272;Batman Begins;protagonistGoal;revenge;1;0.2;0
+claude;272;Batman Begins;protagonistGoal;success;1;0.2;0
+claude;272;Batman Begins;protagonistOccupation;businessperson;5;1.0;1
+claude;272;Batman Begins;protagonistOccupation;detective;4;0.8;0
+claude;272;Batman Begins;protagonistOccupation;lawyer;2;0.4;0
+claude;272;Batman Begins;protagonistOccupation;assassin;1;0.2;0
+claude;272;Batman Begins;settingEnvironment;suburban;2;0.4;0
+claude;272;Batman Begins;settingEnvironment;urban;2;0.4;1
+claude;272;Batman Begins;settingEnvironment;rural;1;0.2;0
+claude;272;Batman Begins;theme;corruption;4;0.8;1
+claude;272;Batman Begins;theme;good versus evil;4;0.8;1
+claude;272;Batman Begins;theme;redemption;2;0.4;0
+claude;272;Batman Begins;theme;sacrifice;1;0.2;0
+claude;272;Batman Begins;timePeriod;present day;2;0.4;0
+claude;272;Batman Begins;timePeriod;early 20th century;1;0.2;0
+claude;272;Batman Begins;timePeriod;late 20th century;1;0.2;0
+claude;272;Batman Begins;timePeriod;near future;1;0.2;0
+claude;1771;Captain America: The First Avenger;antagonistType;corrupt official;5;1.0;0
+claude;1771;Captain America: The First Avenger;antagonistType;supervillain;5;1.0;1
+claude;1771;Captain America: The First Avenger;narrativeLocation;United States;5;1.0;1
+claude;1771;Captain America: The First Avenger;narrativeLocation;Germany;2;0.4;0
+claude;1771;Captain America: The First Avenger;narrativeLocation;United Kingdom;1;0.2;0
+claude;1771;Captain America: The First Avenger;plotEvent;invasion;5;1.0;0
+claude;1771;Captain America: The First Avenger;plotEvent;war;5;1.0;1
+claude;1771;Captain America: The First Avenger;plotEvent;murder;1;0.2;0
+claude;1771;Captain America: The First Avenger;protagonistAgeGroup;adult;5;1.0;1
+claude;1771;Captain America: The First Avenger;protagonistGoal;justice;5;1.0;0
+claude;1771;Captain America: The First Avenger;protagonistGoal;protect someone;4;0.8;0
+claude;1771;Captain America: The First Avenger;protagonistGoal;revenge;2;0.4;0
+claude;1771;Captain America: The First Avenger;protagonistGoal;power;1;0.2;0
+claude;1771;Captain America: The First Avenger;protagonistGoal;rescue;1;0.2;0
+claude;1771;Captain America: The First Avenger;protagonistOccupation;soldier;5;1.0;1
+claude;1771;Captain America: The First Avenger;protagonistOccupation;spy;3;0.6;0
+claude;1771;Captain America: The First Avenger;protagonistOccupation;businessperson;1;0.2;0
+claude;1771;Captain America: The First Avenger;settingEnvironment;urban;4;0.8;0
+claude;1771;Captain America: The First Avenger;settingEnvironment;mountains;1;0.2;0
+claude;1771;Captain America: The First Avenger;settingEnvironment;suburban;1;0.2;0
+claude;1771;Captain America: The First Avenger;theme;freedom;5;1.0;0
+claude;1771;Captain America: The First Avenger;theme;good versus evil;5;1.0;1
+claude;1771;Captain America: The First Avenger;timePeriod;World War II;5;1.0;1
+claude;10138;Iron Man 2;antagonistType;government;5;1.0;1
+claude;10138;Iron Man 2;antagonistType;supervillain;5;1.0;0
+claude;10138;Iron Man 2;antagonistType;corrupt official;2;0.4;0
+claude;10138;Iron Man 2;narrativeLocation;United States;5;1.0;0
+claude;10138;Iron Man 2;plotEvent;investigation;5;1.0;0
+claude;10138;Iron Man 2;plotEvent;war;3;0.6;0
+claude;10138;Iron Man 2;plotEvent;con;2;0.4;0
+claude;10138;Iron Man 2;plotEvent;terrorist attack;2;0.4;0
+claude;10138;Iron Man 2;plotEvent;invasion;1;0.2;0
+claude;10138;Iron Man 2;protagonistAgeGroup;adult;5;1.0;1
+claude;10138;Iron Man 2;protagonistGoal;success;4;0.8;0
+claude;10138;Iron Man 2;protagonistGoal;justice;3;0.6;0
+claude;10138;Iron Man 2;protagonistGoal;power;3;0.6;0
+claude;10138;Iron Man 2;protagonistGoal;protect someone;1;0.2;0
+claude;10138;Iron Man 2;protagonistGoal;revenge;1;0.2;0
+claude;10138;Iron Man 2;protagonistGoal;wealth;1;0.2;0
+claude;10138;Iron Man 2;protagonistOccupation;businessperson;5;1.0;1
+claude;10138;Iron Man 2;protagonistOccupation;scientist;3;0.6;1
+claude;10138;Iron Man 2;protagonistOccupation;politician;2;0.4;0
+claude;10138;Iron Man 2;protagonistOccupation;soldier;1;0.2;0
+claude;10138;Iron Man 2;protagonistOccupation;spy;1;0.2;0
+claude;10138;Iron Man 2;settingEnvironment;urban;4;0.8;0
+claude;10138;Iron Man 2;settingEnvironment;suburban;1;0.2;0
+claude;10138;Iron Man 2;theme;ambition;5;1.0;0
+claude;10138;Iron Man 2;theme;good versus evil;5;1.0;0
+claude;10138;Iron Man 2;theme;corruption;3;0.6;0
+claude;10138;Iron Man 2;timePeriod;late 20th century;3;0.6;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;antagonistType;corrupt official;5;1.0;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;antagonistType;supernatural entity;5;1.0;1
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;antagonistType;criminal organisation;1;0.2;1
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;narrativeLocation;United States;4;0.8;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;narrativeLocation;Australia;3;0.6;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;narrativeLocation;Los Angeles;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;narrativeLocation;New York City;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;plotEvent;kidnapping;5;1.0;1
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;plotEvent;invasion;4;0.8;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;plotEvent;murder;2;0.4;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;plotEvent;betrayal;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;plotEvent;natural disaster;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistAgeGroup;teenager;4;0.8;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistAgeGroup;adult;2;0.4;1
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistAgeGroup;young adult;2;0.4;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistGoal;rescue;5;1.0;1
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistGoal;revenge;3;0.6;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistGoal;escape;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistGoal;freedom;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistGoal;love;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistGoal;uncover the truth;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistOccupation;businessperson;4;0.8;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistOccupation;criminal;2;0.4;1
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistOccupation;police officer;2;0.4;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistOccupation;soldier;2;0.4;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistOccupation;spy;2;0.4;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;protagonistOccupation;lawyer;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;settingEnvironment;at sea;5;1.0;1
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;settingEnvironment;urban;3;0.6;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;theme;good versus evil;5;1.0;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;theme;freedom;2;0.4;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;theme;sacrifice;2;0.4;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;theme;ambition;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;theme;grief;1;0.2;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;timePeriod;early 20th century;2;0.4;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;timePeriod;present day;2;0.4;0
+claude;22;Pirates of the Caribbean: The Curse of the Black Pearl;timePeriod;late 20th century;1;0.2;0
+claude;10195;Thor;antagonistType;supervillain;5;1.0;1
+claude;10195;Thor;antagonistType;corrupt official;3;0.6;0
+claude;10195;Thor;antagonistType;monster;3;0.6;0
+claude;10195;Thor;narrativeLocation;United States;4;0.8;0
+claude;10195;Thor;narrativeLocation;Australia;2;0.4;0
+claude;10195;Thor;plotEvent;invasion;5;1.0;1
+claude;10195;Thor;plotEvent;betrayal;1;0.2;0
+claude;10195;Thor;plotEvent;kidnapping;1;0.2;0
+claude;10195;Thor;plotEvent;terrorist attack;1;0.2;0
+claude;10195;Thor;plotEvent;war;1;0.2;1
+claude;10195;Thor;protagonistAgeGroup;adult;4;0.8;0
+claude;10195;Thor;protagonistAgeGroup;young adult;1;0.2;0
+claude;10195;Thor;protagonistGoal;return home;4;0.8;0
+claude;10195;Thor;protagonistGoal;protect someone;2;0.4;1
+claude;10195;Thor;protagonistGoal;rescue;2;0.4;0
+claude;10195;Thor;protagonistGoal;save the world;2;0.4;1
+claude;10195;Thor;protagonistGoal;revenge;1;0.2;0
+claude;10195;Thor;protagonistOccupation;writer;5;1.0;0
+claude;10195;Thor;protagonistOccupation;soldier;2;0.4;1
+claude;10195;Thor;settingEnvironment;urban;5;1.0;0
+claude;10195;Thor;theme;good versus evil;5;1.0;0
+claude;10195;Thor;theme;freedom;2;0.4;0
+claude;10195;Thor;theme;family;1;0.2;1
+claude;10195;Thor;theme;grief;1;0.2;0
+claude;10195;Thor;theme;redemption;1;0.2;1
+claude;10195;Thor;timePeriod;late 20th century;3;0.6;0
+claude;674;Harry Potter and the Goblet of Fire;antagonistType;supernatural entity;3;0.6;1
+claude;674;Harry Potter and the Goblet of Fire;antagonistType;supervillain;3;0.6;1
+claude;674;Harry Potter and the Goblet of Fire;antagonistType;corrupt official;2;0.4;0
+claude;674;Harry Potter and the Goblet of Fire;antagonistType;monster;1;0.2;1
+claude;674;Harry Potter and the Goblet of Fire;narrativeLocation;United Kingdom;5;1.0;0
+claude;674;Harry Potter and the Goblet of Fire;narrativeLocation;United States;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;plotEvent;invasion;5;1.0;0
+claude;674;Harry Potter and the Goblet of Fire;plotEvent;kidnapping;3;0.6;1
+claude;674;Harry Potter and the Goblet of Fire;plotEvent;betrayal;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;plotEvent;time travel;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;plotEvent;trial;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;protagonistAgeGroup;teenager;4;0.8;0
+claude;674;Harry Potter and the Goblet of Fire;protagonistAgeGroup;young adult;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;protagonistGoal;save the world;2;0.4;0
+claude;674;Harry Potter and the Goblet of Fire;protagonistGoal;protect someone;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;protagonistGoal;rescue;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;protagonistGoal;return home;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;protagonistGoal;success;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;protagonistOccupation;student;5;1.0;1
+claude;674;Harry Potter and the Goblet of Fire;settingEnvironment;fantasy world;4;0.8;1
+claude;674;Harry Potter and the Goblet of Fire;settingEnvironment;school;1;0.2;1
+claude;674;Harry Potter and the Goblet of Fire;settingEnvironment;urban;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;theme;good versus evil;5;1.0;0
+claude;674;Harry Potter and the Goblet of Fire;theme;coming of age;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;theme;sacrifice;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;timePeriod;late 20th century;1;0.2;0
+claude;674;Harry Potter and the Goblet of Fire;timePeriod;present day;1;0.2;0
+claude;284053;Thor: Ragnarok;antagonistType;corrupt official;4;0.8;0
+claude;284053;Thor: Ragnarok;antagonistType;supernatural entity;3;0.6;1
+claude;284053;Thor: Ragnarok;antagonistType;rival;2;0.4;0
+claude;284053;Thor: Ragnarok;antagonistType;government;1;0.2;0
+claude;284053;Thor: Ragnarok;antagonistType;supervillain;1;0.2;1
+claude;284053;Thor: Ragnarok;narrativeLocation;United States;4;0.8;0
+claude;284053;Thor: Ragnarok;narrativeLocation;Australia;1;0.2;0
+claude;284053;Thor: Ragnarok;narrativeLocation;Japan;1;0.2;0
+claude;284053;Thor: Ragnarok;narrativeLocation;Tokyo;1;0.2;0
+claude;284053;Thor: Ragnarok;narrativeLocation;United Kingdom;1;0.2;0
+claude;284053;Thor: Ragnarok;plotEvent;invasion;5;1.0;0
+claude;284053;Thor: Ragnarok;plotEvent;death of a loved one;3;0.6;0
+claude;284053;Thor: Ragnarok;plotEvent;war;3;0.6;0
+claude;284053;Thor: Ragnarok;protagonistAgeGroup;adult;3;0.6;0
+claude;284053;Thor: Ragnarok;protagonistAgeGroup;young adult;2;0.4;0
+claude;284053;Thor: Ragnarok;protagonistAgeGroup;teenager;1;0.2;0
+claude;284053;Thor: Ragnarok;protagonistGoal;return home;4;0.8;1
+claude;284053;Thor: Ragnarok;protagonistGoal;protect someone;2;0.4;1
+claude;284053;Thor: Ragnarok;protagonistGoal;revenge;2;0.4;0
+claude;284053;Thor: Ragnarok;protagonistGoal;save the world;2;0.4;1
+claude;284053;Thor: Ragnarok;protagonistGoal;rescue;1;0.2;0
+claude;284053;Thor: Ragnarok;protagonistOccupation;soldier;4;0.8;0
+claude;284053;Thor: Ragnarok;protagonistOccupation;astronaut;1;0.2;0
+claude;284053;Thor: Ragnarok;protagonistOccupation;lawyer;1;0.2;0
+claude;284053;Thor: Ragnarok;protagonistOccupation;spy;1;0.2;0
+claude;284053;Thor: Ragnarok;settingEnvironment;fantasy world;2;0.4;1
+claude;284053;Thor: Ragnarok;settingEnvironment;outer space;2;0.4;1
+claude;284053;Thor: Ragnarok;settingEnvironment;urban;1;0.2;0
+claude;284053;Thor: Ragnarok;theme;good versus evil;5;1.0;0
+claude;284053;Thor: Ragnarok;theme;redemption;2;0.4;0
+claude;284053;Thor: Ragnarok;theme;grief;1;0.2;0
+claude;284053;Thor: Ragnarok;theme;sacrifice;1;0.2;0
+claude;284053;Thor: Ragnarok;timePeriod;far future;1;0.2;0
+claude;284053;Thor: Ragnarok;timePeriod;late 20th century;1;0.2;0
+claude;105;Back to the Future;narrativeLocation;United States;4;0.8;0
+claude;105;Back to the Future;plotEvent;invasion;5;1.0;0
+claude;105;Back to the Future;plotEvent;betrayal;3;0.6;0
+claude;105;Back to the Future;plotEvent;time travel;3;0.6;1
+claude;105;Back to the Future;plotEvent;competition;1;0.2;0
+claude;105;Back to the Future;protagonistAgeGroup;teenager;3;0.6;1
+claude;105;Back to the Future;protagonistAgeGroup;adult;1;0.2;0
+claude;105;Back to the Future;protagonistGoal;return home;5;1.0;1
+claude;105;Back to the Future;protagonistGoal;rescue;2;0.4;0
+claude;105;Back to the Future;protagonistGoal;love;1;0.2;0
+claude;105;Back to the Future;protagonistGoal;success;1;0.2;0
+claude;105;Back to the Future;protagonistOccupation;student;4;0.8;0
+claude;105;Back to the Future;protagonistOccupation;musician;2;0.4;0
+claude;105;Back to the Future;protagonistOccupation;astronaut;1;0.2;0
+claude;105;Back to the Future;settingEnvironment;urban;3;0.6;0
+claude;105;Back to the Future;settingEnvironment;outer space;1;0.2;0
+claude;105;Back to the Future;theme;good versus evil;4;0.8;0
+claude;105;Back to the Future;theme;coming of age;1;0.2;0
+claude;105;Back to the Future;theme;love;1;0.2;0
+claude;105;Back to the Future;theme;sacrifice;1;0.2;0
+claude;105;Back to the Future;timePeriod;early 20th century;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;antagonistType;supervillain;5;1.0;1
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;antagonistType;serial killer;2;0.4;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;antagonistType;corrupt official;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;narrativeLocation;United Kingdom;5;1.0;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;plotEvent;death of a loved one;4;0.8;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;plotEvent;war;3;0.6;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;plotEvent;invasion;2;0.4;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;plotEvent;betrayal;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;plotEvent;competition;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;plotEvent;trial;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;protagonistAgeGroup;young adult;5;1.0;1
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;protagonistGoal;revenge;4;0.8;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;protagonistGoal;save the world;3;0.6;1
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;protagonistGoal;return home;2;0.4;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;protagonistGoal;love;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;protagonistGoal;power;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;protagonistGoal;protect someone;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;protagonistOccupation;student;3;0.6;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;protagonistOccupation;writer;3;0.6;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;settingEnvironment;urban;3;0.6;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;settingEnvironment;rural;2;0.4;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;theme;good versus evil;5;1.0;1
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;theme;sacrifice;2;0.4;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;theme;love;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;theme;loyalty;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;timePeriod;late 20th century;1;0.2;0
+claude;12445;Harry Potter and the Deathly Hallows: Part 2;timePeriod;present day;1;0.2;0
+claude;297761;Suicide Squad;antagonistType;supervillain;3;0.6;0
+claude;297761;Suicide Squad;antagonistType;corrupt official;1;0.2;0
+claude;297761;Suicide Squad;antagonistType;criminal organisation;1;0.2;0
+claude;297761;Suicide Squad;antagonistType;serial killer;1;0.2;0
+claude;297761;Suicide Squad;narrativeLocation;United States;4;0.8;1
+claude;297761;Suicide Squad;plotEvent;heist;5;1.0;0
+claude;297761;Suicide Squad;plotEvent;war;2;0.4;0
+claude;297761;Suicide Squad;plotEvent;invasion;1;0.2;0
+claude;297761;Suicide Squad;plotEvent;investigation;1;0.2;0
+claude;297761;Suicide Squad;plotEvent;prison escape;1;0.2;0
+claude;297761;Suicide Squad;protagonistAgeGroup;adult;1;0.2;0
+claude;297761;Suicide Squad;protagonistAgeGroup;young adult;1;0.2;0
+claude;297761;Suicide Squad;protagonistGoal;power;3;0.6;0
+claude;297761;Suicide Squad;protagonistGoal;revenge;3;0.6;0
+claude;297761;Suicide Squad;protagonistGoal;justice;2;0.4;0
+claude;297761;Suicide Squad;protagonistGoal;freedom;1;0.2;1
+claude;297761;Suicide Squad;protagonistGoal;protect someone;1;0.2;0
+claude;297761;Suicide Squad;protagonistGoal;success;1;0.2;0
+claude;297761;Suicide Squad;protagonistOccupation;criminal;5;1.0;1
+claude;297761;Suicide Squad;protagonistOccupation;spy;3;0.6;1
+claude;297761;Suicide Squad;settingEnvironment;urban;4;0.8;0
+claude;297761;Suicide Squad;settingEnvironment;suburban;1;0.2;0
+claude;297761;Suicide Squad;theme;good versus evil;5;1.0;0
+claude;297761;Suicide Squad;theme;redemption;2;0.4;1
+claude;297761;Suicide Squad;theme;ambition;1;0.2;0
+claude;297761;Suicide Squad;theme;corruption;1;0.2;0
+claude;297761;Suicide Squad;timePeriod;present day;3;0.6;0
+claude;297761;Suicide Squad;timePeriod;late 20th century;2;0.4;0
+claude;14160;Up;narrativeLocation;Australia;1;0.2;0
+claude;14160;Up;narrativeLocation;United States;1;0.2;0
+claude;14160;Up;plotEvent;betrayal;1;0.2;0
+claude;14160;Up;plotEvent;death of a loved one;1;0.2;0
+claude;14160;Up;protagonistAgeGroup;adult;3;0.6;0
+claude;14160;Up;protagonistAgeGroup;elderly;2;0.4;1
+claude;14160;Up;protagonistAgeGroup;young adult;1;0.2;0
+claude;14160;Up;protagonistGoal;return home;5;1.0;0
+claude;14160;Up;protagonistGoal;escape;1;0.2;0
+claude;14160;Up;protagonistGoal;love;1;0.2;0
+claude;14160;Up;protagonistGoal;success;1;0.2;0
+claude;14160;Up;protagonistGoal;survival;1;0.2;0
+claude;14160;Up;protagonistOccupation;businessperson;3;0.6;0
+claude;14160;Up;settingEnvironment;at sea;3;0.6;0
+claude;14160;Up;settingEnvironment;suburban;1;0.2;0
+claude;14160;Up;theme;coming of age;3;0.6;0
+claude;14160;Up;theme;love;3;0.6;0
+claude;14160;Up;theme;grief;2;0.4;0
+claude;14160;Up;theme;family;1;0.2;0
+claude;286217;The Martian;narrativeLocation;United States;5;1.0;0
+claude;286217;The Martian;plotEvent;death of a loved one;2;0.4;0
+claude;286217;The Martian;plotEvent;invasion;2;0.4;0
+claude;286217;The Martian;plotEvent;natural disaster;2;0.4;1
+claude;286217;The Martian;plotEvent;betrayal;1;0.2;0
+claude;286217;The Martian;plotEvent;competition;1;0.2;0
+claude;286217;The Martian;protagonistAgeGroup;adult;5;1.0;1
+claude;286217;The Martian;protagonistGoal;survival;4;0.8;1
+claude;286217;The Martian;protagonistGoal;rescue;2;0.4;0
+claude;286217;The Martian;protagonistGoal;escape;1;0.2;0
+claude;286217;The Martian;protagonistGoal;return home;1;0.2;1
+claude;286217;The Martian;protagonistOccupation;astronaut;5;1.0;1
+claude;286217;The Martian;settingEnvironment;at sea;5;1.0;0
+claude;286217;The Martian;settingEnvironment;outer space;2;0.4;1
+claude;286217;The Martian;settingEnvironment;polar;1;0.2;0
+claude;286217;The Martian;theme;ambition;5;1.0;0
+claude;286217;The Martian;theme;freedom;2;0.4;0
+claude;286217;The Martian;theme;redemption;2;0.4;0
+claude;286217;The Martian;theme;grief;1;0.2;0
+claude;286217;The Martian;timePeriod;early 20th century;1;0.2;0
+claude;286217;The Martian;timePeriod;late 20th century;1;0.2;0
+claude;135397;Jurassic World;antagonistType;supervillain;2;0.4;0
+claude;135397;Jurassic World;antagonistType;corrupt official;1;0.2;0
+claude;135397;Jurassic World;narrativeLocation;Italy;5;1.0;0
+claude;135397;Jurassic World;plotEvent;invasion;4;0.8;0
+claude;135397;Jurassic World;plotEvent;terrorist attack;1;0.2;0
+claude;135397;Jurassic World;protagonistAgeGroup;adult;4;0.8;0
+claude;135397;Jurassic World;protagonistGoal;survival;2;0.4;0
+claude;135397;Jurassic World;protagonistGoal;protect someone;1;0.2;0
+claude;135397;Jurassic World;protagonistGoal;success;1;0.2;0
+claude;135397;Jurassic World;protagonistOccupation;businessperson;2;0.4;0
+claude;135397;Jurassic World;protagonistOccupation;scientist;2;0.4;0
+claude;135397;Jurassic World;protagonistOccupation;police officer;1;0.2;0
+claude;135397;Jurassic World;settingEnvironment;urban;3;0.6;0
+claude;135397;Jurassic World;settingEnvironment;desert;1;0.2;0
+claude;135397;Jurassic World;settingEnvironment;jungle;1;0.2;0
+claude;135397;Jurassic World;theme;good versus evil;3;0.6;0
+claude;135397;Jurassic World;theme;corruption;2;0.4;0
+claude;135397;Jurassic World;timePeriod;late 20th century;2;0.4;0
+claude;98;Gladiator;antagonistType;corrupt official;5;1.0;1
+claude;98;Gladiator;antagonistType;supervillain;3;0.6;0
+claude;98;Gladiator;antagonistType;family member;1;0.2;0
+claude;98;Gladiator;antagonistType;government;1;0.2;1
+claude;98;Gladiator;narrativeLocation;Italy;3;0.6;1
+claude;98;Gladiator;narrativeLocation;Australia;2;0.4;0
+claude;98;Gladiator;narrativeLocation;United States;2;0.4;0
+claude;98;Gladiator;narrativeLocation;France;1;0.2;0
+claude;98;Gladiator;narrativeLocation;Germany;1;0.2;0
+claude;98;Gladiator;narrativeLocation;London;1;0.2;0
+claude;98;Gladiator;narrativeLocation;New York City;1;0.2;0
+claude;98;Gladiator;narrativeLocation;United Kingdom;1;0.2;0
+claude;98;Gladiator;plotEvent;death of a loved one;4;0.8;0
+claude;98;Gladiator;plotEvent;betrayal;3;0.6;1
+claude;98;Gladiator;plotEvent;murder;3;0.6;0
+claude;98;Gladiator;plotEvent;invasion;2;0.4;0
+claude;98;Gladiator;plotEvent;heist;1;0.2;0
+claude;98;Gladiator;plotEvent;kidnapping;1;0.2;0
+claude;98;Gladiator;plotEvent;war;1;0.2;0
+claude;98;Gladiator;protagonistAgeGroup;adult;5;1.0;1
+claude;98;Gladiator;protagonistGoal;justice;5;1.0;0
+claude;98;Gladiator;protagonistGoal;revenge;5;1.0;0
+claude;98;Gladiator;protagonistGoal;power;3;0.6;0
+claude;98;Gladiator;protagonistGoal;protect someone;2;0.4;0
+claude;98;Gladiator;protagonistOccupation;soldier;4;0.8;1
+claude;98;Gladiator;protagonistOccupation;detective;2;0.4;0
+claude;98;Gladiator;protagonistOccupation;lawyer;2;0.4;0
+claude;98;Gladiator;protagonistOccupation;assassin;1;0.2;0
+claude;98;Gladiator;protagonistOccupation;businessperson;1;0.2;0
+claude;98;Gladiator;settingEnvironment;urban;3;0.6;0
+claude;98;Gladiator;settingEnvironment;jungle;1;0.2;0
+claude;98;Gladiator;settingEnvironment;mountains;1;0.2;0
+claude;98;Gladiator;settingEnvironment;rural;1;0.2;0
+claude;98;Gladiator;theme;good versus evil;5;1.0;0
+claude;98;Gladiator;theme;redemption;4;0.8;0
+claude;98;Gladiator;theme;corruption;2;0.4;1
+claude;98;Gladiator;theme;grief;2;0.4;0
+claude;98;Gladiator;timePeriod;late 20th century;5;1.0;0
+claude;98;Gladiator;timePeriod;ancient times;1;0.2;1
+claude;354912;Coco;narrativeLocation;United States;4;0.8;0
+claude;354912;Coco;narrativeLocation;Los Angeles;1;0.2;0
+claude;354912;Coco;plotEvent;betrayal;3;0.6;0
+claude;354912;Coco;plotEvent;death of a loved one;2;0.4;0
+claude;354912;Coco;plotEvent;investigation;2;0.4;0
+claude;354912;Coco;plotEvent;competition;1;0.2;0
+claude;354912;Coco;plotEvent;invasion;1;0.2;0
+claude;354912;Coco;plotEvent;kidnapping;1;0.2;0
+claude;354912;Coco;protagonistAgeGroup;teenager;2;0.4;0
+claude;354912;Coco;protagonistAgeGroup;adult;1;0.2;0
+claude;354912;Coco;protagonistAgeGroup;child;1;0.2;0
+claude;354912;Coco;protagonistGoal;love;4;0.8;0
+claude;354912;Coco;protagonistGoal;rescue;3;0.6;0
+claude;354912;Coco;protagonistGoal;success;1;0.2;1
+claude;354912;Coco;protagonistGoal;uncover the truth;1;0.2;1
+claude;354912;Coco;protagonistOccupation;musician;5;1.0;1
+claude;354912;Coco;settingEnvironment;fantasy world;5;1.0;1
+claude;354912;Coco;theme;family;5;1.0;1
+claude;354912;Coco;theme;identity;2;0.4;1
+claude;354912;Coco;theme;good versus evil;1;0.2;0
+claude;354912;Coco;theme;love;1;0.2;0
+claude;557;Spider-Man;antagonistType;corrupt official;1;0.2;0
+claude;557;Spider-Man;antagonistType;serial killer;1;0.2;0
+claude;557;Spider-Man;narrativeLocation;New York City;2;0.4;0
+claude;557;Spider-Man;narrativeLocation;United States;2;0.4;0
+claude;557;Spider-Man;plotEvent;betrayal;3;0.6;0
+claude;557;Spider-Man;plotEvent;death of a loved one;2;0.4;0
+claude;557;Spider-Man;plotEvent;invasion;1;0.2;0
+claude;557;Spider-Man;protagonistAgeGroup;teenager;5;1.0;1
+claude;557;Spider-Man;protagonistGoal;power;2;0.4;0
+claude;557;Spider-Man;protagonistGoal;protect someone;2;0.4;0
+claude;557;Spider-Man;protagonistGoal;justice;1;0.2;0
+claude;557;Spider-Man;protagonistGoal;save the world;1;0.2;0
+claude;557;Spider-Man;protagonistGoal;success;1;0.2;0
+claude;557;Spider-Man;protagonistOccupation;student;5;1.0;1
+claude;557;Spider-Man;protagonistOccupation;teacher;1;0.2;0
+claude;557;Spider-Man;settingEnvironment;urban;5;1.0;0
+claude;557;Spider-Man;theme;good versus evil;5;1.0;0
+claude;557;Spider-Man;timePeriod;early 20th century;1;0.2;0
+claude;496243;Parasite;antagonistType;corrupt official;2;0.4;0
+claude;496243;Parasite;antagonistType;supervillain;2;0.4;0
+claude;496243;Parasite;narrativeLocation;United States;5;1.0;0
+claude;496243;Parasite;narrativeLocation;France;1;0.2;0
+claude;496243;Parasite;narrativeLocation;New York City;1;0.2;0
+claude;496243;Parasite;plotEvent;heist;5;1.0;0
+claude;496243;Parasite;plotEvent;invasion;4;0.8;0
+claude;496243;Parasite;plotEvent;betrayal;2;0.4;0
+claude;496243;Parasite;plotEvent;investigation;1;0.2;0
+claude;496243;Parasite;protagonistAgeGroup;adult;4;0.8;0
+claude;496243;Parasite;protagonistGoal;justice;3;0.6;0
+claude;496243;Parasite;protagonistGoal;revenge;3;0.6;0
+claude;496243;Parasite;protagonistGoal;escape;2;0.4;0
+claude;496243;Parasite;protagonistGoal;survival;1;0.2;1
+claude;496243;Parasite;protagonistOccupation;criminal;5;1.0;0
+claude;496243;Parasite;protagonistOccupation;musician;1;0.2;0
+claude;496243;Parasite;settingEnvironment;urban;4;0.8;0
+claude;496243;Parasite;settingEnvironment;rural;1;0.2;0
+claude;496243;Parasite;theme;good versus evil;4;0.8;0
+claude;496243;Parasite;theme;social class;4;0.8;1
+claude;496243;Parasite;theme;corruption;1;0.2;0
+claude;496243;Parasite;timePeriod;present day;2;0.4;0
+claude;245891;John Wick;antagonistType;corrupt official;5;1.0;0
+claude;245891;John Wick;antagonistType;criminal organisation;5;1.0;1
+claude;245891;John Wick;antagonistType;supervillain;1;0.2;0
+claude;245891;John Wick;narrativeLocation;United States;5;1.0;0
+claude;245891;John Wick;plotEvent;heist;5;1.0;0
+claude;245891;John Wick;plotEvent;invasion;4;0.8;0
+claude;245891;John Wick;plotEvent;death of a loved one;1;0.2;0
+claude;245891;John Wick;plotEvent;kidnapping;1;0.2;0
+claude;245891;John Wick;protagonistAgeGroup;adult;5;1.0;1
+claude;245891;John Wick;protagonistGoal;rescue;5;1.0;0
+claude;245891;John Wick;protagonistGoal;revenge;5;1.0;1
+claude;245891;John Wick;protagonistGoal;return home;1;0.2;0
+claude;245891;John Wick;protagonistOccupation;assassin;5;1.0;1
+claude;245891;John Wick;protagonistOccupation;police officer;1;0.2;0
+claude;245891;John Wick;protagonistOccupation;spy;1;0.2;0
+claude;245891;John Wick;settingEnvironment;urban;5;1.0;0
+claude;245891;John Wick;settingEnvironment;at sea;1;0.2;0
+claude;245891;John Wick;theme;good versus evil;5;1.0;0
+claude;245891;John Wick;theme;redemption;5;1.0;0
+claude;245891;John Wick;timePeriod;present day;3;0.6;0
+claude;245891;John Wick;timePeriod;late 20th century;1;0.2;0
+claude;675;Harry Potter and the Order of the Phoenix;antagonistType;supervillain;4;0.8;1
+claude;675;Harry Potter and the Order of the Phoenix;antagonistType;corrupt official;1;0.2;0
+claude;675;Harry Potter and the Order of the Phoenix;antagonistType;government;1;0.2;0
+claude;675;Harry Potter and the Order of the Phoenix;narrativeLocation;United Kingdom;4;0.8;0
+claude;675;Harry Potter and the Order of the Phoenix;plotEvent;betrayal;4;0.8;0
+claude;675;Harry Potter and the Order of the Phoenix;plotEvent;invasion;4;0.8;0
+claude;675;Harry Potter and the Order of the Phoenix;protagonistAgeGroup;teenager;4;0.8;1
+claude;675;Harry Potter and the Order of the Phoenix;protagonistGoal;rescue;4;0.8;0
+claude;675;Harry Potter and the Order of the Phoenix;protagonistGoal;justice;2;0.4;0
+claude;675;Harry Potter and the Order of the Phoenix;protagonistGoal;protect someone;1;0.2;1
+claude;675;Harry Potter and the Order of the Phoenix;protagonistGoal;revenge;1;0.2;0
+claude;675;Harry Potter and the Order of the Phoenix;protagonistOccupation;student;5;1.0;1
+claude;675;Harry Potter and the Order of the Phoenix;protagonistOccupation;detective;1;0.2;0
+claude;675;Harry Potter and the Order of the Phoenix;settingEnvironment;school;3;0.6;1
+claude;675;Harry Potter and the Order of the Phoenix;settingEnvironment;fantasy world;2;0.4;1
+claude;675;Harry Potter and the Order of the Phoenix;theme;good versus evil;4;0.8;1
+claude;675;Harry Potter and the Order of the Phoenix;theme;corruption;2;0.4;0
+claude;675;Harry Potter and the Order of the Phoenix;theme;grief;1;0.2;0
+claude;675;Harry Potter and the Order of the Phoenix;theme;sacrifice;1;0.2;0
+claude;675;Harry Potter and the Order of the Phoenix;timePeriod;present day;2;0.4;0
+claude;675;Harry Potter and the Order of the Phoenix;timePeriod;early 20th century;1;0.2;0
+claude;675;Harry Potter and the Order of the Phoenix;timePeriod;late 20th century;1;0.2;0
+claude;102899;Ant-Man;antagonistType;supervillain;1;0.2;0
+claude;102899;Ant-Man;narrativeLocation;United States;5;1.0;0
+claude;102899;Ant-Man;plotEvent;heist;5;1.0;1
+claude;102899;Ant-Man;plotEvent;war;3;0.6;0
+claude;102899;Ant-Man;plotEvent;invasion;1;0.2;0
+claude;102899;Ant-Man;plotEvent;terrorist attack;1;0.2;0
+claude;102899;Ant-Man;protagonistAgeGroup;adult;5;1.0;0
+claude;102899;Ant-Man;protagonistGoal;save the world;5;1.0;1
+claude;102899;Ant-Man;protagonistGoal;protect someone;3;0.6;1
+claude;102899;Ant-Man;protagonistGoal;success;3;0.6;0
+claude;102899;Ant-Man;protagonistOccupation;criminal;3;0.6;1
+claude;102899;Ant-Man;protagonistOccupation;assassin;2;0.4;0
+claude;102899;Ant-Man;protagonistOccupation;businessperson;2;0.4;0
+claude;102899;Ant-Man;protagonistOccupation;detective;1;0.2;0
+claude;102899;Ant-Man;protagonistOccupation;lawyer;1;0.2;0
+claude;102899;Ant-Man;settingEnvironment;urban;4;0.8;0
+claude;102899;Ant-Man;theme;good versus evil;5;1.0;0
+claude;102899;Ant-Man;theme;freedom;2;0.4;0
+claude;102899;Ant-Man;theme;ambition;1;0.2;0
+claude;102899;Ant-Man;timePeriod;late 20th century;2;0.4;0
+claude;767;Harry Potter and the Half-Blood Prince;antagonistType;corrupt official;4;0.8;0
+claude;767;Harry Potter and the Half-Blood Prince;antagonistType;supernatural entity;3;0.6;1
+claude;767;Harry Potter and the Half-Blood Prince;antagonistType;supervillain;2;0.4;1
+claude;767;Harry Potter and the Half-Blood Prince;narrativeLocation;United Kingdom;5;1.0;0
+claude;767;Harry Potter and the Half-Blood Prince;narrativeLocation;United States;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;plotEvent;invasion;5;1.0;0
+claude;767;Harry Potter and the Half-Blood Prince;plotEvent;betrayal;3;0.6;0
+claude;767;Harry Potter and the Half-Blood Prince;plotEvent;death of a loved one;2;0.4;0
+claude;767;Harry Potter and the Half-Blood Prince;plotEvent;murder;2;0.4;0
+claude;767;Harry Potter and the Half-Blood Prince;plotEvent;war;2;0.4;0
+claude;767;Harry Potter and the Half-Blood Prince;plotEvent;wedding;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistAgeGroup;adult;3;0.6;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistAgeGroup;teenager;2;0.4;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistAgeGroup;young adult;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistGoal;love;4;0.8;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistGoal;protect someone;3;0.6;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistGoal;justice;2;0.4;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistGoal;power;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistGoal;rescue;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistGoal;revenge;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistGoal;success;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistGoal;survival;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistOccupation;student;5;1.0;1
+claude;767;Harry Potter and the Half-Blood Prince;protagonistOccupation;teacher;2;0.4;0
+claude;767;Harry Potter and the Half-Blood Prince;protagonistOccupation;police officer;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;settingEnvironment;urban;4;0.8;0
+claude;767;Harry Potter and the Half-Blood Prince;settingEnvironment;school;2;0.4;1
+claude;767;Harry Potter and the Half-Blood Prince;theme;good versus evil;5;1.0;1
+claude;767;Harry Potter and the Half-Blood Prince;theme;love;5;1.0;1
+claude;767;Harry Potter and the Half-Blood Prince;theme;grief;1;0.2;0
+claude;767;Harry Potter and the Half-Blood Prince;timePeriod;present day;4;0.8;0
+claude;297762;Wonder Woman;antagonistType;government;3;0.6;0
+claude;297762;Wonder Woman;antagonistType;supervillain;2;0.4;0
+claude;297762;Wonder Woman;antagonistType;corrupt official;1;0.2;0
+claude;297762;Wonder Woman;antagonistType;supernatural entity;1;0.2;0
+claude;297762;Wonder Woman;narrativeLocation;United States;5;1.0;0
+claude;297762;Wonder Woman;narrativeLocation;London;1;0.2;0
+claude;297762;Wonder Woman;narrativeLocation;United Kingdom;1;0.2;0
+claude;297762;Wonder Woman;plotEvent;invasion;4;0.8;0
+claude;297762;Wonder Woman;plotEvent;war;4;0.8;1
+claude;297762;Wonder Woman;plotEvent;con;1;0.2;0
+claude;297762;Wonder Woman;protagonistAgeGroup;adult;3;0.6;0
+claude;297762;Wonder Woman;protagonistAgeGroup;young adult;1;0.2;0
+claude;297762;Wonder Woman;protagonistGoal;justice;4;0.8;0
+claude;297762;Wonder Woman;protagonistGoal;save the world;4;0.8;1
+claude;297762;Wonder Woman;protagonistGoal;protect someone;3;0.6;0
+claude;297762;Wonder Woman;protagonistGoal;freedom;1;0.2;0
+claude;297762;Wonder Woman;protagonistOccupation;soldier;5;1.0;0
+claude;297762;Wonder Woman;protagonistOccupation;spy;3;0.6;0
+claude;297762;Wonder Woman;settingEnvironment;urban;5;1.0;0
+claude;297762;Wonder Woman;settingEnvironment;at sea;1;0.2;0
+claude;297762;Wonder Woman;settingEnvironment;outer space;1;0.2;0
+claude;297762;Wonder Woman;settingEnvironment;rural;1;0.2;0
+claude;297762;Wonder Woman;theme;good versus evil;5;1.0;1
+claude;297762;Wonder Woman;theme;freedom;4;0.8;0
+claude;297762;Wonder Woman;theme;sacrifice;1;0.2;0
+claude;297762;Wonder Woman;timePeriod;present day;2;0.4;0
+claude;297762;Wonder Woman;timePeriod;World War I;1;0.2;1
+claude;297762;Wonder Woman;timePeriod;early 20th century;1;0.2;1
+claude;37165;The Truman Show;antagonistType;corrupt official;1;0.2;0
+claude;37165;The Truman Show;antagonistType;supervillain;1;0.2;0
+claude;37165;The Truman Show;narrativeLocation;United States;5;1.0;0
+claude;37165;The Truman Show;plotEvent;betrayal;4;0.8;0
+claude;37165;The Truman Show;plotEvent;invasion;2;0.4;0
+claude;37165;The Truman Show;plotEvent;con;1;0.2;1
+claude;37165;The Truman Show;plotEvent;death of a loved one;1;0.2;0
+claude;37165;The Truman Show;plotEvent;epidemic;1;0.2;0
+claude;37165;The Truman Show;protagonistAgeGroup;adult;5;1.0;1
+claude;37165;The Truman Show;protagonistGoal;escape;5;1.0;0
+claude;37165;The Truman Show;protagonistGoal;revenge;4;0.8;0
+claude;37165;The Truman Show;protagonistGoal;rescue;2;0.4;0
+claude;37165;The Truman Show;protagonistGoal;return home;1;0.2;0
+claude;37165;The Truman Show;protagonistGoal;survival;1;0.2;0
+claude;37165;The Truman Show;protagonistOccupation;businessperson;4;0.8;1
+claude;37165;The Truman Show;protagonistOccupation;assassin;3;0.6;0
+claude;37165;The Truman Show;protagonistOccupation;journalist;2;0.4;0
+claude;37165;The Truman Show;protagonistOccupation;detective;1;0.2;0
+claude;37165;The Truman Show;protagonistOccupation;police officer;1;0.2;0
+claude;37165;The Truman Show;protagonistOccupation;spy;1;0.2;0
+claude;37165;The Truman Show;settingEnvironment;suburban;4;0.8;0
+claude;37165;The Truman Show;settingEnvironment;at sea;1;0.2;0
+claude;37165;The Truman Show;settingEnvironment;small town;1;0.2;1
+claude;37165;The Truman Show;settingEnvironment;urban;1;0.2;0
+claude;37165;The Truman Show;theme;good versus evil;4;0.8;0
+claude;37165;The Truman Show;theme;ambition;2;0.4;0
+claude;37165;The Truman Show;theme;corruption;2;0.4;0
+claude;37165;The Truman Show;theme;freedom;2;0.4;1
+claude;37165;The Truman Show;theme;redemption;2;0.4;0
+claude;37165;The Truman Show;theme;identity;1;0.2;1
+claude;37165;The Truman Show;timePeriod;present day;2;0.4;1
+claude;37165;The Truman Show;timePeriod;late 20th century;1;0.2;0
+claude;12;Finding Nemo;narrativeLocation;Australia;5;1.0;1
+claude;12;Finding Nemo;narrativeLocation;United States;2;0.4;0
+claude;12;Finding Nemo;plotEvent;kidnapping;4;0.8;1
+claude;12;Finding Nemo;plotEvent;death of a loved one;2;0.4;0
+claude;12;Finding Nemo;protagonistAgeGroup;young adult;5;1.0;0
+claude;12;Finding Nemo;protagonistGoal;return home;5;1.0;1
+claude;12;Finding Nemo;protagonistGoal;rescue;1;0.2;1
+claude;12;Finding Nemo;protagonistOccupation;student;2;0.4;0
+claude;12;Finding Nemo;protagonistOccupation;athlete;1;0.2;0
+claude;12;Finding Nemo;protagonistOccupation;detective;1;0.2;0
+claude;12;Finding Nemo;protagonistOccupation;scientist;1;0.2;0
+claude;12;Finding Nemo;protagonistOccupation;teacher;1;0.2;0
+claude;12;Finding Nemo;settingEnvironment;at sea;4;0.8;1
+claude;12;Finding Nemo;settingEnvironment;outer space;1;0.2;0
+claude;12;Finding Nemo;theme;family;5;1.0;1
+claude;12;Finding Nemo;theme;identity;1;0.2;0
+claude;12;Finding Nemo;theme;love;1;0.2;0
+claude;12;Finding Nemo;timePeriod;present day;1;0.2;0
+claude;10681;WALL·E;narrativeLocation;United States;4;0.8;0
+claude;10681;WALL·E;plotEvent;invasion;3;0.6;0
+claude;10681;WALL·E;plotEvent;death of a loved one;1;0.2;0
+claude;10681;WALL·E;plotEvent;investigation;1;0.2;0
+claude;10681;WALL·E;plotEvent;time travel;1;0.2;0
+claude;10681;WALL·E;protagonistAgeGroup;adult;3;0.6;0
+claude;10681;WALL·E;protagonistGoal;rescue;2;0.4;0
+claude;10681;WALL·E;protagonistGoal;return home;2;0.4;0
+claude;10681;WALL·E;protagonistGoal;love;1;0.2;1
+claude;10681;WALL·E;protagonistOccupation;assassin;2;0.4;0
+claude;10681;WALL·E;protagonistOccupation;astronaut;1;0.2;0
+claude;10681;WALL·E;protagonistOccupation;scientist;1;0.2;0
+claude;10681;WALL·E;settingEnvironment;at sea;2;0.4;0
+claude;10681;WALL·E;settingEnvironment;outer space;2;0.4;1
+claude;10681;WALL·E;theme;sacrifice;2;0.4;0
+claude;10681;WALL·E;theme;coming of age;1;0.2;0
+claude;10681;WALL·E;theme;good versus evil;1;0.2;0
+claude;10681;WALL·E;theme;love;1;0.2;1
+claude;140607;Star Wars: The Force Awakens;antagonistType;corrupt official;5;1.0;0
+claude;140607;Star Wars: The Force Awakens;antagonistType;supervillain;5;1.0;1
+claude;140607;Star Wars: The Force Awakens;narrativeLocation;United States;5;1.0;0
+claude;140607;Star Wars: The Force Awakens;narrativeLocation;Los Angeles;1;0.2;0
+claude;140607;Star Wars: The Force Awakens;plotEvent;invasion;5;1.0;0
+claude;140607;Star Wars: The Force Awakens;plotEvent;terrorist attack;4;0.8;0
+claude;140607;Star Wars: The Force Awakens;plotEvent;murder;1;0.2;0
+claude;140607;Star Wars: The Force Awakens;plotEvent;war;1;0.2;1
+claude;140607;Star Wars: The Force Awakens;protagonistAgeGroup;adult;5;1.0;0
+claude;140607;Star Wars: The Force Awakens;protagonistGoal;protect someone;4;0.8;0
+claude;140607;Star Wars: The Force Awakens;protagonistGoal;rescue;4;0.8;0
+claude;140607;Star Wars: The Force Awakens;protagonistGoal;justice;2;0.4;0
+claude;140607;Star Wars: The Force Awakens;protagonistGoal;success;2;0.4;0
+claude;140607;Star Wars: The Force Awakens;protagonistGoal;save the world;1;0.2;0
+claude;140607;Star Wars: The Force Awakens;protagonistOccupation;soldier;4;0.8;0
+claude;140607;Star Wars: The Force Awakens;protagonistOccupation;spy;2;0.4;0
+claude;140607;Star Wars: The Force Awakens;protagonistOccupation;astronaut;1;0.2;0
+claude;140607;Star Wars: The Force Awakens;protagonistOccupation;police officer;1;0.2;0
+claude;140607;Star Wars: The Force Awakens;settingEnvironment;urban;5;1.0;0
+claude;140607;Star Wars: The Force Awakens;theme;good versus evil;5;1.0;1
+claude;140607;Star Wars: The Force Awakens;theme;freedom;3;0.6;0
+claude;140607;Star Wars: The Force Awakens;theme;redemption;1;0.2;0
+claude;140607;Star Wars: The Force Awakens;timePeriod;late 20th century;4;0.8;0
+claude;140607;Star Wars: The Force Awakens;timePeriod;present day;1;0.2;0
+claude;263115;Logan;antagonistType;supervillain;3;0.6;0
+claude;263115;Logan;antagonistType;corrupt official;1;0.2;0
+claude;263115;Logan;narrativeLocation;United States;5;1.0;0
+claude;263115;Logan;plotEvent;invasion;5;1.0;0
+claude;263115;Logan;plotEvent;terrorist attack;1;0.2;0
+claude;263115;Logan;protagonistAgeGroup;adult;5;1.0;0
+claude;263115;Logan;protagonistGoal;protect someone;5;1.0;1
+claude;263115;Logan;protagonistGoal;rescue;2;0.4;0
+claude;263115;Logan;protagonistOccupation;soldier;5;1.0;0
+claude;263115;Logan;protagonistOccupation;spy;1;0.2;0
+claude;263115;Logan;settingEnvironment;rural;2;0.4;0
+claude;263115;Logan;settingEnvironment;outer space;1;0.2;0
+claude;263115;Logan;settingEnvironment;suburban;1;0.2;0
+claude;263115;Logan;settingEnvironment;urban;1;0.2;0
+claude;263115;Logan;theme;good versus evil;5;1.0;0
+claude;263115;Logan;theme;sacrifice;1;0.2;0
+claude;263115;Logan;timePeriod;near future;4;0.8;1
+claude;263115;Logan;timePeriod;far future;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;antagonistType;corrupt official;5;1.0;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;antagonistType;government;2;0.4;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;antagonistType;serial killer;2;0.4;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;antagonistType;supernatural entity;2;0.4;1
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;antagonistType;supervillain;2;0.4;1
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;narrativeLocation;United Kingdom;5;1.0;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;narrativeLocation;United States;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;plotEvent;invasion;5;1.0;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;plotEvent;death of a loved one;3;0.6;1
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;plotEvent;investigation;2;0.4;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;plotEvent;trial;2;0.4;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;plotEvent;war;2;0.4;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;plotEvent;betrayal;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistAgeGroup;adult;3;0.6;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistAgeGroup;young adult;3;0.6;1
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistGoal;justice;4;0.8;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistGoal;rescue;4;0.8;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistGoal;revenge;2;0.4;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistGoal;return home;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistGoal;save the world;1;0.2;1
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistGoal;survival;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistGoal;uncover the truth;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistOccupation;student;5;1.0;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistOccupation;detective;2;0.4;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;protagonistOccupation;writer;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;settingEnvironment;urban;4;0.8;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;settingEnvironment;school;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;settingEnvironment;small town;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;theme;good versus evil;5;1.0;1
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;theme;grief;3;0.6;1
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;theme;redemption;2;0.4;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;theme;corruption;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;theme;freedom;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;timePeriod;present day;3;0.6;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;timePeriod;early 20th century;1;0.2;0
+claude;12444;Harry Potter and the Deathly Hallows: Part 1;timePeriod;late 20th century;1;0.2;0
+claude;346364;It;antagonistType;supernatural entity;5;1.0;1
+claude;346364;It;antagonistType;monster;4;0.8;1
+claude;346364;It;narrativeLocation;United States;5;1.0;1
+claude;346364;It;plotEvent;invasion;5;1.0;0
+claude;346364;It;plotEvent;murder;4;0.8;0
+claude;346364;It;plotEvent;death of a loved one;1;0.2;0
+claude;346364;It;plotEvent;kidnapping;1;0.2;0
+claude;346364;It;protagonistAgeGroup;child;4;0.8;1
+claude;346364;It;protagonistAgeGroup;teenager;3;0.6;0
+claude;346364;It;protagonistAgeGroup;young adult;1;0.2;0
+claude;346364;It;protagonistGoal;rescue;5;1.0;0
+claude;346364;It;protagonistGoal;protect someone;2;0.4;0
+claude;346364;It;protagonistGoal;revenge;2;0.4;0
+claude;346364;It;protagonistOccupation;student;4;0.8;0
+claude;346364;It;protagonistOccupation;businessperson;1;0.2;0
+claude;346364;It;protagonistOccupation;teacher;1;0.2;0
+claude;346364;It;settingEnvironment;rural;2;0.4;0
+claude;346364;It;settingEnvironment;small town;2;0.4;1
+claude;346364;It;settingEnvironment;suburban;2;0.4;0
+claude;346364;It;settingEnvironment;jungle;1;0.2;0
+claude;346364;It;theme;good versus evil;5;1.0;0
+claude;346364;It;theme;grief;3;0.6;0
+claude;346364;It;theme;family;1;0.2;0
+claude;346364;It;theme;friendship;1;0.2;1
+claude;346364;It;timePeriod;present day;1;0.2;0
+claude;862;Toy Story;narrativeLocation;United States;3;0.6;0
+claude;862;Toy Story;plotEvent;betrayal;5;1.0;1
+claude;862;Toy Story;plotEvent;murder;2;0.4;0
+claude;862;Toy Story;plotEvent;competition;1;0.2;1
+claude;862;Toy Story;plotEvent;con;1;0.2;0
+claude;862;Toy Story;plotEvent;death of a loved one;1;0.2;0
+claude;862;Toy Story;protagonistAgeGroup;adult;3;0.6;0
+claude;862;Toy Story;protagonistGoal;protect someone;3;0.6;0
+claude;862;Toy Story;protagonistGoal;return home;2;0.4;1
+claude;862;Toy Story;protagonistGoal;survival;2;0.4;0
+claude;862;Toy Story;protagonistGoal;love;1;0.2;0
+claude;862;Toy Story;protagonistGoal;revenge;1;0.2;0
+claude;862;Toy Story;protagonistGoal;save the world;1;0.2;0
+claude;862;Toy Story;protagonistGoal;success;1;0.2;0
+claude;862;Toy Story;protagonistOccupation;businessperson;3;0.6;0
+claude;862;Toy Story;protagonistOccupation;detective;3;0.6;0
+claude;862;Toy Story;protagonistOccupation;musician;2;0.4;0
+claude;862;Toy Story;protagonistOccupation;astronaut;1;0.2;0
+claude;862;Toy Story;protagonistOccupation;politician;1;0.2;0
+claude;862;Toy Story;protagonistOccupation;soldier;1;0.2;0
+claude;862;Toy Story;settingEnvironment;urban;3;0.6;0
+claude;862;Toy Story;theme;good versus evil;5;1.0;0
+claude;862;Toy Story;theme;ambition;1;0.2;0
+claude;862;Toy Story;theme;friendship;1;0.2;1
+claude;862;Toy Story;theme;love;1;0.2;0
+claude;862;Toy Story;theme;loyalty;1;0.2;1
+claude;862;Toy Story;theme;redemption;1;0.2;0
+claude;862;Toy Story;theme;sacrifice;1;0.2;0
+claude;100402;Captain America: The Winter Soldier;antagonistType;corrupt official;5;1.0;1
+claude;100402;Captain America: The Winter Soldier;antagonistType;supervillain;4;0.8;1
+claude;100402;Captain America: The Winter Soldier;antagonistType;serial killer;2;0.4;0
+claude;100402;Captain America: The Winter Soldier;narrativeLocation;United States;5;1.0;1
+claude;100402;Captain America: The Winter Soldier;narrativeLocation;France;1;0.2;0
+claude;100402;Captain America: The Winter Soldier;plotEvent;invasion;4;0.8;0
+claude;100402;Captain America: The Winter Soldier;plotEvent;terrorist attack;4;0.8;0
+claude;100402;Captain America: The Winter Soldier;plotEvent;con;3;0.6;0
+claude;100402;Captain America: The Winter Soldier;plotEvent;murder;3;0.6;0
+claude;100402;Captain America: The Winter Soldier;plotEvent;betrayal;1;0.2;0
+claude;100402;Captain America: The Winter Soldier;protagonistAgeGroup;adult;5;1.0;0
+claude;100402;Captain America: The Winter Soldier;protagonistGoal;justice;5;1.0;0
+claude;100402;Captain America: The Winter Soldier;protagonistGoal;rescue;4;0.8;0
+claude;100402;Captain America: The Winter Soldier;protagonistGoal;revenge;3;0.6;0
+claude;100402;Captain America: The Winter Soldier;protagonistGoal;save the world;2;0.4;1
+claude;100402;Captain America: The Winter Soldier;protagonistGoal;protect someone;1;0.2;0
+claude;100402;Captain America: The Winter Soldier;protagonistOccupation;detective;5;1.0;0
+claude;100402;Captain America: The Winter Soldier;protagonistOccupation;soldier;4;0.8;1
+claude;100402;Captain America: The Winter Soldier;protagonistOccupation;spy;4;0.8;1
+claude;100402;Captain America: The Winter Soldier;protagonistOccupation;criminal;1;0.2;0
+claude;100402;Captain America: The Winter Soldier;settingEnvironment;urban;5;1.0;1
+claude;100402;Captain America: The Winter Soldier;theme;good versus evil;5;1.0;0
+claude;100402;Captain America: The Winter Soldier;theme;corruption;4;0.8;0
+claude;100402;Captain America: The Winter Soldier;theme;redemption;2;0.4;0
+claude;100402;Captain America: The Winter Soldier;theme;freedom;1;0.2;0
+claude;100402;Captain America: The Winter Soldier;theme;loyalty;1;0.2;0
+claude;100402;Captain America: The Winter Soldier;timePeriod;late 20th century;3;0.6;0
+claude;100402;Captain America: The Winter Soldier;timePeriod;present day;2;0.4;1
+claude;210577;Gone Girl;antagonistType;corrupt official;3;0.6;0
+claude;210577;Gone Girl;antagonistType;supervillain;2;0.4;0
+claude;210577;Gone Girl;narrativeLocation;United States;5;1.0;0
+claude;210577;Gone Girl;plotEvent;betrayal;5;1.0;0
+claude;210577;Gone Girl;plotEvent;kidnapping;2;0.4;0
+claude;210577;Gone Girl;plotEvent;murder;2;0.4;0
+claude;210577;Gone Girl;protagonistAgeGroup;adult;5;1.0;1
+claude;210577;Gone Girl;protagonistGoal;revenge;3;0.6;0
+claude;210577;Gone Girl;protagonistGoal;justice;2;0.4;0
+claude;210577;Gone Girl;protagonistGoal;survival;2;0.4;0
+claude;210577;Gone Girl;protagonistGoal;rescue;1;0.2;0
+claude;210577;Gone Girl;protagonistGoal;uncover the truth;1;0.2;0
+claude;210577;Gone Girl;protagonistOccupation;businessperson;5;1.0;0
+claude;210577;Gone Girl;settingEnvironment;urban;4;0.8;0
+claude;210577;Gone Girl;settingEnvironment;suburban;1;0.2;0
+claude;210577;Gone Girl;theme;good versus evil;4;0.8;0
+claude;210577;Gone Girl;theme;ambition;2;0.4;0
+claude;210577;Gone Girl;theme;corruption;2;0.4;0
+claude;210577;Gone Girl;timePeriod;late 20th century;1;0.2;0
+claude;585;Monsters, Inc.;narrativeLocation;United States;2;0.4;0
+claude;585;Monsters, Inc.;plotEvent;kidnapping;4;0.8;0
+claude;585;Monsters, Inc.;plotEvent;betrayal;1;0.2;0
+claude;585;Monsters, Inc.;plotEvent;death of a loved one;1;0.2;0
+claude;585;Monsters, Inc.;plotEvent;invasion;1;0.2;0
+claude;585;Monsters, Inc.;protagonistAgeGroup;adult;2;0.4;0
+claude;585;Monsters, Inc.;protagonistAgeGroup;young adult;2;0.4;0
+claude;585;Monsters, Inc.;protagonistGoal;return home;5;1.0;1
+claude;585;Monsters, Inc.;protagonistGoal;rescue;2;0.4;0
+claude;585;Monsters, Inc.;protagonistGoal;protect someone;1;0.2;1
+claude;585;Monsters, Inc.;protagonistOccupation;scientist;5;1.0;0
+claude;585;Monsters, Inc.;settingEnvironment;urban;4;0.8;0
+claude;585;Monsters, Inc.;settingEnvironment;fantasy world;1;0.2;1
+claude;585;Monsters, Inc.;theme;family;4;0.8;0
+claude;585;Monsters, Inc.;theme;good versus evil;2;0.4;0
+claude;585;Monsters, Inc.;theme;love;1;0.2;0
+claude;8587;The Lion King;antagonistType;corrupt official;5;1.0;0
+claude;8587;The Lion King;antagonistType;supervillain;5;1.0;1
+claude;8587;The Lion King;narrativeLocation;Paris;5;1.0;0
+claude;8587;The Lion King;plotEvent;betrayal;5;1.0;1
+claude;8587;The Lion King;plotEvent;trial;4;0.8;0
+claude;8587;The Lion King;plotEvent;invasion;2;0.4;0
+claude;8587;The Lion King;protagonistAgeGroup;adult;3;0.6;0
+claude;8587;The Lion King;protagonistAgeGroup;young adult;2;0.4;1
+claude;8587;The Lion King;protagonistAgeGroup;teenager;1;0.2;0
+claude;8587;The Lion King;protagonistGoal;return home;5;1.0;1
+claude;8587;The Lion King;protagonistGoal;justice;2;0.4;0
+claude;8587;The Lion King;protagonistGoal;revenge;2;0.4;0
+claude;8587;The Lion King;protagonistGoal;protect someone;1;0.2;0
+claude;8587;The Lion King;protagonistGoal;rescue;1;0.2;0
+claude;8587;The Lion King;protagonistOccupation;lawyer;2;0.4;0
+claude;8587;The Lion King;protagonistOccupation;police officer;2;0.4;0
+claude;8587;The Lion King;protagonistOccupation;soldier;2;0.4;0
+claude;8587;The Lion King;protagonistOccupation;student;2;0.4;0
+claude;8587;The Lion King;settingEnvironment;rural;4;0.8;0
+claude;8587;The Lion King;settingEnvironment;fantasy world;1;0.2;0
+claude;8587;The Lion King;settingEnvironment;mountains;1;0.2;0
+claude;8587;The Lion King;theme;good versus evil;5;1.0;0
+claude;8587;The Lion King;theme;family;2;0.4;1
+claude;8587;The Lion King;theme;sacrifice;1;0.2;0
+claude;8587;The Lion King;timePeriod;19th century;1;0.2;0
+claude;8587;The Lion King;timePeriod;early modern period;1;0.2;0
+claude;8587;The Lion King;timePeriod;late 20th century;1;0.2;0
+claude;8587;The Lion King;timePeriod;present day;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;antagonistType;monster;4;0.8;1
+claude;49051;The Hobbit: An Unexpected Journey;antagonistType;supervillain;4;0.8;0
+claude;49051;The Hobbit: An Unexpected Journey;antagonistType;corrupt official;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;antagonistType;supernatural entity;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;narrativeLocation;United Kingdom;4;0.8;0
+claude;49051;The Hobbit: An Unexpected Journey;narrativeLocation;New York City;3;0.6;0
+claude;49051;The Hobbit: An Unexpected Journey;narrativeLocation;United States;2;0.4;0
+claude;49051;The Hobbit: An Unexpected Journey;plotEvent;invasion;5;1.0;0
+claude;49051;The Hobbit: An Unexpected Journey;plotEvent;heist;4;0.8;0
+claude;49051;The Hobbit: An Unexpected Journey;plotEvent;kidnapping;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;plotEvent;war;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistAgeGroup;adult;2;0.4;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistAgeGroup;young adult;2;0.4;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistGoal;protect someone;3;0.6;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistGoal;rescue;3;0.6;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistGoal;escape;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistGoal;return home;1;0.2;1
+claude;49051;The Hobbit: An Unexpected Journey;protagonistGoal;revenge;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistGoal;save the world;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistOccupation;businessperson;4;0.8;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistOccupation;detective;3;0.6;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistOccupation;politician;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistOccupation;spy;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;protagonistOccupation;teacher;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;settingEnvironment;mountains;4;0.8;1
+claude;49051;The Hobbit: An Unexpected Journey;settingEnvironment;fantasy world;2;0.4;1
+claude;49051;The Hobbit: An Unexpected Journey;theme;good versus evil;5;1.0;0
+claude;49051;The Hobbit: An Unexpected Journey;theme;family;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;theme;freedom;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;timePeriod;early 20th century;3;0.6;0
+claude;49051;The Hobbit: An Unexpected Journey;timePeriod;late 20th century;1;0.2;0
+claude;49051;The Hobbit: An Unexpected Journey;timePeriod;present day;1;0.2;0
+claude;329865;Arrival;narrativeLocation;United States;5;1.0;0
+claude;329865;Arrival;plotEvent;invasion;5;1.0;1
+claude;329865;Arrival;plotEvent;time travel;1;0.2;0
+claude;329865;Arrival;plotEvent;war;1;0.2;0
+claude;329865;Arrival;protagonistAgeGroup;adult;5;1.0;1
+claude;329865;Arrival;protagonistGoal;uncover the truth;5;1.0;1
+claude;329865;Arrival;protagonistGoal;save the world;2;0.4;0
+claude;329865;Arrival;protagonistOccupation;lawyer;4;0.8;0
+claude;329865;Arrival;protagonistOccupation;scientist;3;0.6;1
+claude;329865;Arrival;settingEnvironment;outer space;2;0.4;0
+claude;329865;Arrival;settingEnvironment;urban;2;0.4;0
+claude;329865;Arrival;theme;good versus evil;5;1.0;0
+claude;329865;Arrival;theme;ambition;1;0.2;0
+claude;329865;Arrival;theme;faith;1;0.2;0
+claude;329865;Arrival;timePeriod;present day;2;0.4;0
+claude;259316;Fantastic Beasts and Where to Find Them;antagonistType;corrupt official;2;0.4;0
+claude;259316;Fantastic Beasts and Where to Find Them;antagonistType;government;1;0.2;1
+claude;259316;Fantastic Beasts and Where to Find Them;narrativeLocation;United States;5;1.0;1
+claude;259316;Fantastic Beasts and Where to Find Them;plotEvent;invasion;5;1.0;0
+claude;259316;Fantastic Beasts and Where to Find Them;plotEvent;investigation;3;0.6;0
+claude;259316;Fantastic Beasts and Where to Find Them;plotEvent;epidemic;1;0.2;0
+claude;259316;Fantastic Beasts and Where to Find Them;plotEvent;trial;1;0.2;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistAgeGroup;adult;5;1.0;1
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistGoal;justice;5;1.0;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistGoal;escape;1;0.2;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistGoal;protect someone;1;0.2;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistGoal;return home;1;0.2;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistGoal;survival;1;0.2;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistOccupation;writer;4;0.8;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistOccupation;astronaut;2;0.4;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistOccupation;businessperson;2;0.4;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistOccupation;lawyer;1;0.2;0
+claude;259316;Fantastic Beasts and Where to Find Them;protagonistOccupation;politician;1;0.2;0
+claude;259316;Fantastic Beasts and Where to Find Them;settingEnvironment;urban;4;0.8;0
+claude;259316;Fantastic Beasts and Where to Find Them;settingEnvironment;at sea;1;0.2;0
+claude;259316;Fantastic Beasts and Where to Find Them;theme;good versus evil;4;0.8;0
+claude;259316;Fantastic Beasts and Where to Find Them;theme;corruption;2;0.4;0
+claude;259316;Fantastic Beasts and Where to Find Them;theme;redemption;2;0.4;0
+claude;259316;Fantastic Beasts and Where to Find Them;timePeriod;early 20th century;2;0.4;1
+claude;497;The Green Mile;antagonistType;government;1;0.2;0
+claude;497;The Green Mile;narrativeLocation;United States;5;1.0;1
+claude;497;The Green Mile;plotEvent;death of a loved one;5;1.0;0
+claude;497;The Green Mile;plotEvent;invasion;2;0.4;0
+claude;497;The Green Mile;plotEvent;investigation;1;0.2;0
+claude;497;The Green Mile;plotEvent;murder;1;0.2;0
+claude;497;The Green Mile;plotEvent;prison escape;1;0.2;0
+claude;497;The Green Mile;plotEvent;trial;1;0.2;0
+claude;497;The Green Mile;protagonistAgeGroup;adult;4;0.8;1
+claude;497;The Green Mile;protagonistGoal;justice;5;1.0;0
+claude;497;The Green Mile;protagonistGoal;protect someone;3;0.6;1
+claude;497;The Green Mile;protagonistGoal;rescue;3;0.6;1
+claude;497;The Green Mile;protagonistGoal;return home;1;0.2;0
+claude;497;The Green Mile;protagonistGoal;save the world;1;0.2;0
+claude;497;The Green Mile;protagonistOccupation;detective;3;0.6;0
+claude;497;The Green Mile;protagonistOccupation;police officer;3;0.6;1
+claude;497;The Green Mile;protagonistOccupation;businessperson;2;0.4;0
+claude;497;The Green Mile;protagonistOccupation;soldier;1;0.2;0
+claude;497;The Green Mile;settingEnvironment;prison;5;1.0;1
+claude;497;The Green Mile;theme;good versus evil;5;1.0;0
+claude;497;The Green Mile;theme;redemption;3;0.6;0
+claude;497;The Green Mile;theme;faith;1;0.2;1
+claude;497;The Green Mile;theme;grief;1;0.2;0
+claude;497;The Green Mile;theme;sacrifice;1;0.2;0
+claude;497;The Green Mile;timePeriod;late 20th century;2;0.4;0
+claude;497;The Green Mile;timePeriod;19th century;1;0.2;0
+claude;497;The Green Mile;timePeriod;early 20th century;1;0.2;0
+claude;281957;The Revenant;antagonistType;corrupt official;5;1.0;0
+claude;281957;The Revenant;antagonistType;criminal organisation;4;0.8;0
+claude;281957;The Revenant;antagonistType;supervillain;1;0.2;0
+claude;281957;The Revenant;narrativeLocation;United States;5;1.0;1
+claude;281957;The Revenant;plotEvent;betrayal;5;1.0;1
+claude;281957;The Revenant;plotEvent;murder;4;0.8;0
+claude;281957;The Revenant;plotEvent;invasion;3;0.6;0
+claude;281957;The Revenant;plotEvent;death of a loved one;2;0.4;0
+claude;281957;The Revenant;protagonistAgeGroup;adult;5;1.0;1
+claude;281957;The Revenant;protagonistGoal;revenge;5;1.0;1
+claude;281957;The Revenant;protagonistGoal;survival;3;0.6;0
+claude;281957;The Revenant;protagonistGoal;return home;1;0.2;0
+claude;281957;The Revenant;protagonistOccupation;soldier;5;1.0;0
+claude;281957;The Revenant;protagonistOccupation;spy;1;0.2;0
+claude;281957;The Revenant;settingEnvironment;desert;3;0.6;0
+claude;281957;The Revenant;settingEnvironment;mountains;3;0.6;0
+claude;281957;The Revenant;settingEnvironment;jungle;1;0.2;0
+claude;281957;The Revenant;theme;good versus evil;5;1.0;0
+claude;281957;The Revenant;theme;redemption;3;0.6;0
+claude;281957;The Revenant;theme;grief;2;0.4;0
+claude;281957;The Revenant;theme;sacrifice;2;0.4;0
+claude;281957;The Revenant;timePeriod;early 20th century;5;1.0;0
+claude;281957;The Revenant;timePeriod;19th century;1;0.2;1
+claude;383498;Deadpool 2;antagonistType;corrupt official;5;1.0;0
+claude;383498;Deadpool 2;antagonistType;supervillain;5;1.0;1
+claude;383498;Deadpool 2;antagonistType;serial killer;1;0.2;0
+claude;383498;Deadpool 2;narrativeLocation;United States;5;1.0;0
+claude;383498;Deadpool 2;plotEvent;kidnapping;5;1.0;0
+claude;383498;Deadpool 2;plotEvent;invasion;4;0.8;0
+claude;383498;Deadpool 2;plotEvent;murder;2;0.4;0
+claude;383498;Deadpool 2;plotEvent;war;2;0.4;0
+claude;383498;Deadpool 2;plotEvent;heist;1;0.2;0
+claude;383498;Deadpool 2;plotEvent;time travel;1;0.2;0
+claude;383498;Deadpool 2;protagonistAgeGroup;young adult;3;0.6;0
+claude;383498;Deadpool 2;protagonistAgeGroup;adult;2;0.4;1
+claude;383498;Deadpool 2;protagonistGoal;rescue;4;0.8;1
+claude;383498;Deadpool 2;protagonistGoal;save the world;3;0.6;0
+claude;383498;Deadpool 2;protagonistGoal;escape;1;0.2;0
+claude;383498;Deadpool 2;protagonistGoal;freedom;1;0.2;0
+claude;383498;Deadpool 2;protagonistGoal;power;1;0.2;0
+claude;383498;Deadpool 2;protagonistGoal;revenge;1;0.2;0
+claude;383498;Deadpool 2;protagonistOccupation;assassin;5;1.0;1
+claude;383498;Deadpool 2;protagonistOccupation;soldier;2;0.4;1
+claude;383498;Deadpool 2;protagonistOccupation;musician;1;0.2;0
+claude;383498;Deadpool 2;protagonistOccupation;spy;1;0.2;0
+claude;383498;Deadpool 2;settingEnvironment;urban;5;1.0;0
+claude;383498;Deadpool 2;theme;good versus evil;5;1.0;1
+claude;383498;Deadpool 2;theme;redemption;3;0.6;0
+claude;383498;Deadpool 2;theme;sacrifice;3;0.6;0
+claude;383498;Deadpool 2;theme;grief;1;0.2;0
+claude;383498;Deadpool 2;timePeriod;late 20th century;2;0.4;0
+claude;383498;Deadpool 2;timePeriod;present day;1;0.2;0
+claude;24;Kill Bill: Vol. 1;antagonistType;corrupt official;5;1.0;0
+claude;24;Kill Bill: Vol. 1;antagonistType;supervillain;4;0.8;0
+claude;24;Kill Bill: Vol. 1;antagonistType;rival;3;0.6;0
+claude;24;Kill Bill: Vol. 1;antagonistType;serial killer;1;0.2;0
+claude;24;Kill Bill: Vol. 1;antagonistType;terrorist;1;0.2;0
+claude;24;Kill Bill: Vol. 1;narrativeLocation;Japan;4;0.8;0
+claude;24;Kill Bill: Vol. 1;narrativeLocation;United States;1;0.2;0
+claude;24;Kill Bill: Vol. 1;plotEvent;heist;4;0.8;0
+claude;24;Kill Bill: Vol. 1;plotEvent;betrayal;3;0.6;1
+claude;24;Kill Bill: Vol. 1;plotEvent;invasion;2;0.4;0
+claude;24;Kill Bill: Vol. 1;plotEvent;murder;2;0.4;0
+claude;24;Kill Bill: Vol. 1;plotEvent;death of a loved one;1;0.2;0
+claude;24;Kill Bill: Vol. 1;plotEvent;kidnapping;1;0.2;0
+claude;24;Kill Bill: Vol. 1;protagonistAgeGroup;adult;3;0.6;1
+claude;24;Kill Bill: Vol. 1;protagonistAgeGroup;young adult;1;0.2;0
+claude;24;Kill Bill: Vol. 1;protagonistGoal;revenge;5;1.0;1
+claude;24;Kill Bill: Vol. 1;protagonistGoal;rescue;2;0.4;0
+claude;24;Kill Bill: Vol. 1;protagonistGoal;survival;2;0.4;0
+claude;24;Kill Bill: Vol. 1;protagonistOccupation;assassin;5;1.0;1
+claude;24;Kill Bill: Vol. 1;settingEnvironment;urban;4;0.8;0
+claude;24;Kill Bill: Vol. 1;settingEnvironment;rural;1;0.2;0
+claude;24;Kill Bill: Vol. 1;theme;good versus evil;5;1.0;0
+claude;24;Kill Bill: Vol. 1;theme;redemption;4;0.8;0
+claude;24;Kill Bill: Vol. 1;theme;grief;1;0.2;0
+claude;24;Kill Bill: Vol. 1;timePeriod;late 20th century;1;0.2;0
+claude;694;The Shining;antagonistType;supernatural entity;5;1.0;0
+claude;694;The Shining;antagonistType;monster;1;0.2;0
+claude;694;The Shining;narrativeLocation;United States;5;1.0;0
+claude;694;The Shining;plotEvent;invasion;5;1.0;0
+claude;694;The Shining;plotEvent;murder;3;0.6;0
+claude;694;The Shining;plotEvent;death of a loved one;1;0.2;0
+claude;694;The Shining;plotEvent;kidnapping;1;0.2;0
+claude;694;The Shining;plotEvent;natural disaster;1;0.2;0
+claude;694;The Shining;protagonistAgeGroup;adult;4;0.8;1
+claude;694;The Shining;protagonistGoal;survival;3;0.6;0
+claude;694;The Shining;protagonistGoal;revenge;2;0.4;0
+claude;694;The Shining;protagonistGoal;rescue;1;0.2;0
+claude;694;The Shining;protagonistGoal;return home;1;0.2;0
+claude;694;The Shining;protagonistGoal;save the world;1;0.2;0
+claude;694;The Shining;protagonistOccupation;teacher;4;0.8;0
+claude;694;The Shining;protagonistOccupation;writer;3;0.6;0
+claude;694;The Shining;protagonistOccupation;musician;1;0.2;0
+claude;694;The Shining;settingEnvironment;rural;4;0.8;1
+claude;694;The Shining;settingEnvironment;mountains;2;0.4;0
+claude;694;The Shining;settingEnvironment;fantasy world;1;0.2;0
+claude;694;The Shining;settingEnvironment;prison;1;0.2;0
+claude;694;The Shining;theme;good versus evil;5;1.0;0
+claude;694;The Shining;theme;grief;2;0.4;0
+claude;694;The Shining;theme;sacrifice;2;0.4;0
+claude;694;The Shining;timePeriod;late 20th century;3;0.6;0
+claude;419430;Get Out;antagonistType;supernatural entity;5;1.0;0
+claude;419430;Get Out;antagonistType;corrupt official;4;0.8;0
+claude;419430;Get Out;narrativeLocation;United States;5;1.0;1
+claude;419430;Get Out;narrativeLocation;New York City;1;0.2;0
+claude;419430;Get Out;plotEvent;betrayal;5;1.0;0
+claude;419430;Get Out;plotEvent;murder;3;0.6;0
+claude;419430;Get Out;plotEvent;invasion;2;0.4;0
+claude;419430;Get Out;plotEvent;kidnapping;2;0.4;0
+claude;419430;Get Out;plotEvent;death of a loved one;1;0.2;0
+claude;419430;Get Out;plotEvent;investigation;1;0.2;0
+claude;419430;Get Out;protagonistAgeGroup;adult;4;0.8;1
+claude;419430;Get Out;protagonistGoal;rescue;4;0.8;0
+claude;419430;Get Out;protagonistGoal;revenge;4;0.8;0
+claude;419430;Get Out;protagonistGoal;uncover the truth;2;0.4;1
+claude;419430;Get Out;protagonistGoal;justice;1;0.2;0
+claude;419430;Get Out;protagonistGoal;survival;1;0.2;0
+claude;419430;Get Out;protagonistOccupation;student;3;0.6;0
+claude;419430;Get Out;protagonistOccupation;businessperson;1;0.2;0
+claude;419430;Get Out;protagonistOccupation;musician;1;0.2;0
+claude;419430;Get Out;protagonistOccupation;teacher;1;0.2;0
+claude;419430;Get Out;settingEnvironment;small town;3;0.6;0
+claude;419430;Get Out;settingEnvironment;rural;1;0.2;1
+claude;419430;Get Out;settingEnvironment;suburban;1;0.2;0
+claude;419430;Get Out;settingEnvironment;urban;1;0.2;0
+claude;419430;Get Out;theme;good versus evil;5;1.0;0
+claude;419430;Get Out;theme;grief;3;0.6;0
+claude;419430;Get Out;theme;sacrifice;2;0.4;0
+claude;419430;Get Out;theme;identity;1;0.2;0
+claude;419430;Get Out;theme;social class;1;0.2;0
+claude;419430;Get Out;timePeriod;late 20th century;1;0.2;0
+claude;419430;Get Out;timePeriod;present day;1;0.2;0
+claude;808;Shrek;antagonistType;supervillain;1;0.2;0
+claude;808;Shrek;narrativeLocation;United Kingdom;2;0.4;0
+claude;808;Shrek;narrativeLocation;United States;1;0.2;0
+claude;808;Shrek;plotEvent;heist;3;0.6;0
+claude;808;Shrek;plotEvent;kidnapping;3;0.6;1
+claude;808;Shrek;protagonistAgeGroup;adult;1;0.2;0
+claude;808;Shrek;protagonistAgeGroup;young adult;1;0.2;0
+claude;808;Shrek;protagonistGoal;return home;3;0.6;0
+claude;808;Shrek;protagonistGoal;love;1;0.2;0
+claude;808;Shrek;protagonistGoal;rescue;1;0.2;1
+claude;808;Shrek;protagonistOccupation;assassin;2;0.4;0
+claude;808;Shrek;protagonistOccupation;soldier;2;0.4;0
+claude;808;Shrek;protagonistOccupation;musician;1;0.2;0
+claude;808;Shrek;protagonistOccupation;spy;1;0.2;0
+claude;808;Shrek;settingEnvironment;fantasy world;2;0.4;1
+claude;808;Shrek;settingEnvironment;small town;1;0.2;0
+claude;808;Shrek;settingEnvironment;urban;1;0.2;0
+claude;808;Shrek;theme;good versus evil;4;0.8;0
+claude;808;Shrek;theme;coming of age;1;0.2;0
+claude;808;Shrek;timePeriod;present day;1;0.2;0
+claude;209112;Batman v Superman: Dawn of Justice;antagonistType;corrupt official;2;0.4;0
+claude;209112;Batman v Superman: Dawn of Justice;antagonistType;government;2;0.4;0
+claude;209112;Batman v Superman: Dawn of Justice;antagonistType;supervillain;1;0.2;0
+claude;209112;Batman v Superman: Dawn of Justice;narrativeLocation;Germany;5;1.0;0
+claude;209112;Batman v Superman: Dawn of Justice;narrativeLocation;New York City;1;0.2;0
+claude;209112;Batman v Superman: Dawn of Justice;narrativeLocation;United States;1;0.2;0
+claude;209112;Batman v Superman: Dawn of Justice;plotEvent;war;5;1.0;1
+claude;209112;Batman v Superman: Dawn of Justice;plotEvent;betrayal;2;0.4;0
+claude;209112;Batman v Superman: Dawn of Justice;protagonistAgeGroup;adult;4;0.8;0
+claude;209112;Batman v Superman: Dawn of Justice;protagonistGoal;justice;5;1.0;0
+claude;209112;Batman v Superman: Dawn of Justice;protagonistGoal;power;1;0.2;0
+claude;209112;Batman v Superman: Dawn of Justice;protagonistGoal;revenge;1;0.2;0
+claude;209112;Batman v Superman: Dawn of Justice;protagonistOccupation;detective;3;0.6;0
+claude;209112;Batman v Superman: Dawn of Justice;protagonistOccupation;police officer;3;0.6;0
+claude;209112;Batman v Superman: Dawn of Justice;protagonistOccupation;soldier;2;0.4;0
+claude;209112;Batman v Superman: Dawn of Justice;protagonistOccupation;spy;1;0.2;0
+claude;209112;Batman v Superman: Dawn of Justice;settingEnvironment;urban;4;0.8;1
+claude;209112;Batman v Superman: Dawn of Justice;theme;good versus evil;5;1.0;0
+claude;209112;Batman v Superman: Dawn of Justice;theme;ambition;1;0.2;0
+claude;209112;Batman v Superman: Dawn of Justice;theme;corruption;1;0.2;0
+claude;209112;Batman v Superman: Dawn of Justice;timePeriod;present day;2;0.4;0
+claude;209112;Batman v Superman: Dawn of Justice;timePeriod;late 20th century;1;0.2;0
+claude;9806;The Incredibles;narrativeLocation;United States;4;0.8;0
+claude;9806;The Incredibles;plotEvent;heist;1;0.2;0
+claude;9806;The Incredibles;plotEvent;investigation;1;0.2;0
+claude;9806;The Incredibles;plotEvent;kidnapping;1;0.2;0
+claude;9806;The Incredibles;plotEvent;murder;1;0.2;0
+claude;9806;The Incredibles;plotEvent;time travel;1;0.2;0
+claude;9806;The Incredibles;protagonistAgeGroup;adult;5;1.0;1
+claude;9806;The Incredibles;protagonistGoal;protect someone;2;0.4;0
+claude;9806;The Incredibles;protagonistGoal;justice;1;0.2;0
+claude;9806;The Incredibles;protagonistGoal;return home;1;0.2;0
+claude;9806;The Incredibles;protagonistGoal;success;1;0.2;0
+claude;9806;The Incredibles;protagonistOccupation;police officer;4;0.8;0
+claude;9806;The Incredibles;protagonistOccupation;businessperson;1;0.2;1
+claude;9806;The Incredibles;protagonistOccupation;spy;1;0.2;0
+claude;9806;The Incredibles;settingEnvironment;suburban;4;0.8;1
+claude;9806;The Incredibles;theme;good versus evil;4;0.8;0
+claude;9806;The Incredibles;theme;family;1;0.2;1
+claude;1930;The Amazing Spider-Man;antagonistType;supervillain;1;0.2;0
+claude;1930;The Amazing Spider-Man;narrativeLocation;United States;3;0.6;0
+claude;1930;The Amazing Spider-Man;narrativeLocation;New York City;1;0.2;0
+claude;1930;The Amazing Spider-Man;plotEvent;invasion;3;0.6;0
+claude;1930;The Amazing Spider-Man;plotEvent;kidnapping;2;0.4;0
+claude;1930;The Amazing Spider-Man;plotEvent;betrayal;1;0.2;0
+claude;1930;The Amazing Spider-Man;plotEvent;death of a loved one;1;0.2;0
+claude;1930;The Amazing Spider-Man;plotEvent;heist;1;0.2;0
+claude;1930;The Amazing Spider-Man;plotEvent;murder;1;0.2;0
+claude;1930;The Amazing Spider-Man;protagonistAgeGroup;teenager;4;0.8;1
+claude;1930;The Amazing Spider-Man;protagonistGoal;protect someone;3;0.6;0
+claude;1930;The Amazing Spider-Man;protagonistGoal;rescue;3;0.6;0
+claude;1930;The Amazing Spider-Man;protagonistGoal;save the world;3;0.6;0
+claude;1930;The Amazing Spider-Man;protagonistGoal;return home;1;0.2;0
+claude;1930;The Amazing Spider-Man;protagonistGoal;success;1;0.2;0
+claude;1930;The Amazing Spider-Man;protagonistOccupation;student;5;1.0;1
+claude;1930;The Amazing Spider-Man;protagonistOccupation;astronaut;1;0.2;0
+claude;1930;The Amazing Spider-Man;protagonistOccupation;spy;1;0.2;0
+claude;1930;The Amazing Spider-Man;settingEnvironment;urban;4;0.8;0
+claude;1930;The Amazing Spider-Man;theme;good versus evil;5;1.0;0
+claude;1930;The Amazing Spider-Man;theme;sacrifice;3;0.6;0
+claude;1930;The Amazing Spider-Man;timePeriod;late 20th century;2;0.4;0
+claude;129;Spirited Away;antagonistType;supernatural entity;2;0.4;1
+claude;129;Spirited Away;narrativeLocation;Japan;5;1.0;0
+claude;129;Spirited Away;plotEvent;kidnapping;5;1.0;0
+claude;129;Spirited Away;plotEvent;invasion;4;0.8;0
+claude;129;Spirited Away;plotEvent;natural disaster;2;0.4;0
+claude;129;Spirited Away;plotEvent;betrayal;1;0.2;0
+claude;129;Spirited Away;plotEvent;murder;1;0.2;0
+claude;129;Spirited Away;protagonistAgeGroup;young adult;3;0.6;0
+claude;129;Spirited Away;protagonistAgeGroup;child;2;0.4;1
+claude;129;Spirited Away;protagonistGoal;rescue;5;1.0;1
+claude;129;Spirited Away;protagonistGoal;return home;3;0.6;1
+claude;129;Spirited Away;protagonistGoal;revenge;2;0.4;0
+claude;129;Spirited Away;protagonistGoal;protect someone;1;0.2;1
+claude;129;Spirited Away;protagonistGoal;save the world;1;0.2;0
+claude;129;Spirited Away;protagonistOccupation;student;3;0.6;0
+claude;129;Spirited Away;settingEnvironment;fantasy world;5;1.0;1
+claude;129;Spirited Away;settingEnvironment;rural;1;0.2;0
+claude;129;Spirited Away;theme;family;3;0.6;1
+claude;129;Spirited Away;theme;good versus evil;3;0.6;0
+claude;129;Spirited Away;theme;sacrifice;3;0.6;0
+claude;129;Spirited Away;theme;grief;2;0.4;0
+claude;129;Spirited Away;theme;redemption;2;0.4;0
+claude;129;Spirited Away;timePeriod;far future;1;0.2;0
+claude;2062;Ratatouille;narrativeLocation;Paris;3;0.6;1
+claude;2062;Ratatouille;narrativeLocation;France;2;0.4;1
+claude;2062;Ratatouille;plotEvent;betrayal;4;0.8;0
+claude;2062;Ratatouille;plotEvent;heist;3;0.6;0
+claude;2062;Ratatouille;plotEvent;competition;1;0.2;0
+claude;2062;Ratatouille;plotEvent;epidemic;1;0.2;0
+claude;2062;Ratatouille;plotEvent;invasion;1;0.2;0
+claude;2062;Ratatouille;protagonistAgeGroup;young adult;3;0.6;0
+claude;2062;Ratatouille;protagonistAgeGroup;adult;2;0.4;0
+claude;2062;Ratatouille;protagonistGoal;success;4;0.8;1
+claude;2062;Ratatouille;protagonistGoal;love;3;0.6;0
+claude;2062;Ratatouille;protagonistGoal;rescue;1;0.2;0
+claude;2062;Ratatouille;protagonistGoal;uncover the truth;1;0.2;0
+claude;2062;Ratatouille;protagonistOccupation;assassin;3;0.6;0
+claude;2062;Ratatouille;protagonistOccupation;businessperson;2;0.4;0
+claude;2062;Ratatouille;protagonistOccupation;doctor;2;0.4;0
+claude;2062;Ratatouille;protagonistOccupation;musician;2;0.4;0
+claude;2062;Ratatouille;protagonistOccupation;student;1;0.2;0
+claude;2062;Ratatouille;settingEnvironment;urban;4;0.8;1
+claude;2062;Ratatouille;settingEnvironment;fantasy world;1;0.2;0
+claude;2062;Ratatouille;settingEnvironment;rural;1;0.2;0
+claude;2062;Ratatouille;theme;family;4;0.8;1
+claude;2062;Ratatouille;theme;ambition;2;0.4;1
+claude;2062;Ratatouille;theme;freedom;2;0.4;0
+claude;2062;Ratatouille;theme;love;2;0.4;0
+claude;2062;Ratatouille;theme;friendship;1;0.2;1
+claude;2062;Ratatouille;theme;good versus evil;1;0.2;0
+claude;2062;Ratatouille;theme;loyalty;1;0.2;0
+claude;2062;Ratatouille;timePeriod;present day;2;0.4;0
+claude;1891;The Empire Strikes Back;antagonistType;corrupt official;5;1.0;0
+claude;1891;The Empire Strikes Back;antagonistType;supervillain;5;1.0;1
+claude;1891;The Empire Strikes Back;narrativeLocation;United States;5;1.0;0
+claude;1891;The Empire Strikes Back;narrativeLocation;France;1;0.2;0
+claude;1891;The Empire Strikes Back;narrativeLocation;Germany;1;0.2;0
+claude;1891;The Empire Strikes Back;narrativeLocation;Japan;1;0.2;0
+claude;1891;The Empire Strikes Back;narrativeLocation;Los Angeles;1;0.2;0
+claude;1891;The Empire Strikes Back;plotEvent;betrayal;5;1.0;1
+claude;1891;The Empire Strikes Back;plotEvent;kidnapping;5;1.0;1
+claude;1891;The Empire Strikes Back;plotEvent;murder;2;0.4;0
+claude;1891;The Empire Strikes Back;plotEvent;invasion;1;0.2;0
+claude;1891;The Empire Strikes Back;plotEvent;prison escape;1;0.2;0
+claude;1891;The Empire Strikes Back;protagonistAgeGroup;adult;3;0.6;0
+claude;1891;The Empire Strikes Back;protagonistAgeGroup;young adult;2;0.4;0
+claude;1891;The Empire Strikes Back;protagonistAgeGroup;teenager;1;0.2;0
+claude;1891;The Empire Strikes Back;protagonistGoal;justice;4;0.8;0
+claude;1891;The Empire Strikes Back;protagonistGoal;rescue;4;0.8;0
+claude;1891;The Empire Strikes Back;protagonistGoal;revenge;2;0.4;0
+claude;1891;The Empire Strikes Back;protagonistGoal;return home;1;0.2;0
+claude;1891;The Empire Strikes Back;protagonistOccupation;journalist;4;0.8;0
+claude;1891;The Empire Strikes Back;protagonistOccupation;astronaut;1;0.2;0
+claude;1891;The Empire Strikes Back;protagonistOccupation;detective;1;0.2;0
+claude;1891;The Empire Strikes Back;protagonistOccupation;lawyer;1;0.2;0
+claude;1891;The Empire Strikes Back;settingEnvironment;urban;4;0.8;0
+claude;1891;The Empire Strikes Back;settingEnvironment;rural;1;0.2;0
+claude;1891;The Empire Strikes Back;theme;good versus evil;5;1.0;1
+claude;1891;The Empire Strikes Back;theme;freedom;2;0.4;0
+claude;1891;The Empire Strikes Back;theme;family;1;0.2;0
+claude;1891;The Empire Strikes Back;theme;redemption;1;0.2;0
+claude;1891;The Empire Strikes Back;timePeriod;late 20th century;3;0.6;0
+claude;1891;The Empire Strikes Back;timePeriod;present day;1;0.2;0
+claude;77338;The Intouchables;narrativeLocation;France;4;0.8;0
+claude;77338;The Intouchables;plotEvent;heist;2;0.4;0
+claude;77338;The Intouchables;plotEvent;invasion;1;0.2;0
+claude;77338;The Intouchables;plotEvent;investigation;1;0.2;0
+claude;77338;The Intouchables;protagonistAgeGroup;adult;2;0.4;1
+claude;77338;The Intouchables;protagonistGoal;justice;2;0.4;0
+claude;77338;The Intouchables;protagonistGoal;love;2;0.4;0
+claude;77338;The Intouchables;protagonistGoal;protect someone;1;0.2;0
+claude;77338;The Intouchables;protagonistGoal;rescue;1;0.2;0
+claude;77338;The Intouchables;protagonistOccupation;police officer;4;0.8;0
+claude;77338;The Intouchables;protagonistOccupation;businessperson;1;0.2;0
+claude;77338;The Intouchables;settingEnvironment;urban;2;0.4;0
+claude;77338;The Intouchables;settingEnvironment;small town;1;0.2;0
+claude;77338;The Intouchables;theme;family;3;0.6;0
+claude;77338;The Intouchables;theme;corruption;2;0.4;0
+claude;77338;The Intouchables;theme;freedom;1;0.2;0
+claude;77338;The Intouchables;theme;good versus evil;1;0.2;0
+claude;101299;The Hunger Games: Catching Fire;antagonistType;corrupt official;4;0.8;0
+claude;101299;The Hunger Games: Catching Fire;antagonistType;government;3;0.6;1
+claude;101299;The Hunger Games: Catching Fire;antagonistType;supervillain;2;0.4;0
+claude;101299;The Hunger Games: Catching Fire;narrativeLocation;United States;5;1.0;0
+claude;101299;The Hunger Games: Catching Fire;plotEvent;invasion;4;0.8;0
+claude;101299;The Hunger Games: Catching Fire;plotEvent;death of a loved one;2;0.4;0
+claude;101299;The Hunger Games: Catching Fire;plotEvent;heist;2;0.4;0
+claude;101299;The Hunger Games: Catching Fire;plotEvent;trial;2;0.4;0
+claude;101299;The Hunger Games: Catching Fire;protagonistAgeGroup;adult;3;0.6;0
+claude;101299;The Hunger Games: Catching Fire;protagonistAgeGroup;young adult;1;0.2;0
+claude;101299;The Hunger Games: Catching Fire;protagonistGoal;rescue;4;0.8;0
+claude;101299;The Hunger Games: Catching Fire;protagonistGoal;justice;2;0.4;0
+claude;101299;The Hunger Games: Catching Fire;protagonistGoal;protect someone;2;0.4;0
+claude;101299;The Hunger Games: Catching Fire;protagonistGoal;freedom;1;0.2;0
+claude;101299;The Hunger Games: Catching Fire;protagonistGoal;love;1;0.2;0
+claude;101299;The Hunger Games: Catching Fire;protagonistGoal;revenge;1;0.2;0
+claude;101299;The Hunger Games: Catching Fire;protagonistGoal;survival;1;0.2;1
+claude;101299;The Hunger Games: Catching Fire;protagonistOccupation;detective;3;0.6;0
+claude;101299;The Hunger Games: Catching Fire;protagonistOccupation;politician;3;0.6;0
+claude;101299;The Hunger Games: Catching Fire;protagonistOccupation;athlete;2;0.4;0
+claude;101299;The Hunger Games: Catching Fire;protagonistOccupation;assassin;1;0.2;0
+claude;101299;The Hunger Games: Catching Fire;protagonistOccupation;student;1;0.2;0
+claude;101299;The Hunger Games: Catching Fire;settingEnvironment;urban;3;0.6;0
+claude;101299;The Hunger Games: Catching Fire;settingEnvironment;rural;1;0.2;0
+claude;101299;The Hunger Games: Catching Fire;theme;good versus evil;4;0.8;0
+claude;101299;The Hunger Games: Catching Fire;theme;corruption;3;0.6;0
+claude;101299;The Hunger Games: Catching Fire;theme;ambition;2;0.4;0
+claude;101299;The Hunger Games: Catching Fire;theme;freedom;2;0.4;1
+claude;101299;The Hunger Games: Catching Fire;theme;faith;1;0.2;0
+claude;101299;The Hunger Games: Catching Fire;timePeriod;late 20th century;2;0.4;0
+claude;76338;Thor: The Dark World;antagonistType;corrupt official;5;1.0;0
+claude;76338;Thor: The Dark World;antagonistType;supernatural entity;5;1.0;1
+claude;76338;Thor: The Dark World;antagonistType;supervillain;2;0.4;1
+claude;76338;Thor: The Dark World;antagonistType;criminal organisation;1;0.2;0
+claude;76338;Thor: The Dark World;narrativeLocation;Australia;5;1.0;0
+claude;76338;Thor: The Dark World;narrativeLocation;United States;2;0.4;0
+claude;76338;Thor: The Dark World;narrativeLocation;United Kingdom;1;0.2;0
+claude;76338;Thor: The Dark World;plotEvent;invasion;5;1.0;0
+claude;76338;Thor: The Dark World;plotEvent;war;3;0.6;0
+claude;76338;Thor: The Dark World;plotEvent;betrayal;2;0.4;0
+claude;76338;Thor: The Dark World;plotEvent;time travel;2;0.4;0
+claude;76338;Thor: The Dark World;protagonistAgeGroup;adult;5;1.0;0
+claude;76338;Thor: The Dark World;protagonistGoal;save the world;5;1.0;1
+claude;76338;Thor: The Dark World;protagonistGoal;revenge;3;0.6;0
+claude;76338;Thor: The Dark World;protagonistGoal;protect someone;2;0.4;0
+claude;76338;Thor: The Dark World;protagonistGoal;justice;1;0.2;0
+claude;76338;Thor: The Dark World;protagonistGoal;rescue;1;0.2;0
+claude;76338;Thor: The Dark World;protagonistOccupation;soldier;4;0.8;0
+claude;76338;Thor: The Dark World;protagonistOccupation;astronaut;2;0.4;0
+claude;76338;Thor: The Dark World;protagonistOccupation;lawyer;1;0.2;0
+claude;76338;Thor: The Dark World;protagonistOccupation;spy;1;0.2;0
+claude;76338;Thor: The Dark World;settingEnvironment;fantasy world;3;0.6;0
+claude;76338;Thor: The Dark World;settingEnvironment;urban;3;0.6;0
+claude;76338;Thor: The Dark World;settingEnvironment;outer space;1;0.2;1
+claude;76338;Thor: The Dark World;theme;good versus evil;5;1.0;0
+claude;76338;Thor: The Dark World;theme;love;2;0.4;1
+claude;76338;Thor: The Dark World;theme;sacrifice;2;0.4;1
+claude;76338;Thor: The Dark World;theme;family;1;0.2;0
+claude;76338;Thor: The Dark World;theme;grief;1;0.2;0
+claude;76338;Thor: The Dark World;timePeriod;early 20th century;2;0.4;0
+claude;76338;Thor: The Dark World;timePeriod;present day;2;0.4;0
+claude;274;The Silence of the Lambs;antagonistType;serial killer;4;0.8;1
+claude;274;The Silence of the Lambs;antagonistType;supervillain;4;0.8;0
+claude;274;The Silence of the Lambs;antagonistType;corrupt official;3;0.6;0
+claude;274;The Silence of the Lambs;antagonistType;supernatural entity;1;0.2;0
+claude;274;The Silence of the Lambs;narrativeLocation;United States;4;0.8;1
+claude;274;The Silence of the Lambs;plotEvent;murder;5;1.0;0
+claude;274;The Silence of the Lambs;plotEvent;investigation;4;0.8;1
+claude;274;The Silence of the Lambs;plotEvent;kidnapping;2;0.4;0
+claude;274;The Silence of the Lambs;plotEvent;invasion;1;0.2;0
+claude;274;The Silence of the Lambs;plotEvent;terrorist attack;1;0.2;0
+claude;274;The Silence of the Lambs;protagonistAgeGroup;young adult;3;0.6;1
+claude;274;The Silence of the Lambs;protagonistAgeGroup;adult;2;0.4;0
+claude;274;The Silence of the Lambs;protagonistGoal;justice;5;1.0;0
+claude;274;The Silence of the Lambs;protagonistGoal;rescue;4;0.8;0
+claude;274;The Silence of the Lambs;protagonistGoal;uncover the truth;2;0.4;1
+claude;274;The Silence of the Lambs;protagonistOccupation;detective;5;1.0;1
+claude;274;The Silence of the Lambs;protagonistOccupation;police officer;1;0.2;1
+claude;274;The Silence of the Lambs;protagonistOccupation;student;1;0.2;1
+claude;274;The Silence of the Lambs;settingEnvironment;urban;4;0.8;0
+claude;274;The Silence of the Lambs;settingEnvironment;rural;1;0.2;0
+claude;274;The Silence of the Lambs;theme;good versus evil;5;1.0;0
+claude;274;The Silence of the Lambs;theme;grief;3;0.6;0
+claude;274;The Silence of the Lambs;theme;corruption;1;0.2;0
+claude;274;The Silence of the Lambs;theme;sacrifice;1;0.2;0
+claude;274;The Silence of the Lambs;timePeriod;late 20th century;2;0.4;0
+claude;381288;Split;antagonistType;supernatural entity;3;0.6;0
+claude;381288;Split;antagonistType;corrupt official;2;0.4;0
+claude;381288;Split;antagonistType;supervillain;2;0.4;0
+claude;381288;Split;antagonistType;artificial intelligence;1;0.2;0
+claude;381288;Split;antagonistType;serial killer;1;0.2;0
+claude;381288;Split;narrativeLocation;United States;5;1.0;0
+claude;381288;Split;plotEvent;invasion;5;1.0;0
+claude;381288;Split;plotEvent;war;3;0.6;0
+claude;381288;Split;plotEvent;kidnapping;2;0.4;1
+claude;381288;Split;plotEvent;betrayal;1;0.2;0
+claude;381288;Split;protagonistAgeGroup;adult;4;0.8;0
+claude;381288;Split;protagonistAgeGroup;young adult;1;0.2;0
+claude;381288;Split;protagonistGoal;rescue;3;0.6;0
+claude;381288;Split;protagonistGoal;survival;3;0.6;1
+claude;381288;Split;protagonistGoal;escape;1;0.2;1
+claude;381288;Split;protagonistOccupation;criminal;2;0.4;0
+claude;381288;Split;protagonistOccupation;spy;2;0.4;0
+claude;381288;Split;protagonistOccupation;assassin;1;0.2;0
+claude;381288;Split;protagonistOccupation;doctor;1;0.2;0
+claude;381288;Split;settingEnvironment;urban;5;1.0;0
+claude;381288;Split;theme;good versus evil;5;1.0;0
+claude;381288;Split;theme;sacrifice;1;0.2;0
+claude;381288;Split;timePeriod;present day;4;0.8;0
+claude;18785;The Hangover;narrativeLocation;United States;5;1.0;0
+claude;18785;The Hangover;plotEvent;betrayal;5;1.0;0
+claude;18785;The Hangover;plotEvent;competition;1;0.2;0
+claude;18785;The Hangover;plotEvent;death of a loved one;1;0.2;0
+claude;18785;The Hangover;plotEvent;heist;1;0.2;0
+claude;18785;The Hangover;plotEvent;natural disaster;1;0.2;0
+claude;18785;The Hangover;protagonistAgeGroup;adult;3;0.6;1
+claude;18785;The Hangover;protagonistAgeGroup;young adult;2;0.4;0
+claude;18785;The Hangover;protagonistGoal;return home;2;0.4;0
+claude;18785;The Hangover;protagonistGoal;escape;1;0.2;0
+claude;18785;The Hangover;protagonistGoal;love;1;0.2;0
+claude;18785;The Hangover;protagonistGoal;rescue;1;0.2;1
+claude;18785;The Hangover;protagonistGoal;success;1;0.2;0
+claude;18785;The Hangover;protagonistGoal;survival;1;0.2;0
+claude;18785;The Hangover;protagonistOccupation;businessperson;4;0.8;0
+claude;18785;The Hangover;protagonistOccupation;student;2;0.4;0
+claude;18785;The Hangover;protagonistOccupation;police officer;1;0.2;0
+claude;18785;The Hangover;settingEnvironment;urban;4;0.8;0
+claude;18785;The Hangover;theme;ambition;2;0.4;0
+claude;18785;The Hangover;theme;friendship;2;0.4;1
+claude;18785;The Hangover;theme;coming of age;1;0.2;0
+claude;18785;The Hangover;theme;corruption;1;0.2;0
+claude;18785;The Hangover;theme;good versus evil;1;0.2;0
+claude;18785;The Hangover;timePeriod;present day;1;0.2;0
+claude;269149;Zootopia;antagonistType;corrupt official;1;0.2;0
+claude;269149;Zootopia;antagonistType;criminal organisation;1;0.2;0
+claude;269149;Zootopia;narrativeLocation;United States;5;1.0;0
+claude;269149;Zootopia;narrativeLocation;New York City;1;0.2;0
+claude;269149;Zootopia;plotEvent;investigation;3;0.6;1
+claude;269149;Zootopia;plotEvent;heist;2;0.4;0
+claude;269149;Zootopia;plotEvent;competition;1;0.2;0
+claude;269149;Zootopia;plotEvent;murder;1;0.2;0
+claude;269149;Zootopia;protagonistAgeGroup;adult;4;0.8;0
+claude;269149;Zootopia;protagonistAgeGroup;young adult;2;0.4;0
+claude;269149;Zootopia;protagonistGoal;justice;4;0.8;1
+claude;269149;Zootopia;protagonistGoal;success;2;0.4;1
+claude;269149;Zootopia;protagonistGoal;uncover the truth;2;0.4;1
+claude;269149;Zootopia;protagonistGoal;rescue;1;0.2;0
+claude;269149;Zootopia;protagonistGoal;save the world;1;0.2;0
+claude;269149;Zootopia;protagonistOccupation;police officer;5;1.0;1
+claude;269149;Zootopia;protagonistOccupation;detective;3;0.6;0
+claude;269149;Zootopia;settingEnvironment;urban;5;1.0;1
+claude;269149;Zootopia;theme;good versus evil;5;1.0;0
+claude;269149;Zootopia;theme;corruption;1;0.2;0
+claude;269149;Zootopia;theme;freedom;1;0.2;0
+claude;269149;Zootopia;theme;friendship;1;0.2;1
+claude;269149;Zootopia;theme;social class;1;0.2;0
+claude;269149;Zootopia;timePeriod;present day;3;0.6;0
+claude;313369;La La Land;narrativeLocation;Los Angeles;4;0.8;1
+claude;313369;La La Land;narrativeLocation;United States;1;0.2;1
+claude;313369;La La Land;plotEvent;betrayal;5;1.0;0
+claude;313369;La La Land;plotEvent;death of a loved one;4;0.8;0
+claude;313369;La La Land;protagonistAgeGroup;adult;5;1.0;1
+claude;313369;La La Land;protagonistAgeGroup;young adult;1;0.2;1
+claude;313369;La La Land;protagonistGoal;love;4;0.8;1
+claude;313369;La La Land;protagonistGoal;success;3;0.6;1
+claude;313369;La La Land;protagonistGoal;survival;2;0.4;0
+claude;313369;La La Land;protagonistGoal;protect someone;1;0.2;0
+claude;313369;La La Land;protagonistGoal;return home;1;0.2;0
+claude;313369;La La Land;protagonistOccupation;musician;5;1.0;1
+claude;313369;La La Land;protagonistOccupation;businessperson;2;0.4;0
+claude;313369;La La Land;protagonistOccupation;assassin;1;0.2;0
+claude;313369;La La Land;protagonistOccupation;astronaut;1;0.2;0
+claude;313369;La La Land;settingEnvironment;urban;4;0.8;1
+claude;313369;La La Land;settingEnvironment;small town;2;0.4;0
+claude;313369;La La Land;settingEnvironment;rural;1;0.2;0
+claude;313369;La La Land;theme;love;5;1.0;1
+claude;313369;La La Land;theme;ambition;4;0.8;1
+claude;313369;La La Land;theme;redemption;1;0.2;0
+claude;313369;La La Land;theme;sacrifice;1;0.2;0
+claude;205596;The Imitation Game;narrativeLocation;United Kingdom;5;1.0;1
+claude;205596;The Imitation Game;plotEvent;war;4;0.8;1
+claude;205596;The Imitation Game;plotEvent;invasion;1;0.2;0
+claude;205596;The Imitation Game;plotEvent;time travel;1;0.2;0
+claude;205596;The Imitation Game;protagonistAgeGroup;adult;5;1.0;1
+claude;205596;The Imitation Game;protagonistGoal;save the world;5;1.0;0
+claude;205596;The Imitation Game;protagonistGoal;justice;3;0.6;0
+claude;205596;The Imitation Game;protagonistOccupation;scientist;5;1.0;1
+claude;205596;The Imitation Game;settingEnvironment;urban;4;0.8;0
+claude;205596;The Imitation Game;settingEnvironment;rural;1;0.2;0
+claude;205596;The Imitation Game;theme;good versus evil;5;1.0;0
+claude;205596;The Imitation Game;theme;corruption;3;0.6;0
+claude;205596;The Imitation Game;timePeriod;World War II;5;1.0;1
+claude;198663;The Maze Runner;narrativeLocation;United States;4;0.8;0
+claude;198663;The Maze Runner;plotEvent;invasion;4;0.8;0
+claude;198663;The Maze Runner;plotEvent;betrayal;2;0.4;0
+claude;198663;The Maze Runner;plotEvent;investigation;2;0.4;0
+claude;198663;The Maze Runner;plotEvent;kidnapping;2;0.4;0
+claude;198663;The Maze Runner;plotEvent;murder;1;0.2;0
+claude;198663;The Maze Runner;plotEvent;prison escape;1;0.2;1
+claude;198663;The Maze Runner;protagonistAgeGroup;teenager;4;0.8;1
+claude;198663;The Maze Runner;protagonistGoal;escape;5;1.0;1
+claude;198663;The Maze Runner;protagonistGoal;rescue;4;0.8;0
+claude;198663;The Maze Runner;protagonistGoal;save the world;1;0.2;0
+claude;198663;The Maze Runner;protagonistGoal;uncover the truth;1;0.2;1
+claude;198663;The Maze Runner;protagonistOccupation;student;4;0.8;0
+claude;198663;The Maze Runner;settingEnvironment;rural;2;0.4;0
+claude;198663;The Maze Runner;settingEnvironment;at sea;1;0.2;0
+claude;198663;The Maze Runner;settingEnvironment;jungle;1;0.2;0
+claude;198663;The Maze Runner;settingEnvironment;suburban;1;0.2;0
+claude;198663;The Maze Runner;theme;good versus evil;3;0.6;0
+claude;198663;The Maze Runner;theme;coming of age;2;0.4;0
+claude;198663;The Maze Runner;theme;freedom;1;0.2;1
+claude;198663;The Maze Runner;timePeriod;early 20th century;1;0.2;0

@@ -1,0 +1,1605 @@
+{
+  "runs": {
+    "S1_base_mixed_dev": {
+      "questions": 75,
+      "hits1": 0.0533,
+      "f1": 0.0519,
+      "precision": 0.0483,
+      "recall": 0.0667,
+      "answered": 0.1067,
+      "hallucination_rate": 0.0,
+      "faithfulness": 1.0,
+      "calls_per_question": 1.0,
+      "seconds_per_question": 8.96,
+      "errors": 0
+    },
+    "S1_base_template_dev": {
+      "questions": 45,
+      "hits1": 0.3556,
+      "f1": 0.3556,
+      "precision": 0.3556,
+      "recall": 0.3556,
+      "answered": 0.4889,
+      "hallucination_rate": 0.0,
+      "faithfulness": 1.0,
+      "calls_per_question": 1.0,
+      "seconds_per_question": 11.68,
+      "errors": 0
+    },
+    "S1_enriched_mixed_dev": {
+      "questions": 75,
+      "hits1": 0.1067,
+      "f1": 0.1411,
+      "precision": 0.1269,
+      "recall": 0.18,
+      "answered": 0.3067,
+      "hallucination_rate": 0.0,
+      "faithfulness": 1.0,
+      "calls_per_question": 1.0,
+      "seconds_per_question": 9.33,
+      "errors": 0
+    },
+    "S1_enriched_template_dev": {
+      "questions": 45,
+      "hits1": 0.3333,
+      "f1": 0.3333,
+      "precision": 0.3333,
+      "recall": 0.3333,
+      "answered": 0.5111,
+      "hallucination_rate": 0.0,
+      "faithfulness": 1.0,
+      "calls_per_question": 1.0,
+      "seconds_per_question": 10.24,
+      "errors": 0
+    },
+    "S2_enriched_mixed_dev": {
+      "questions": 75,
+      "hits1": 0.2667,
+      "f1": 0.299,
+      "precision": 0.2588,
+      "recall": 0.6067,
+      "answered": 1.0,
+      "hallucination_rate": 0.0,
+      "faithfulness": 0.335,
+      "calls_per_question": 6.01,
+      "seconds_per_question": 94.63,
+      "errors": 0
+    },
+    "S3_base_mixed_dev": {
+      "questions": 75,
+      "hits1": 0.2133,
+      "f1": 0.2194,
+      "precision": 0.1935,
+      "recall": 0.3114,
+      "answered": 0.5467,
+      "hallucination_rate": 0.0,
+      "faithfulness": 1.0,
+      "calls_per_question": 2.0,
+      "seconds_per_question": 10.46,
+      "errors": 0
+    },
+    "S3_base_template_dev": {
+      "questions": 45,
+      "hits1": 0.5333,
+      "f1": 0.4802,
+      "precision": 0.496,
+      "recall": 0.4959,
+      "answered": 0.8444,
+      "hallucination_rate": 0.0,
+      "faithfulness": 0.8167,
+      "calls_per_question": 2.0,
+      "seconds_per_question": 12.54,
+      "errors": 0
+    },
+    "S3_enriched_mixed_dev": {
+      "questions": 75,
+      "hits1": 0.3867,
+      "f1": 0.378,
+      "precision": 0.371,
+      "recall": 0.4384,
+      "answered": 0.72,
+      "hallucination_rate": 0.0,
+      "faithfulness": 1.0,
+      "calls_per_question": 2.0,
+      "seconds_per_question": 22.1,
+      "errors": 0
+    },
+    "S3_enriched_template_dev": {
+      "questions": 45,
+      "hits1": 0.5333,
+      "f1": 0.5514,
+      "precision": 0.5741,
+      "recall": 0.5734,
+      "answered": 0.8889,
+      "hallucination_rate": 0.0,
+      "faithfulness": 0.8239,
+      "calls_per_question": 2.0,
+      "seconds_per_question": 16.8,
+      "errors": 0
+    }
+  },
+  "by_group": {
+    "S1_base_mixed_dev": {
+      "hops=2": {
+        "questions": 30,
+        "hits1": 0.0,
+        "f1": 0.0074,
+        "precision": 0.0042,
+        "recall": 0.0333,
+        "answered": 0.0333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 7.5
+      },
+      "hops=3": {
+        "questions": 45,
+        "hits1": 0.0889,
+        "f1": 0.0815,
+        "precision": 0.0778,
+        "recall": 0.0889,
+        "answered": 0.1556,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.93
+      },
+      "keyword_equivalent=False": {
+        "questions": 62,
+        "hits1": 0.0161,
+        "f1": 0.0143,
+        "precision": 0.0101,
+        "recall": 0.0323,
+        "answered": 0.0645,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 8.97
+      },
+      "keyword_equivalent=True": {
+        "questions": 13,
+        "hits1": 0.2308,
+        "f1": 0.2308,
+        "precision": 0.2308,
+        "recall": 0.2308,
+        "answered": 0.3077,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 8.89
+      },
+      "relation=antagonistType": {
+        "questions": 7,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": null,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 10.31
+      },
+      "relation=narrativeLocation": {
+        "questions": 9,
+        "hits1": 0.1111,
+        "f1": 0.1111,
+        "precision": 0.1111,
+        "recall": 0.1111,
+        "answered": 0.2222,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 8.02
+      },
+      "relation=plotEvent": {
+        "questions": 7,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.1429,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.33
+      },
+      "relation=protagonistAgeGroup": {
+        "questions": 7,
+        "hits1": 0.1429,
+        "f1": 0.0952,
+        "precision": 0.0714,
+        "recall": 0.1429,
+        "answered": 0.1429,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.24
+      },
+      "relation=protagonistGoal": {
+        "questions": 10,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": null,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.67
+      },
+      "relation=protagonistOccupation": {
+        "questions": 8,
+        "hits1": 0.125,
+        "f1": 0.125,
+        "precision": 0.125,
+        "recall": 0.125,
+        "answered": 0.25,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 10.57
+      },
+      "relation=settingEnvironment": {
+        "questions": 10,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": null,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 8.88
+      },
+      "relation=theme": {
+        "questions": 8,
+        "hits1": 0.125,
+        "f1": 0.1528,
+        "precision": 0.1406,
+        "recall": 0.25,
+        "answered": 0.25,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 7.31
+      },
+      "relation=timePeriod": {
+        "questions": 9,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": null,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 7.68
+      },
+      "template=act_directors": {
+        "questions": 15,
+        "hits1": 0.2,
+        "f1": 0.1778,
+        "precision": 0.1667,
+        "recall": 0.2,
+        "answered": 0.2667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 10.57
+      },
+      "template=act_films": {
+        "questions": 15,
+        "hits1": 0.0,
+        "f1": 0.0148,
+        "precision": 0.0083,
+        "recall": 0.0667,
+        "answered": 0.0667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 7.42
+      },
+      "template=dir_actors": {
+        "questions": 15,
+        "hits1": 0.0667,
+        "f1": 0.0667,
+        "precision": 0.0667,
+        "recall": 0.0667,
+        "answered": 0.0667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.2
+      },
+      "template=dir_films": {
+        "questions": 15,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": null,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 7.59
+      },
+      "template=film_cast_films": {
+        "questions": 15,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.1333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 10.01
+      }
+    },
+    "S1_base_template_dev": {
+      "hops=1": {
+        "questions": 15,
+        "hits1": 0.8,
+        "f1": 0.8,
+        "precision": 0.8,
+        "recall": 0.8,
+        "answered": 0.8,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 5.86
+      },
+      "hops=2": {
+        "questions": 15,
+        "hits1": 0.2,
+        "f1": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "answered": 0.5333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 10.85
+      },
+      "hops=3": {
+        "questions": 15,
+        "hits1": 0.0667,
+        "f1": 0.0667,
+        "precision": 0.0667,
+        "recall": 0.0667,
+        "answered": 0.1333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 18.32
+      }
+    },
+    "S1_enriched_mixed_dev": {
+      "hops=2": {
+        "questions": 30,
+        "hits1": 0.0667,
+        "f1": 0.1422,
+        "precision": 0.125,
+        "recall": 0.1833,
+        "answered": 0.2,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 8.04
+      },
+      "hops=3": {
+        "questions": 45,
+        "hits1": 0.1333,
+        "f1": 0.1403,
+        "precision": 0.1281,
+        "recall": 0.1778,
+        "answered": 0.3778,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 10.2
+      },
+      "keyword_equivalent=False": {
+        "questions": 62,
+        "hits1": 0.1129,
+        "f1": 0.1545,
+        "precision": 0.1374,
+        "recall": 0.2016,
+        "answered": 0.3387,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.21
+      },
+      "keyword_equivalent=True": {
+        "questions": 13,
+        "hits1": 0.0769,
+        "f1": 0.0769,
+        "precision": 0.0769,
+        "recall": 0.0769,
+        "answered": 0.1538,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.93
+      },
+      "relation=antagonistType": {
+        "questions": 7,
+        "hits1": 0.0,
+        "f1": 0.0952,
+        "precision": 0.0714,
+        "recall": 0.1429,
+        "answered": 0.4286,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 8.83
+      },
+      "relation=narrativeLocation": {
+        "questions": 9,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": null,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.61
+      },
+      "relation=plotEvent": {
+        "questions": 7,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.2857,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.55
+      },
+      "relation=protagonistAgeGroup": {
+        "questions": 7,
+        "hits1": 0.2857,
+        "f1": 0.2381,
+        "precision": 0.2143,
+        "recall": 0.2857,
+        "answered": 0.2857,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.98
+      },
+      "relation=protagonistGoal": {
+        "questions": 10,
+        "hits1": 0.0,
+        "f1": 0.1333,
+        "precision": 0.1,
+        "recall": 0.2,
+        "answered": 0.3,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 7.65
+      },
+      "relation=protagonistOccupation": {
+        "questions": 8,
+        "hits1": 0.375,
+        "f1": 0.4083,
+        "precision": 0.4062,
+        "recall": 0.4375,
+        "answered": 0.5,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 10.42
+      },
+      "relation=settingEnvironment": {
+        "questions": 10,
+        "hits1": 0.0,
+        "f1": 0.0848,
+        "precision": 0.06,
+        "recall": 0.2,
+        "answered": 0.4,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 10.31
+      },
+      "relation=theme": {
+        "questions": 8,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.125,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.01
+      },
+      "relation=timePeriod": {
+        "questions": 9,
+        "hits1": 0.3333,
+        "f1": 0.3111,
+        "precision": 0.2963,
+        "recall": 0.3333,
+        "answered": 0.4444,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 8.89
+      },
+      "template=act_directors": {
+        "questions": 15,
+        "hits1": 0.2667,
+        "f1": 0.2889,
+        "precision": 0.2667,
+        "recall": 0.3333,
+        "answered": 0.5333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 11.96
+      },
+      "template=act_films": {
+        "questions": 15,
+        "hits1": 0.1333,
+        "f1": 0.2844,
+        "precision": 0.25,
+        "recall": 0.3667,
+        "answered": 0.4,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 8.34
+      },
+      "template=dir_actors": {
+        "questions": 15,
+        "hits1": 0.0,
+        "f1": 0.0121,
+        "precision": 0.0067,
+        "recall": 0.0667,
+        "answered": 0.0667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.37
+      },
+      "template=dir_films": {
+        "questions": 15,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": null,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 7.75
+      },
+      "template=film_cast_films": {
+        "questions": 15,
+        "hits1": 0.1333,
+        "f1": 0.12,
+        "precision": 0.1111,
+        "recall": 0.1333,
+        "answered": 0.5333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 9.25
+      }
+    },
+    "S1_enriched_template_dev": {
+      "hops=1": {
+        "questions": 15,
+        "hits1": 0.8,
+        "f1": 0.8,
+        "precision": 0.8,
+        "recall": 0.8,
+        "answered": 0.8,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 5.59
+      },
+      "hops=2": {
+        "questions": 15,
+        "hits1": 0.2,
+        "f1": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "answered": 0.6,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 8.58
+      },
+      "hops=3": {
+        "questions": 15,
+        "hits1": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "answered": 0.1333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 1.0,
+        "seconds_per_question": 16.55
+      }
+    },
+    "S2_enriched_mixed_dev": {
+      "hops=2": {
+        "questions": 30,
+        "hits1": 0.5333,
+        "f1": 0.5951,
+        "precision": 0.5302,
+        "recall": 0.85,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.4603,
+        "calls_per_question": 5.03,
+        "seconds_per_question": 94.77
+      },
+      "hops=3": {
+        "questions": 45,
+        "hits1": 0.0889,
+        "f1": 0.1016,
+        "precision": 0.0779,
+        "recall": 0.4444,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.3295,
+        "calls_per_question": 6.67,
+        "seconds_per_question": 94.53
+      },
+      "keyword_equivalent=False": {
+        "questions": 62,
+        "hits1": 0.2903,
+        "f1": 0.3032,
+        "precision": 0.268,
+        "recall": 0.5887,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.3316,
+        "calls_per_question": 6.0,
+        "seconds_per_question": 96.34
+      },
+      "keyword_equivalent=True": {
+        "questions": 13,
+        "hits1": 0.1538,
+        "f1": 0.2788,
+        "precision": 0.2148,
+        "recall": 0.6923,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.3974,
+        "calls_per_question": 6.08,
+        "seconds_per_question": 86.44
+      },
+      "relation=antagonistType": {
+        "questions": 7,
+        "hits1": 0.2857,
+        "f1": 0.3173,
+        "precision": 0.2546,
+        "recall": 0.8571,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.2553,
+        "calls_per_question": 6.0,
+        "seconds_per_question": 105.85
+      },
+      "relation=narrativeLocation": {
+        "questions": 9,
+        "hits1": 0.2222,
+        "f1": 0.2311,
+        "precision": 0.2268,
+        "recall": 0.4444,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.3089,
+        "calls_per_question": 6.44,
+        "seconds_per_question": 126.87
+      },
+      "relation=plotEvent": {
+        "questions": 7,
+        "hits1": 0.1429,
+        "f1": 0.2446,
+        "precision": 0.17,
+        "recall": 0.5714,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.5222,
+        "calls_per_question": 5.29,
+        "seconds_per_question": 75.09
+      },
+      "relation=protagonistAgeGroup": {
+        "questions": 7,
+        "hits1": 0.5714,
+        "f1": 0.381,
+        "precision": 0.3143,
+        "recall": 0.5714,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.5,
+        "calls_per_question": 6.57,
+        "seconds_per_question": 95.04
+      },
+      "relation=protagonistGoal": {
+        "questions": 10,
+        "hits1": 0.1,
+        "f1": 0.2751,
+        "precision": 0.21,
+        "recall": 0.9,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.1523,
+        "calls_per_question": 6.3,
+        "seconds_per_question": 93.62
+      },
+      "relation=protagonistOccupation": {
+        "questions": 8,
+        "hits1": 0.375,
+        "f1": 0.4614,
+        "precision": 0.439,
+        "recall": 0.6875,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.3368,
+        "calls_per_question": 6.0,
+        "seconds_per_question": 96.76
+      },
+      "relation=settingEnvironment": {
+        "questions": 10,
+        "hits1": 0.3,
+        "f1": 0.3255,
+        "precision": 0.2879,
+        "recall": 0.6,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.338,
+        "calls_per_question": 6.0,
+        "seconds_per_question": 88.58
+      },
+      "relation=theme": {
+        "questions": 8,
+        "hits1": 0.125,
+        "f1": 0.1429,
+        "precision": 0.1346,
+        "recall": 0.25,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.4754,
+        "calls_per_question": 6.12,
+        "seconds_per_question": 95.13
+      },
+      "relation=timePeriod": {
+        "questions": 9,
+        "hits1": 0.3333,
+        "f1": 0.3228,
+        "precision": 0.2922,
+        "recall": 0.5556,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.5612,
+        "calls_per_question": 5.33,
+        "seconds_per_question": 74.03
+      },
+      "template=act_directors": {
+        "questions": 15,
+        "hits1": 0.1333,
+        "f1": 0.1322,
+        "precision": 0.1062,
+        "recall": 0.2667,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.1899,
+        "calls_per_question": 6.47,
+        "seconds_per_question": 86.36
+      },
+      "template=act_films": {
+        "questions": 15,
+        "hits1": 0.3333,
+        "f1": 0.4347,
+        "precision": 0.3826,
+        "recall": 0.7667,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.3131,
+        "calls_per_question": 5.13,
+        "seconds_per_question": 135.32
+      },
+      "template=dir_actors": {
+        "questions": 15,
+        "hits1": 0.0667,
+        "f1": 0.1007,
+        "precision": 0.0848,
+        "recall": 0.4667,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.3105,
+        "calls_per_question": 6.87,
+        "seconds_per_question": 83.42
+      },
+      "template=dir_films": {
+        "questions": 15,
+        "hits1": 0.7333,
+        "f1": 0.7556,
+        "precision": 0.6778,
+        "recall": 0.9333,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 4.93,
+        "seconds_per_question": 54.22
+      },
+      "template=film_cast_films": {
+        "questions": 15,
+        "hits1": 0.0667,
+        "f1": 0.0718,
+        "precision": 0.0426,
+        "recall": 0.6,
+        "answered": 1.0,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.3726,
+        "calls_per_question": 6.67,
+        "seconds_per_question": 113.81
+      }
+    },
+    "S3_base_mixed_dev": {
+      "hops=2": {
+        "questions": 30,
+        "hits1": 0.2333,
+        "f1": 0.2241,
+        "precision": 0.1944,
+        "recall": 0.3,
+        "answered": 0.5,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 9.94
+      },
+      "hops=3": {
+        "questions": 45,
+        "hits1": 0.2,
+        "f1": 0.2162,
+        "precision": 0.1928,
+        "recall": 0.319,
+        "answered": 0.5778,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 10.81
+      },
+      "keyword_equivalent=False": {
+        "questions": 62,
+        "hits1": 0.1774,
+        "f1": 0.174,
+        "precision": 0.1453,
+        "recall": 0.28,
+        "answered": 0.5,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 10.56
+      },
+      "keyword_equivalent=True": {
+        "questions": 13,
+        "hits1": 0.3846,
+        "f1": 0.4359,
+        "precision": 0.4231,
+        "recall": 0.4615,
+        "answered": 0.7692,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 9.96
+      },
+      "relation=antagonistType": {
+        "questions": 7,
+        "hits1": 0.1429,
+        "f1": 0.1286,
+        "precision": 0.0833,
+        "recall": 0.2857,
+        "answered": 0.4286,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 11.83
+      },
+      "relation=narrativeLocation": {
+        "questions": 9,
+        "hits1": 0.1111,
+        "f1": 0.1852,
+        "precision": 0.1667,
+        "recall": 0.2222,
+        "answered": 0.3333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 9.5
+      },
+      "relation=plotEvent": {
+        "questions": 7,
+        "hits1": 0.2857,
+        "f1": 0.2143,
+        "precision": 0.1905,
+        "recall": 0.2857,
+        "answered": 0.8571,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 9.5
+      },
+      "relation=protagonistAgeGroup": {
+        "questions": 7,
+        "hits1": 0.1429,
+        "f1": 0.0952,
+        "precision": 0.0714,
+        "recall": 0.1429,
+        "answered": 0.4286,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 12.27
+      },
+      "relation=protagonistGoal": {
+        "questions": 10,
+        "hits1": 0.2,
+        "f1": 0.2062,
+        "precision": 0.231,
+        "recall": 0.3357,
+        "answered": 0.6,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 10.89
+      },
+      "relation=protagonistOccupation": {
+        "questions": 8,
+        "hits1": 0.125,
+        "f1": 0.1071,
+        "precision": 0.0938,
+        "recall": 0.125,
+        "answered": 0.25,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 11.0
+      },
+      "relation=settingEnvironment": {
+        "questions": 10,
+        "hits1": 0.4,
+        "f1": 0.3967,
+        "precision": 0.32,
+        "recall": 0.6,
+        "answered": 0.8,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 10.28
+      },
+      "relation=theme": {
+        "questions": 8,
+        "hits1": 0.25,
+        "f1": 0.2708,
+        "precision": 0.2292,
+        "recall": 0.375,
+        "answered": 0.5,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 9.25
+      },
+      "relation=timePeriod": {
+        "questions": 9,
+        "hits1": 0.2222,
+        "f1": 0.2963,
+        "precision": 0.2778,
+        "recall": 0.3333,
+        "answered": 0.6667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 10.01
+      },
+      "template=act_directors": {
+        "questions": 15,
+        "hits1": 0.2667,
+        "f1": 0.319,
+        "precision": 0.2667,
+        "recall": 0.4667,
+        "answered": 0.8,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 11.55
+      },
+      "template=act_films": {
+        "questions": 15,
+        "hits1": 0.1333,
+        "f1": 0.0905,
+        "precision": 0.0722,
+        "recall": 0.1333,
+        "answered": 0.3333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 10.5
+      },
+      "template=dir_actors": {
+        "questions": 15,
+        "hits1": 0.2667,
+        "f1": 0.2684,
+        "precision": 0.2689,
+        "recall": 0.3571,
+        "answered": 0.8,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 10.49
+      },
+      "template=dir_films": {
+        "questions": 15,
+        "hits1": 0.3333,
+        "f1": 0.3578,
+        "precision": 0.3167,
+        "recall": 0.4667,
+        "answered": 0.6667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 9.37
+      },
+      "template=film_cast_films": {
+        "questions": 15,
+        "hits1": 0.0667,
+        "f1": 0.0611,
+        "precision": 0.0429,
+        "recall": 0.1333,
+        "answered": 0.1333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 10.37
+      }
+    },
+    "S3_base_template_dev": {
+      "hops=1": {
+        "questions": 15,
+        "hits1": 0.6667,
+        "f1": 0.5841,
+        "precision": 0.6162,
+        "recall": 0.6267,
+        "answered": 0.8667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.4255,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 9.27
+      },
+      "hops=2": {
+        "questions": 15,
+        "hits1": 0.6667,
+        "f1": 0.6533,
+        "precision": 0.6667,
+        "recall": 0.6444,
+        "answered": 0.8667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.8824,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 11.67
+      },
+      "hops=3": {
+        "questions": 15,
+        "hits1": 0.2667,
+        "f1": 0.2033,
+        "precision": 0.2053,
+        "recall": 0.2167,
+        "answered": 0.8,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 16.69
+      }
+    },
+    "S3_enriched_mixed_dev": {
+      "hops=2": {
+        "questions": 30,
+        "hits1": 0.3333,
+        "f1": 0.3378,
+        "precision": 0.3222,
+        "recall": 0.3889,
+        "answered": 0.6,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 20.96
+      },
+      "hops=3": {
+        "questions": 45,
+        "hits1": 0.4222,
+        "f1": 0.4049,
+        "precision": 0.4035,
+        "recall": 0.4714,
+        "answered": 0.8,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 22.87
+      },
+      "keyword_equivalent=False": {
+        "questions": 62,
+        "hits1": 0.3871,
+        "f1": 0.382,
+        "precision": 0.3762,
+        "recall": 0.4497,
+        "answered": 0.7258,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 22.31
+      },
+      "keyword_equivalent=True": {
+        "questions": 13,
+        "hits1": 0.3846,
+        "f1": 0.359,
+        "precision": 0.3462,
+        "recall": 0.3846,
+        "answered": 0.6923,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 21.13
+      },
+      "relation=antagonistType": {
+        "questions": 7,
+        "hits1": 0.0,
+        "f1": 0.1,
+        "precision": 0.0635,
+        "recall": 0.2857,
+        "answered": 0.4286,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 23.7
+      },
+      "relation=narrativeLocation": {
+        "questions": 9,
+        "hits1": 0.5556,
+        "f1": 0.5185,
+        "precision": 0.5,
+        "recall": 0.5556,
+        "answered": 0.7778,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 21.18
+      },
+      "relation=plotEvent": {
+        "questions": 7,
+        "hits1": 0.2857,
+        "f1": 0.2381,
+        "precision": 0.1667,
+        "recall": 0.4286,
+        "answered": 0.8571,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 24.73
+      },
+      "relation=protagonistAgeGroup": {
+        "questions": 7,
+        "hits1": 0.4286,
+        "f1": 0.3333,
+        "precision": 0.2857,
+        "recall": 0.4286,
+        "answered": 0.8571,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 17.05
+      },
+      "relation=protagonistGoal": {
+        "questions": 10,
+        "hits1": 0.4,
+        "f1": 0.3353,
+        "precision": 0.4,
+        "recall": 0.3214,
+        "answered": 0.5,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 21.58
+      },
+      "relation=protagonistOccupation": {
+        "questions": 8,
+        "hits1": 0.5,
+        "f1": 0.475,
+        "precision": 0.5,
+        "recall": 0.4583,
+        "answered": 0.75,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 23.29
+      },
+      "relation=settingEnvironment": {
+        "questions": 10,
+        "hits1": 0.5,
+        "f1": 0.5,
+        "precision": 0.45,
+        "recall": 0.6,
+        "answered": 0.9,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 21.78
+      },
+      "relation=theme": {
+        "questions": 8,
+        "hits1": 0.25,
+        "f1": 0.25,
+        "precision": 0.25,
+        "recall": 0.25,
+        "answered": 0.5,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 21.16
+      },
+      "relation=timePeriod": {
+        "questions": 9,
+        "hits1": 0.4444,
+        "f1": 0.537,
+        "precision": 0.5794,
+        "recall": 0.5556,
+        "answered": 0.8889,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 24.41
+      },
+      "template=act_directors": {
+        "questions": 15,
+        "hits1": 0.3333,
+        "f1": 0.4,
+        "precision": 0.3667,
+        "recall": 0.4667,
+        "answered": 0.8667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 25.36
+      },
+      "template=act_films": {
+        "questions": 15,
+        "hits1": 0.2,
+        "f1": 0.1867,
+        "precision": 0.2,
+        "recall": 0.1778,
+        "answered": 0.4,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 22.25
+      },
+      "template=dir_actors": {
+        "questions": 15,
+        "hits1": 0.4667,
+        "f1": 0.4369,
+        "precision": 0.4439,
+        "recall": 0.5476,
+        "answered": 0.9333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 20.94
+      },
+      "template=dir_films": {
+        "questions": 15,
+        "hits1": 0.4667,
+        "f1": 0.4889,
+        "precision": 0.4444,
+        "recall": 0.6,
+        "answered": 0.8,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 19.66
+      },
+      "template=film_cast_films": {
+        "questions": 15,
+        "hits1": 0.4667,
+        "f1": 0.3778,
+        "precision": 0.4,
+        "recall": 0.4,
+        "answered": 0.6,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 22.3
+      }
+    },
+    "S3_enriched_template_dev": {
+      "hops=1": {
+        "questions": 15,
+        "hits1": 0.6667,
+        "f1": 0.711,
+        "precision": 0.7217,
+        "recall": 0.78,
+        "answered": 0.8667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.5333,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 13.62
+      },
+      "hops=2": {
+        "questions": 15,
+        "hits1": 0.6,
+        "f1": 0.5877,
+        "precision": 0.6,
+        "recall": 0.5778,
+        "answered": 0.9333,
+        "hallucination_rate": 0.0,
+        "faithfulness": 0.9434,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 17.98
+      },
+      "hops=3": {
+        "questions": 15,
+        "hits1": 0.3333,
+        "f1": 0.3554,
+        "precision": 0.4005,
+        "recall": 0.3623,
+        "answered": 0.8667,
+        "hallucination_rate": 0.0,
+        "faithfulness": 1.0,
+        "calls_per_question": 2.0,
+        "seconds_per_question": 18.79
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "hypothesis": "H1",
+      "questions": 75,
+      "a": "S1_base_mixed_dev",
+      "b": "S1_enriched_mixed_dev",
+      "metric": "f1",
+      "delta": 0.0892,
+      "ci95": [
+        0.0121,
+        0.1646
+      ],
+      "p_b_better": 0.989
+    },
+    {
+      "hypothesis": "H1",
+      "questions": 75,
+      "a": "S3_base_mixed_dev",
+      "b": "S3_enriched_mixed_dev",
+      "metric": "f1",
+      "delta": 0.1587,
+      "ci95": [
+        0.051,
+        0.267
+      ],
+      "p_b_better": 0.998
+    },
+    {
+      "hypothesis": "RQ2",
+      "questions": 75,
+      "a": "S1_enriched_mixed_dev",
+      "b": "S2_enriched_mixed_dev",
+      "metric": "f1",
+      "delta": 0.1579,
+      "ci95": [
+        0.0617,
+        0.2638
+      ],
+      "p_b_better": 0.9995
+    },
+    {
+      "hypothesis": "RQ2",
+      "questions": 75,
+      "a": "S1_enriched_mixed_dev",
+      "b": "S3_enriched_mixed_dev",
+      "metric": "f1",
+      "delta": 0.2369,
+      "ci95": [
+        0.1338,
+        0.3385
+      ],
+      "p_b_better": 1.0
+    },
+    {
+      "hypothesis": "RQ2",
+      "questions": 75,
+      "a": "S2_enriched_mixed_dev",
+      "b": "S3_enriched_mixed_dev",
+      "metric": "f1",
+      "delta": 0.079,
+      "ci95": [
+        -0.0337,
+        0.189
+      ],
+      "p_b_better": 0.9085
+    },
+    {
+      "hypothesis": "H1-control",
+      "questions": 45,
+      "a": "S1_base_template_dev",
+      "b": "S1_enriched_template_dev",
+      "metric": "f1",
+      "delta": -0.0222,
+      "ci95": [
+        -0.1111,
+        0.0444
+      ],
+      "p_b_better": 0.1785
+    },
+    {
+      "hypothesis": "H1-control",
+      "questions": 45,
+      "a": "S3_base_template_dev",
+      "b": "S3_enriched_template_dev",
+      "metric": "f1",
+      "delta": 0.0711,
+      "ci95": [
+        -0.0373,
+        0.1746
+      ],
+      "p_b_better": 0.91
+    },
+    {
+      "hypothesis": "RQ2",
+      "questions": 45,
+      "a": "S1_enriched_template_dev",
+      "b": "S3_enriched_template_dev",
+      "metric": "f1",
+      "delta": 0.218,
+      "ci95": [
+        0.0905,
+        0.3521
+      ],
+      "p_b_better": 1.0
+    }
+  ],
+  "risk_coverage": {
+    "S1_enriched_mixed_dev": [
+      {
+        "threshold": 0.0,
+        "coverage": 0.3067,
+        "risk": 0.6522,
+        "precision_answered": 0.4138,
+        "f1_all": 0.1411
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.3067,
+        "risk": 0.6522,
+        "precision_answered": 0.4138,
+        "f1_all": 0.1411
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.2933,
+        "risk": 0.6364,
+        "precision_answered": 0.4326,
+        "f1_all": 0.1411
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.28,
+        "risk": 0.619,
+        "precision_answered": 0.4603,
+        "f1_all": 0.1396
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.2533,
+        "risk": 0.5789,
+        "precision_answered": 0.5351,
+        "f1_all": 0.144
+      },
+      {
+        "threshold": 1.0,
+        "coverage": 0.2267,
+        "risk": 0.6471,
+        "precision_answered": 0.4804,
+        "f1_all": 0.1173
+      }
+    ],
+    "S2_enriched_mixed_dev": [
+      {
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "risk": 0.7333,
+        "precision_answered": 0.2588,
+        "f1_all": 0.299
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 1.0,
+        "risk": 0.7333,
+        "precision_answered": 0.2588,
+        "f1_all": 0.299
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.9733,
+        "risk": 0.726,
+        "precision_answered": 0.2689,
+        "f1_all": 0.3021
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.9467,
+        "risk": 0.7183,
+        "precision_answered": 0.2726,
+        "f1_all": 0.2935
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.92,
+        "risk": 0.7101,
+        "precision_answered": 0.2893,
+        "f1_all": 0.2982
+      },
+      {
+        "threshold": 1.0,
+        "coverage": 0.84,
+        "risk": 0.7619,
+        "precision_answered": 0.2402,
+        "f1_all": 0.2338
+      }
+    ],
+    "S3_enriched_mixed_dev": [
+      {
+        "threshold": 0.0,
+        "coverage": 0.72,
+        "risk": 0.463,
+        "precision_answered": 0.5153,
+        "f1_all": 0.378
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.72,
+        "risk": 0.463,
+        "precision_answered": 0.5153,
+        "f1_all": 0.378
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.6533,
+        "risk": 0.4286,
+        "precision_answered": 0.5509,
+        "f1_all": 0.3652
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.6533,
+        "risk": 0.4286,
+        "precision_answered": 0.5509,
+        "f1_all": 0.3607
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.6267,
+        "risk": 0.4468,
+        "precision_answered": 0.5424,
+        "f1_all": 0.3385
+      },
+      {
+        "threshold": 1.0,
+        "coverage": 0.4667,
+        "risk": 0.4286,
+        "precision_answered": 0.6093,
+        "f1_all": 0.2718
+      }
+    ]
+  }
+}

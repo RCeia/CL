@@ -1,0 +1,1815 @@
+{
+  "run_id": "ce4ad2feffd5",
+  "model": "gemma3:12b",
+  "samples_per_synopsis": 5,
+  "seed": 2026,
+  "population_by_support": {
+    "1": 145,
+    "2": 105,
+    "3": 72,
+    "4": 91,
+    "5": 551
+  },
+  "items": {
+    "P001": {
+      "movie_id": 102899,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/detective",
+      "value": "detective",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P002": {
+      "movie_id": 102899,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/present-day",
+      "value": "present day",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P003": {
+      "movie_id": 329865,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/investigation",
+      "value": "investigation",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P004": {
+      "movie_id": 329865,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/journalist",
+      "value": "journalist",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P005": {
+      "movie_id": 19995,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/outer-space",
+      "value": "outer space",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P006": {
+      "movie_id": 19995,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P007": {
+      "movie_id": 99861,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/supervillain",
+      "value": "supervillain",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P008": {
+      "movie_id": 99861,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/invasion",
+      "value": "invasion",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P009": {
+      "movie_id": 99861,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/urban",
+      "value": "urban",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P010": {
+      "movie_id": 99861,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P011": {
+      "movie_id": 299534,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/present-day",
+      "value": "present day",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P012": {
+      "movie_id": 299536,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/invasion",
+      "value": "invasion",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P013": {
+      "movie_id": 299536,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/war",
+      "value": "war",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P014": {
+      "movie_id": 299536,
+      "relation": "protagonistAgeGroup",
+      "concept": "http://example.org/kl/concept/age-group/adult",
+      "value": "adult",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P015": {
+      "movie_id": 299536,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/protection",
+      "value": "protect someone",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P016": {
+      "movie_id": 272,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P017": {
+      "movie_id": 272,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/family",
+      "value": "family",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P018": {
+      "movie_id": 284054,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/criminal-organisation",
+      "value": "criminal organisation",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P019": {
+      "movie_id": 284054,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/rival",
+      "value": "rival",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P020": {
+      "movie_id": 284054,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/save-the-world",
+      "value": "save the world",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P021": {
+      "movie_id": 284054,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P022": {
+      "movie_id": 271110,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/soldier",
+      "value": "soldier",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P023": {
+      "movie_id": 271110,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/present-day",
+      "value": "present day",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P024": {
+      "movie_id": 1771,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/criminal-organisation",
+      "value": "criminal organisation",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P025": {
+      "movie_id": 1771,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P026": {
+      "movie_id": 100402,
+      "relation": "narrativeLocation",
+      "concept": "http://example.org/kl/concept/location/united-states",
+      "value": "United States",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P027": {
+      "movie_id": 100402,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/protection",
+      "value": "protect someone",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P028": {
+      "movie_id": 100402,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P029": {
+      "movie_id": 100402,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P030": {
+      "movie_id": 354912,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P031": {
+      "movie_id": 354912,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/success",
+      "value": "success",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P032": {
+      "movie_id": 293660,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P033": {
+      "movie_id": 293660,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/murder",
+      "value": "murder",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P034": {
+      "movie_id": 293660,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/urban",
+      "value": "urban",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P035": {
+      "movie_id": 383498,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/rival",
+      "value": "rival",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P036": {
+      "movie_id": 383498,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/competition",
+      "value": "competition",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P037": {
+      "movie_id": 383498,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/investigation",
+      "value": "investigation",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P038": {
+      "movie_id": 383498,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/murder",
+      "value": "murder",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P039": {
+      "movie_id": 383498,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P040": {
+      "movie_id": 68718,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/investigation",
+      "value": "investigation",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P041": {
+      "movie_id": 68718,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/kidnapping",
+      "value": "kidnapping",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P042": {
+      "movie_id": 68718,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/corruption",
+      "value": "corruption",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P043": {
+      "movie_id": 68718,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/family",
+      "value": "family",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P044": {
+      "movie_id": 68718,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/freedom",
+      "value": "freedom",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P045": {
+      "movie_id": 284052,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/supervillain",
+      "value": "supervillain",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P046": {
+      "movie_id": 284052,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/protection",
+      "value": "protect someone",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P047": {
+      "movie_id": 259316,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/19th-century",
+      "value": "19th century",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P048": {
+      "movie_id": 550,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/criminal-organisation",
+      "value": "criminal organisation",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P049": {
+      "movie_id": 550,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/rival",
+      "value": "rival",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P050": {
+      "movie_id": 550,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/urban",
+      "value": "urban",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P051": {
+      "movie_id": 550,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/ambition",
+      "value": "ambition",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P052": {
+      "movie_id": 550,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/identity",
+      "value": "identity",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P053": {
+      "movie_id": 12,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/police-officer",
+      "value": "police officer",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P054": {
+      "movie_id": 12,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/family",
+      "value": "family",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P055": {
+      "movie_id": 13,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/journey",
+      "value": "journey",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P056": {
+      "movie_id": 13,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/family",
+      "value": "family",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P057": {
+      "movie_id": 419430,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/corrupt-official",
+      "value": "corrupt official",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P058": {
+      "movie_id": 419430,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/supervillain",
+      "value": "supervillain",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P059": {
+      "movie_id": 419430,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P060": {
+      "movie_id": 419430,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P061": {
+      "movie_id": 419430,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/identity",
+      "value": "identity",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P062": {
+      "movie_id": 98,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/detective",
+      "value": "detective",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P063": {
+      "movie_id": 210577,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/truth",
+      "value": "uncover the truth",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P064": {
+      "movie_id": 118340,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/supervillain",
+      "value": "supervillain",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P065": {
+      "movie_id": 283995,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P066": {
+      "movie_id": 283995,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/protection",
+      "value": "protect someone",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P067": {
+      "movie_id": 672,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/school",
+      "value": "school",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P068": {
+      "movie_id": 12444,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P069": {
+      "movie_id": 12444,
+      "relation": "protagonistAgeGroup",
+      "concept": "http://example.org/kl/concept/age-group/young-adult",
+      "value": "young adult",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P070": {
+      "movie_id": 12444,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/protection",
+      "value": "protect someone",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P071": {
+      "movie_id": 12444,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/revenge",
+      "value": "revenge",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P072": {
+      "movie_id": 12444,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/student",
+      "value": "student",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P073": {
+      "movie_id": 12445,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/competition",
+      "value": "competition",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P074": {
+      "movie_id": 674,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/murder",
+      "value": "murder",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P075": {
+      "movie_id": 674,
+      "relation": "protagonistAgeGroup",
+      "concept": "http://example.org/kl/concept/age-group/young-adult",
+      "value": "young adult",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P076": {
+      "movie_id": 767,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P077": {
+      "movie_id": 767,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/family",
+      "value": "family",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P078": {
+      "movie_id": 767,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P079": {
+      "movie_id": 675,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/student",
+      "value": "student",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P080": {
+      "movie_id": 671,
+      "relation": "protagonistAgeGroup",
+      "concept": "http://example.org/kl/concept/age-group/child",
+      "value": "child",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P081": {
+      "movie_id": 671,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/family",
+      "value": "family",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P082": {
+      "movie_id": 673,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/supervillain",
+      "value": "supervillain",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P083": {
+      "movie_id": 27205,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/con",
+      "value": "con",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P084": {
+      "movie_id": 27205,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/present-day",
+      "value": "present day",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P085": {
+      "movie_id": 16869,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P086": {
+      "movie_id": 157336,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/save-the-world",
+      "value": "save the world",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P087": {
+      "movie_id": 157336,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/success",
+      "value": "success",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P088": {
+      "movie_id": 1726,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/scientist",
+      "value": "scientist",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P089": {
+      "movie_id": 1726,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/writer",
+      "value": "writer",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P090": {
+      "movie_id": 10138,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P091": {
+      "movie_id": 245891,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/assassin",
+      "value": "assassin",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P092": {
+      "movie_id": 245891,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P093": {
+      "movie_id": 475557,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P094": {
+      "movie_id": 24,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/corrupt-official",
+      "value": "corrupt official",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P095": {
+      "movie_id": 24,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/present-day",
+      "value": "present day",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P096": {
+      "movie_id": 313369,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P097": {
+      "movie_id": 263115,
+      "relation": "narrativeLocation",
+      "concept": "http://example.org/kl/concept/location/united-kingdom",
+      "value": "United Kingdom",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P098": {
+      "movie_id": 263115,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/invasion",
+      "value": "invasion",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P099": {
+      "movie_id": 585,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/investigation",
+      "value": "investigation",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P100": {
+      "movie_id": 585,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/return-home",
+      "value": "return home",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P101": {
+      "movie_id": 22,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/at-sea",
+      "value": "at sea",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P102": {
+      "movie_id": 22,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P103": {
+      "movie_id": 680,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/murder",
+      "value": "murder",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P104": {
+      "movie_id": 680,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/revenge",
+      "value": "revenge",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P105": {
+      "movie_id": 680,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P106": {
+      "movie_id": 2062,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P107": {
+      "movie_id": 11324,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/truth",
+      "value": "uncover the truth",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P108": {
+      "movie_id": 11324,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/police-officer",
+      "value": "police officer",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P109": {
+      "movie_id": 11324,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/urban",
+      "value": "urban",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P110": {
+      "movie_id": 557,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/present-day",
+      "value": "present day",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P111": {
+      "movie_id": 315635,
+      "relation": "narrativeLocation",
+      "concept": "http://example.org/kl/concept/location/new-york-city",
+      "value": "New York City",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P112": {
+      "movie_id": 315635,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/investigation",
+      "value": "investigation",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P113": {
+      "movie_id": 315635,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/urban",
+      "value": "urban",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P114": {
+      "movie_id": 129,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/investigation",
+      "value": "investigation",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P115": {
+      "movie_id": 129,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P116": {
+      "movie_id": 297761,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/prison-escape",
+      "value": "prison escape",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P117": {
+      "movie_id": 297761,
+      "relation": "protagonistAgeGroup",
+      "concept": "http://example.org/kl/concept/age-group/adult",
+      "value": "adult",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P118": {
+      "movie_id": 297761,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/escape",
+      "value": "escape",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P119": {
+      "movie_id": 297761,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/prison",
+      "value": "prison",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P120": {
+      "movie_id": 297761,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P121": {
+      "movie_id": 297761,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/redemption",
+      "value": "redemption",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P122": {
+      "movie_id": 1930,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/urban",
+      "value": "urban",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P123": {
+      "movie_id": 24428,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/invasion",
+      "value": "invasion",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P124": {
+      "movie_id": 24428,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/protection",
+      "value": "protect someone",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P125": {
+      "movie_id": 24428,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/save-the-world",
+      "value": "save the world",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P126": {
+      "movie_id": 24428,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/urban",
+      "value": "urban",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P127": {
+      "movie_id": 155,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/success",
+      "value": "success",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P128": {
+      "movie_id": 155,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/truth",
+      "value": "uncover the truth",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P129": {
+      "movie_id": 155,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/corruption",
+      "value": "corruption",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P130": {
+      "movie_id": 155,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P131": {
+      "movie_id": 49026,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/investigation",
+      "value": "investigation",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P132": {
+      "movie_id": 49026,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/murder",
+      "value": "murder",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P133": {
+      "movie_id": 49026,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/spy",
+      "value": "spy",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P134": {
+      "movie_id": 49026,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P135": {
+      "movie_id": 1891,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/invasion",
+      "value": "invasion",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P136": {
+      "movie_id": 1891,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/kidnapping",
+      "value": "kidnapping",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P137": {
+      "movie_id": 1891,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/protection",
+      "value": "protect someone",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P138": {
+      "movie_id": 1891,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/save-the-world",
+      "value": "save the world",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P139": {
+      "movie_id": 1891,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/student",
+      "value": "student",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P140": {
+      "movie_id": 1891,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/outer-space",
+      "value": "outer space",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P141": {
+      "movie_id": 1891,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P142": {
+      "movie_id": 497,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P143": {
+      "movie_id": 497,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/trial",
+      "value": "trial",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P144": {
+      "movie_id": 497,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/rural",
+      "value": "rural",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P145": {
+      "movie_id": 497,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P146": {
+      "movie_id": 49051,
+      "relation": "protagonistAgeGroup",
+      "concept": "http://example.org/kl/concept/age-group/adult",
+      "value": "adult",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P147": {
+      "movie_id": 70160,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P148": {
+      "movie_id": 70160,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/freedom",
+      "value": "freedom",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P149": {
+      "movie_id": 101299,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/competition",
+      "value": "competition",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P150": {
+      "movie_id": 101299,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/terrorist-attack",
+      "value": "terrorist attack",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P151": {
+      "movie_id": 101299,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/war",
+      "value": "war",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P152": {
+      "movie_id": 101299,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/student",
+      "value": "student",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P153": {
+      "movie_id": 101299,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/small-town",
+      "value": "small town",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P154": {
+      "movie_id": 101299,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/urban",
+      "value": "urban",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P155": {
+      "movie_id": 101299,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P156": {
+      "movie_id": 101299,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/sacrifice",
+      "value": "sacrifice",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P157": {
+      "movie_id": 205596,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/government",
+      "value": "government",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P158": {
+      "movie_id": 205596,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P159": {
+      "movie_id": 8587,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/rival",
+      "value": "rival",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P160": {
+      "movie_id": 8587,
+      "relation": "narrativeLocation",
+      "concept": "http://example.org/kl/concept/location/united-states",
+      "value": "United States",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P161": {
+      "movie_id": 8587,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/death-of-loved-one",
+      "value": "death of a loved one",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P162": {
+      "movie_id": 122,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/supervillain",
+      "value": "supervillain",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P163": {
+      "movie_id": 122,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/loyalty",
+      "value": "loyalty",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P164": {
+      "movie_id": 121,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/supervillain",
+      "value": "supervillain",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P165": {
+      "movie_id": 286217,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/return-home",
+      "value": "return home",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P166": {
+      "movie_id": 286217,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/desert",
+      "value": "desert",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P167": {
+      "movie_id": 286217,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P168": {
+      "movie_id": 286217,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/sacrifice",
+      "value": "sacrifice",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P169": {
+      "movie_id": 286217,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/present-day",
+      "value": "present day",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P170": {
+      "movie_id": 603,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/artificial-intelligence",
+      "value": "artificial intelligence",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P171": {
+      "movie_id": 603,
+      "relation": "protagonistAgeGroup",
+      "concept": "http://example.org/kl/concept/age-group/young-adult",
+      "value": "young adult",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P172": {
+      "movie_id": 603,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/escape",
+      "value": "escape",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P173": {
+      "movie_id": 278,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/corrupt-official",
+      "value": "corrupt official",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P174": {
+      "movie_id": 278,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/betrayal",
+      "value": "betrayal",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P175": {
+      "movie_id": 278,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/murder",
+      "value": "murder",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P176": {
+      "movie_id": 278,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/freedom",
+      "value": "freedom",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P177": {
+      "movie_id": 278,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/truth",
+      "value": "uncover the truth",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P178": {
+      "movie_id": 694,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/rural",
+      "value": "rural",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P179": {
+      "movie_id": 694,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/urban",
+      "value": "urban",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P180": {
+      "movie_id": 274,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/criminal-organisation",
+      "value": "criminal organisation",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P181": {
+      "movie_id": 274,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/serial-killer",
+      "value": "serial killer",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P182": {
+      "movie_id": 274,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/supervillain",
+      "value": "supervillain",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P183": {
+      "movie_id": 274,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/investigation",
+      "value": "investigation",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P184": {
+      "movie_id": 274,
+      "relation": "plotEvent",
+      "concept": "http://example.org/kl/concept/event/murder",
+      "value": "murder",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P185": {
+      "movie_id": 274,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P186": {
+      "movie_id": 274,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/present-day",
+      "value": "present day",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P187": {
+      "movie_id": 37165,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/government",
+      "value": "government",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P188": {
+      "movie_id": 106646,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/corrupt-official",
+      "value": "corrupt official",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P189": {
+      "movie_id": 106646,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/ambition",
+      "value": "ambition",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P190": {
+      "movie_id": 10195,
+      "relation": "antagonistType",
+      "concept": "http://example.org/kl/concept/antagonist/rival",
+      "value": "rival",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P191": {
+      "movie_id": 10195,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/family",
+      "value": "family",
+      "support": 3,
+      "samples": 5,
+      "confidence": 0.6
+    },
+    "P192": {
+      "movie_id": 284053,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/protection",
+      "value": "protect someone",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P193": {
+      "movie_id": 76338,
+      "relation": "timePeriod",
+      "concept": "http://example.org/kl/concept/time-period/present-day",
+      "value": "present day",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P194": {
+      "movie_id": 597,
+      "relation": "protagonistGoal",
+      "concept": "http://example.org/kl/concept/goal/love",
+      "value": "love",
+      "support": 4,
+      "samples": 5,
+      "confidence": 0.8
+    },
+    "P195": {
+      "movie_id": 597,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/at-sea",
+      "value": "at sea",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    },
+    "P196": {
+      "movie_id": 862,
+      "relation": "theme",
+      "concept": "http://example.org/kl/concept/theme/good-versus-evil",
+      "value": "good versus evil",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P197": {
+      "movie_id": 10681,
+      "relation": "settingEnvironment",
+      "concept": "http://example.org/kl/concept/environment/outer-space",
+      "value": "outer space",
+      "support": 2,
+      "samples": 5,
+      "confidence": 0.4
+    },
+    "P198": {
+      "movie_id": 297762,
+      "relation": "narrativeLocation",
+      "concept": "http://example.org/kl/concept/location/united-kingdom",
+      "value": "United Kingdom",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P199": {
+      "movie_id": 297762,
+      "relation": "protagonistOccupation",
+      "concept": "http://example.org/kl/concept/occupation/assassin",
+      "value": "assassin",
+      "support": 1,
+      "samples": 5,
+      "confidence": 0.2
+    },
+    "P200": {
+      "movie_id": 269149,
+      "relation": "protagonistAgeGroup",
+      "concept": "http://example.org/kl/concept/age-group/young-adult",
+      "value": "young adult",
+      "support": 5,
+      "samples": 5,
+      "confidence": 1.0
+    }
+  }
+}

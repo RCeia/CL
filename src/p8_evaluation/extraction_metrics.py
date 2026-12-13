@@ -254,6 +254,7 @@ def claude_agreement(rows: list[dict[str, str]], key: dict[str, Any], gold_path:
 
     claude = load_gold(gold_path)
     pairs = []
+    judge_by_level: dict[int, list[bool]] = defaultdict(list)
     for row in rows:
         first, second, final = (parse_label(row.get(column)) for column in ("annotator_1", "annotator_2", "final"))
         human, _ = gold(first, second, final)
@@ -261,8 +262,16 @@ def claude_agreement(rows: list[dict[str, str]], key: dict[str, Any], gold_path:
         if human is None or str(item["movie_id"]) not in claude["films"]:
             continue
         pairs.append((human, is_correct(claude, item)))
+        judge_by_level[item["support"]].append(is_correct(claude, item))
+    population = {int(level): count for level, count in key["population_by_support"].items()}
+    weight = sum(population[level] for level in judge_by_level)
+    judge_weighted = (sum(population[level] * sum(v) / len(v) for level, v in judge_by_level.items()) / weight
+                      if weight else None)
     result = cohen_kappa(pairs)
-    return {"items": result["items"], "accuracy_of_claude": result["observed_agreement"], "kappa": result["kappa"]}
+    return {"items": result["items"], "accuracy_of_claude": result["observed_agreement"], "kappa": result["kappa"],
+            "claude_accepts_we_reject": sum(1 for human, judge in pairs if judge and not human),
+            "claude_rejects_we_accept": sum(1 for human, judge in pairs if human and not judge),
+            "claude_precision_weighted": None if judge_weighted is None else round(judge_weighted, 4)}
 
 
 def run(settings: Settings) -> dict[str, Any]:

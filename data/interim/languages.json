@@ -1,0 +1,107 @@
+[
+  {
+    "iso": "ar",
+    "name": "Arabic",
+    "wikidata_id": "Q13955"
+  },
+  {
+    "iso": "cn",
+    "name": "Cantonese",
+    "wikidata_id": null
+  },
+  {
+    "iso": "de",
+    "name": "German",
+    "wikidata_id": "Q188"
+  },
+  {
+    "iso": "en",
+    "name": "English",
+    "wikidata_id": "Q1860"
+  },
+  {
+    "iso": "es",
+    "name": "Spanish",
+    "wikidata_id": "Q1321"
+  },
+  {
+    "iso": "fa",
+    "name": "Persian",
+    "wikidata_id": "Q9168"
+  },
+  {
+    "iso": "fr",
+    "name": "French",
+    "wikidata_id": "Q150"
+  },
+  {
+    "iso": "hi",
+    "name": "Hindi",
+    "wikidata_id": "Q1568"
+  },
+  {
+    "iso": "hu",
+    "name": "Hungarian",
+    "wikidata_id": "Q9067"
+  },
+  {
+    "iso": "it",
+    "name": "Italian",
+    "wikidata_id": "Q652"
+  },
+  {
+    "iso": "ja",
+    "name": "Japanese",
+    "wikidata_id": "Q5287"
+  },
+  {
+    "iso": "ko",
+    "name": "Korean",
+    "wikidata_id": "Q9176"
+  },
+  {
+    "iso": "no",
+    "name": "Norwegian",
+    "wikidata_id": "Q9043"
+  },
+  {
+    "iso": "ro",
+    "name": "Romanian",
+    "wikidata_id": "Q7913"
+  },
+  {
+    "iso": "ru",
+    "name": "Russian",
+    "wikidata_id": "Q7737"
+  },
+  {
+    "iso": "sv",
+    "name": "Swedish",
+    "wikidata_id": "Q9027"
+  },
+  {
+    "iso": "sw",
+    "name": "Swahili",
+    "wikidata_id": "Q7838"
+  },
+  {
+    "iso": "tl",
+    "name": "Tagalog",
+    "wikidata_id": "Q34057"
+  },
+  {
+    "iso": "ur",
+    "name": "Urdu",
+    "wikidata_id": "Q1617"
+  },
+  {
+    "iso": "xh",
+    "name": "Xhosa",
+    "wikidata_id": "Q13218"
+  },
+  {
+    "iso": "zh",
+    "name": "Mandarin",
+    "wikidata_id": "Q7850"
+  }
+]

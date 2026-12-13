@@ -71,13 +71,17 @@ def abstention() -> None:
     plt.close(fig)
 
 
+MIN_HUMAN_FACTS = 100  # below this, fig_reliability stays on the judge's labels of all facts
+
+
 def reliability() -> str:
     human = ROOT / "reports" / "calibration" / "extraction_eval.json"
     levels, source = None, ""
     if human.is_file():
         data = json.loads(human.read_text(encoding="utf-8"))
         rows = [r for r in ((data.get("precision") or {}).get("levels") or []) if r["annotated"]]
-        if rows:
+        # a small team sample (e.g. 12 facts per level) is reported in the text; the figure keeps the judge's labels
+        if rows and sum(r["annotated"] for r in rows) >= MIN_HUMAN_FACTS:
             levels = [(r["confidence"], r["correct"], r["annotated"]) for r in rows]
             source = "human"
     if levels is None:
@@ -187,6 +191,45 @@ def enrichment() -> None:
 
 
 WALK_QUESTION = "M131"  # 3 hops, H1 in one picture: the plot filter finds the answer, the keyword filter loses it
+
+
+def f1_by_system() -> None:
+    """F1 of every system on each graph (one column): mixed questions on top, template control below.
+    B0 and B1 use no graph."""
+    runs = json.loads((ROOT / "reports" / "qa" / "qa_results.json").read_text(encoding="utf-8"))["runs"]
+    groups = [("B0", "LLM"), ("B1", "text"), ("B2", "SPARQL"), ("S1", "plan"), ("S2", "agent"), ("S3", "walks"),
+              ("S3F", "fine-tuned")]
+    no_graph, base, enriched = "#f47230", "#b3b3b3", COLOURS["S1"]
+    fig, axes = plt.subplots(2, 1, figsize=(3.33, 2.4), sharex=True)
+    width = 0.38
+    for ax, qset, title in zip(axes, ("mixed", "template"),
+                               ("Mixed metadata-plot questions (150)", "Template questions, metadata only (control)")):
+        for i, (system, _) in enumerate(groups):
+            bars = ([(0.0, "none", no_graph)] if system in ("B0", "B1")
+                    else [(-width / 2, "base", base), (width / 2, "enriched", enriched)])
+            for offset, graph, colour in bars:
+                run = runs.get(f"{system}_{graph}_{qset}")
+                if not run:
+                    continue
+                value = 100 * run["f1"]
+                ax.bar(i + offset, value, width=width - 0.04, color=colour, edgecolor="white", linewidth=0.6)
+                ax.annotate(f"{value:.0f}", (i + offset, value), xytext=(0, 1.5), textcoords="offset points",
+                            ha="center", fontsize=5.5, color=INK)
+        ax.set_ylim(0, 108)
+        ax.set_yticks([0, 25, 50, 75, 100])
+        ax.set_ylabel("F1 (%)", fontsize=6.5, color=INK)
+        ax.set_title(title, fontsize=6.5, color=INK, loc="left", pad=2)
+        style(ax)
+        ax.tick_params(labelsize=6)
+        ax.grid(False, axis="x")
+    axes[1].set_xticks(range(len(groups)))
+    axes[1].set_xticklabels([f"{system}\n{name}" for system, name in groups], fontsize=6)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=colour) for colour in (no_graph, base, enriched)]
+    axes[0].legend(handles, ["no graph", "base graph", "enriched graph"], fontsize=5.5, frameon=False,
+                   loc="upper left")
+    fig.tight_layout(pad=0.3, h_pad=0.6)
+    fig.savefig(OUT / "fig_f1.pdf")
+    plt.close(fig)
 
 
 def walk_example(scale: float = 1.0, out: Path | None = None) -> None:
@@ -334,6 +377,7 @@ def main() -> None:
     OUT.mkdir(exist_ok=True)
     pipeline()
     enrichment()
+    f1_by_system()
     abstention()
     walk_example()
     source = reliability()

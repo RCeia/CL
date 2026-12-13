@@ -1,0 +1,627 @@
+{
+  "snapshot_utc": "2026-11-11T23:40:13+00:00",
+  "tmdb_base_url": "https://api.themoviedb.org/3",
+  "language": "en-US",
+  "append_to_response": [
+    "credits",
+    "keywords",
+    "external_ids"
+  ],
+  "discover_params": {
+    "sort_by": "vote_count.desc",
+    "include_adult": "false",
+    "include_video": "false",
+    "primary_release_date.gte": "1980-01-01",
+    "primary_release_date.lte": "2025-12-31"
+  },
+  "require_overview": true,
+  "candidate_pool_size": 100,
+  "candidates": [
+    {
+      "id": 157336,
+      "title": "Interstellar",
+      "release_date": "2014-11-04",
+      "vote_count": 41857
+    },
+    {
+      "id": 27205,
+      "title": "Inception",
+      "release_date": "2010-07-15",
+      "vote_count": 40707
+    },
+    {
+      "id": 24428,
+      "title": "The Avengers",
+      "release_date": "2012-04-25",
+      "vote_count": 40343
+    },
+    {
+      "id": 155,
+      "title": "The Dark Knight",
+      "release_date": "2008-07-16",
+      "vote_count": 37330
+    },
+    {
+      "id": 19995,
+      "title": "Avatar",
+      "release_date": "2009-12-16",
+      "vote_count": 35011
+    },
+    {
+      "id": 293660,
+      "title": "Deadpool",
+      "release_date": "2016-02-09",
+      "vote_count": 33617
+    },
+    {
+      "id": 299536,
+      "title": "Avengers: Infinity War",
+      "release_date": "2018-04-25",
+      "vote_count": 33380
+    },
+    {
+      "id": 550,
+      "title": "Fight Club",
+      "release_date": "1999-10-15",
+      "vote_count": 33314
+    },
+    {
+      "id": 278,
+      "title": "The Shawshank Redemption",
+      "release_date": "1994-09-23",
+      "vote_count": 31821
+    },
+    {
+      "id": 680,
+      "title": "Pulp Fiction",
+      "release_date": "1994-09-10",
+      "vote_count": 31308
+    },
+    {
+      "id": 13,
+      "title": "Forrest Gump",
+      "release_date": "1994-06-23",
+      "vote_count": 30868
+    },
+    {
+      "id": 118340,
+      "title": "Guardians of the Galaxy",
+      "release_date": "2014-07-30",
+      "vote_count": 30639
+    },
+    {
+      "id": 671,
+      "title": "Harry Potter and the Philosopher's Stone",
+      "release_date": "2001-11-16",
+      "vote_count": 30614
+    },
+    {
+      "id": 299534,
+      "title": "Avengers: Endgame",
+      "release_date": "2019-04-24",
+      "vote_count": 29269
+    },
+    {
+      "id": 603,
+      "title": "The Matrix",
+      "release_date": "1999-03-31",
+      "vote_count": 29229
+    },
+    {
+      "id": 1726,
+      "title": "Iron Man",
+      "release_date": "2008-04-30",
+      "vote_count": 29169
+    },
+    {
+      "id": 68718,
+      "title": "Django Unchained",
+      "release_date": "2012-12-25",
+      "vote_count": 28957
+    },
+    {
+      "id": 120,
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "release_date": "2001-12-18",
+      "vote_count": 28843
+    },
+    {
+      "id": 475557,
+      "title": "Joker",
+      "release_date": "2019-10-01",
+      "vote_count": 28683
+    },
+    {
+      "id": 597,
+      "title": "Titanic",
+      "release_date": "1997-12-18",
+      "vote_count": 28061
+    },
+    {
+      "id": 122,
+      "title": "The Lord of the Rings: The Return of the King",
+      "release_date": "2003-12-17",
+      "vote_count": 27806
+    },
+    {
+      "id": 106646,
+      "title": "The Wolf of Wall Street",
+      "release_date": "2013-12-25",
+      "vote_count": 26922
+    },
+    {
+      "id": 11324,
+      "title": "Shutter Island",
+      "release_date": "2010-02-14",
+      "vote_count": 26796
+    },
+    {
+      "id": 99861,
+      "title": "Avengers: Age of Ultron",
+      "release_date": "2015-04-22",
+      "vote_count": 25333
+    },
+    {
+      "id": 49026,
+      "title": "The Dark Knight Rises",
+      "release_date": "2012-07-17",
+      "vote_count": 25303
+    },
+    {
+      "id": 16869,
+      "title": "Inglourious Basterds",
+      "release_date": "2009-08-02",
+      "vote_count": 25141
+    },
+    {
+      "id": 121,
+      "title": "The Lord of the Rings: The Two Towers",
+      "release_date": "2002-12-18",
+      "vote_count": 24955
+    },
+    {
+      "id": 76341,
+      "title": "Mad Max: Fury Road",
+      "release_date": "2015-05-13",
+      "vote_count": 24947
+    },
+    {
+      "id": 271110,
+      "title": "Captain America: Civil War",
+      "release_date": "2016-04-27",
+      "vote_count": 24847
+    },
+    {
+      "id": 672,
+      "title": "Harry Potter and the Chamber of Secrets",
+      "release_date": "2002-11-13",
+      "vote_count": 24394
+    },
+    {
+      "id": 315635,
+      "title": "Spider-Man: Homecoming",
+      "release_date": "2017-07-05",
+      "vote_count": 24231
+    },
+    {
+      "id": 284054,
+      "title": "Black Panther",
+      "release_date": "2018-02-13",
+      "vote_count": 24228
+    },
+    {
+      "id": 807,
+      "title": "Se7en",
+      "release_date": "1995-09-22",
+      "vote_count": 24198
+    },
+    {
+      "id": 284052,
+      "title": "Doctor Strange",
+      "release_date": "2016-10-25",
+      "vote_count": 24198
+    },
+    {
+      "id": 150540,
+      "title": "Inside Out",
+      "release_date": "2015-06-17",
+      "vote_count": 24154
+    },
+    {
+      "id": 68721,
+      "title": "Iron Man 3",
+      "release_date": "2013-04-18",
+      "vote_count": 24143
+    },
+    {
+      "id": 70160,
+      "title": "The Hunger Games",
+      "release_date": "2012-03-12",
+      "vote_count": 23997
+    },
+    {
+      "id": 673,
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "release_date": "2004-05-31",
+      "vote_count": 23971
+    },
+    {
+      "id": 283995,
+      "title": "Guardians of the Galaxy Vol. 2",
+      "release_date": "2017-04-25",
+      "vote_count": 23736
+    },
+    {
+      "id": 634649,
+      "title": "Spider-Man: No Way Home",
+      "release_date": "2021-12-15",
+      "vote_count": 23548
+    },
+    {
+      "id": 272,
+      "title": "Batman Begins",
+      "release_date": "2005-06-10",
+      "vote_count": 23511
+    },
+    {
+      "id": 1771,
+      "title": "Captain America: The First Avenger",
+      "release_date": "2011-07-22",
+      "vote_count": 23511
+    },
+    {
+      "id": 10138,
+      "title": "Iron Man 2",
+      "release_date": "2010-04-28",
+      "vote_count": 23223
+    },
+    {
+      "id": 22,
+      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "release_date": "2003-07-09",
+      "vote_count": 23082
+    },
+    {
+      "id": 10195,
+      "title": "Thor",
+      "release_date": "2011-04-27",
+      "vote_count": 23059
+    },
+    {
+      "id": 674,
+      "title": "Harry Potter and the Goblet of Fire",
+      "release_date": "2005-11-16",
+      "vote_count": 22926
+    },
+    {
+      "id": 284053,
+      "title": "Thor: Ragnarok",
+      "release_date": "2017-10-24",
+      "vote_count": 22756
+    },
+    {
+      "id": 105,
+      "title": "Back to the Future",
+      "release_date": "1985-07-03",
+      "vote_count": 22742
+    },
+    {
+      "id": 12445,
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "release_date": "2011-07-12",
+      "vote_count": 22729
+    },
+    {
+      "id": 297761,
+      "title": "Suicide Squad",
+      "release_date": "2016-08-03",
+      "vote_count": 22618
+    },
+    {
+      "id": 14160,
+      "title": "Up",
+      "release_date": "2009-05-28",
+      "vote_count": 22389
+    },
+    {
+      "id": 286217,
+      "title": "The Martian",
+      "release_date": "2015-09-30",
+      "vote_count": 22109
+    },
+    {
+      "id": 135397,
+      "title": "Jurassic World",
+      "release_date": "2015-06-06",
+      "vote_count": 22107
+    },
+    {
+      "id": 98,
+      "title": "Gladiator",
+      "release_date": "2000-05-04",
+      "vote_count": 21853
+    },
+    {
+      "id": 354912,
+      "title": "Coco",
+      "release_date": "2017-10-27",
+      "vote_count": 21848
+    },
+    {
+      "id": 557,
+      "title": "Spider-Man",
+      "release_date": "2002-05-01",
+      "vote_count": 21769
+    },
+    {
+      "id": 496243,
+      "title": "Parasite",
+      "release_date": "2019-05-30",
+      "vote_count": 21682
+    },
+    {
+      "id": 245891,
+      "title": "John Wick",
+      "release_date": "2014-10-16",
+      "vote_count": 21609
+    },
+    {
+      "id": 675,
+      "title": "Harry Potter and the Order of the Phoenix",
+      "release_date": "2007-07-08",
+      "vote_count": 21476
+    },
+    {
+      "id": 102899,
+      "title": "Ant-Man",
+      "release_date": "2015-07-14",
+      "vote_count": 21463
+    },
+    {
+      "id": 767,
+      "title": "Harry Potter and the Half-Blood Prince",
+      "release_date": "2009-07-15",
+      "vote_count": 21436
+    },
+    {
+      "id": 297762,
+      "title": "Wonder Woman",
+      "release_date": "2017-05-30",
+      "vote_count": 21369
+    },
+    {
+      "id": 37165,
+      "title": "The Truman Show",
+      "release_date": "1998-06-04",
+      "vote_count": 21217
+    },
+    {
+      "id": 12,
+      "title": "Finding Nemo",
+      "release_date": "2003-05-30",
+      "vote_count": 21215
+    },
+    {
+      "id": 10681,
+      "title": "WALL·E",
+      "release_date": "2008-06-26",
+      "vote_count": 21178
+    },
+    {
+      "id": 140607,
+      "title": "Star Wars: The Force Awakens",
+      "release_date": "2015-12-15",
+      "vote_count": 21126
+    },
+    {
+      "id": 263115,
+      "title": "Logan",
+      "release_date": "2017-02-28",
+      "vote_count": 21068
+    },
+    {
+      "id": 12444,
+      "title": "Harry Potter and the Deathly Hallows: Part 1",
+      "release_date": "2010-11-17",
+      "vote_count": 21040
+    },
+    {
+      "id": 346364,
+      "title": "It",
+      "release_date": "2017-09-06",
+      "vote_count": 20882
+    },
+    {
+      "id": 862,
+      "title": "Toy Story",
+      "release_date": "1995-11-22",
+      "vote_count": 20817
+    },
+    {
+      "id": 100402,
+      "title": "Captain America: The Winter Soldier",
+      "release_date": "2014-03-20",
+      "vote_count": 20727
+    },
+    {
+      "id": 210577,
+      "title": "Gone Girl",
+      "release_date": "2014-10-01",
+      "vote_count": 20668
+    },
+    {
+      "id": 585,
+      "title": "Monsters, Inc.",
+      "release_date": "2001-11-01",
+      "vote_count": 20507
+    },
+    {
+      "id": 8587,
+      "title": "The Lion King",
+      "release_date": "1994-06-15",
+      "vote_count": 20395
+    },
+    {
+      "id": 49051,
+      "title": "The Hobbit: An Unexpected Journey",
+      "release_date": "2012-12-12",
+      "vote_count": 20328
+    },
+    {
+      "id": 329865,
+      "title": "Arrival",
+      "release_date": "2016-11-10",
+      "vote_count": 20167
+    },
+    {
+      "id": 259316,
+      "title": "Fantastic Beasts and Where to Find Them",
+      "release_date": "2016-11-16",
+      "vote_count": 20161
+    },
+    {
+      "id": 497,
+      "title": "The Green Mile",
+      "release_date": "1999-12-10",
+      "vote_count": 20128
+    },
+    {
+      "id": 281957,
+      "title": "The Revenant",
+      "release_date": "2015-12-25",
+      "vote_count": 19928
+    },
+    {
+      "id": 383498,
+      "title": "Deadpool 2",
+      "release_date": "2018-05-15",
+      "vote_count": 19919
+    },
+    {
+      "id": 24,
+      "title": "Kill Bill: Vol. 1",
+      "release_date": "2003-10-10",
+      "vote_count": 19716
+    },
+    {
+      "id": 694,
+      "title": "The Shining",
+      "release_date": "1980-05-23",
+      "vote_count": 19676
+    },
+    {
+      "id": 419430,
+      "title": "Get Out",
+      "release_date": "2017-02-24",
+      "vote_count": 19637
+    },
+    {
+      "id": 808,
+      "title": "Shrek",
+      "release_date": "2001-05-18",
+      "vote_count": 19582
+    },
+    {
+      "id": 209112,
+      "title": "Batman v Superman: Dawn of Justice",
+      "release_date": "2016-03-23",
+      "vote_count": 19553
+    },
+    {
+      "id": 9806,
+      "title": "The Incredibles",
+      "release_date": "2004-10-27",
+      "vote_count": 19527
+    },
+    {
+      "id": 1930,
+      "title": "The Amazing Spider-Man",
+      "release_date": "2012-06-23",
+      "vote_count": 19345
+    },
+    {
+      "id": 129,
+      "title": "Spirited Away",
+      "release_date": "2001-07-20",
+      "vote_count": 19205
+    },
+    {
+      "id": 2062,
+      "title": "Ratatouille",
+      "release_date": "2007-06-28",
+      "vote_count": 19205
+    },
+    {
+      "id": 1891,
+      "title": "The Empire Strikes Back",
+      "release_date": "1980-05-20",
+      "vote_count": 19118
+    },
+    {
+      "id": 77338,
+      "title": "The Intouchables",
+      "release_date": "2011-11-02",
+      "vote_count": 19056
+    },
+    {
+      "id": 101299,
+      "title": "The Hunger Games: Catching Fire",
+      "release_date": "2013-11-15",
+      "vote_count": 19029
+    },
+    {
+      "id": 76338,
+      "title": "Thor: The Dark World",
+      "release_date": "2013-10-30",
+      "vote_count": 18961
+    },
+    {
+      "id": 274,
+      "title": "The Silence of the Lambs",
+      "release_date": "1991-02-14",
+      "vote_count": 18836
+    },
+    {
+      "id": 381288,
+      "title": "Split",
+      "release_date": "2017-01-19",
+      "vote_count": 18820
+    },
+    {
+      "id": 18785,
+      "title": "The Hangover",
+      "release_date": "2009-06-02",
+      "vote_count": 18741
+    },
+    {
+      "id": 269149,
+      "title": "Zootopia",
+      "release_date": "2016-02-11",
+      "vote_count": 18730
+    },
+    {
+      "id": 313369,
+      "title": "La La Land",
+      "release_date": "2016-12-01",
+      "vote_count": 18726
+    },
+    {
+      "id": 205596,
+      "title": "The Imitation Game",
+      "release_date": "2014-11-14",
+      "vote_count": 18655
+    },
+    {
+      "id": 198663,
+      "title": "The Maze Runner",
+      "release_date": "2014-09-10",
+      "vote_count": 18654
+    }
+  ],
+  "details_counts": {
+    "already_present": 100,
+    "fetched": 0,
+    "not_found": 0
+  },
+  "details_completed_utc": "2026-11-15T22:14:18+00:00"
+}
